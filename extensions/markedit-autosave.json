@@ -1,0 +1,17 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
+  "id": "markedit-autosave",
+  "name": "AutoSave",
+  "description": "Per-document periodic AutoSave with an initial save prompt, preset and custom intervals, and optional settings.json support.",
+  "author": "arthurlee116",
+  "homepage": "https://github.com/arthurlee116/markedit-autosave",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/arthurlee116/markedit-autosave/releases/download/v1.0.0/markedit-autosave.js",
+      "sha256": "f19e28869f889da321d2eb97ec098f3d112d1c226a4ce319c4755515ca401031",
+      "minAppVersion": "1.32.1",
+      "notes": "Initial release."
+    }
+  ]
+}
