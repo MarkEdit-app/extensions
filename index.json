@@ -35,6 +35,23 @@
       }
     },
     {
+      "id": "markedit-autosave",
+      "name": "AutoSave",
+      "description": "Per-document periodic AutoSave with an initial save prompt, preset and custom intervals, and optional settings.json support.",
+      "author": "arthurlee116",
+      "homepage": "https://github.com/arthurlee116/markedit-autosave",
+      "addedDate": "2026-11-30T00:00:00Z",
+      "category": "extension",
+      "latest": {
+        "version": "1.0.0",
+        "date": "2026-11-30T00:00:00Z",
+        "url": "https://github.com/arthurlee116/markedit-autosave/releases/download/v1.0.0/markedit-autosave.js",
+        "sha256": "f19e28869f889da321d2eb97ec098f3d112d1c226a4ce319c4755515ca401031",
+        "minAppVersion": "1.32.1",
+        "notes": "Initial release."
+      }
+    },
+    {
       "id": "markedit-bidirectional-preview-sync",
       "name": "Bidirectional Preview Sync",
       "description": "Keeps the scroll position of MarkEdit's editor and preview panes synced in both directions.",
