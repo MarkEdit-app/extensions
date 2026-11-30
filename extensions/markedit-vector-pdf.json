@@ -7,6 +7,13 @@
   "homepage": "https://github.com/RichardYi-SYSU/markedit-vector-pdf",
   "versions": [
     {
+      "version": "0.1.1",
+      "url": "https://github.com/RichardYi-SYSU/markedit-vector-pdf/releases/download/v0.1.1/markedit-vector-pdf.js",
+      "sha256": "063e24035594e3ef87934a2ef83443040db3ba2b5c1cde2408460389bcdc1f6c",
+      "minAppVersion": "1.29.0",
+      "notes": "Images, diagrams and other blocks that fit on a page are no longer split when they start near the top of a page."
+    },
+    {
       "version": "0.1.0",
       "date": "2026-11-29T01:00:00Z",
       "url": "https://github.com/RichardYi-SYSU/markedit-vector-pdf/releases/download/v0.1.0/markedit-vector-pdf.js",
