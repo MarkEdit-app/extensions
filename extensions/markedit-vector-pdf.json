@@ -8,6 +8,7 @@
   "versions": [
     {
       "version": "0.1.1",
+      "date": "2026-11-30T00:00:00Z",
       "url": "https://github.com/RichardYi-SYSU/markedit-vector-pdf/releases/download/v0.1.1/markedit-vector-pdf.js",
       "sha256": "063e24035594e3ef87934a2ef83443040db3ba2b5c1cde2408460389bcdc1f6c",
       "minAppVersion": "1.29.0",
