@@ -26,12 +26,12 @@ const ALERTS = {
 };
 
 // The general guidance shown once below the header; body is trusted HTML (contains a link).
-const NOTE_BODY = 'Every extension is built on the <a href="https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api">MarkEdit API</a>. After installing one, restart the app to apply the changes.';
+const NOTE_BODY = 'After installing an extension or theme, restart MarkEdit to apply the changes. For extension development, see the <a href="https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api">MarkEdit API</a>.';
 
 const SECTIONS = [
   { id: 'extensions', label: 'Extensions', hint: 'Plugins that customize the editor\'s behavior', isMatch: (entry) => entry.category !== 'theme' },
   // tip is trusted HTML (author-controlled), rendered without escaping.
-  { id: 'themes', label: 'Themes', hint: 'Plugins that override the app\'s appearance', tip: 'Themes aren\'t meant to be added in the app settings; they override the currently selected app theme instead.</p><p>To customize colors, see the <a href="https://github.com/MarkEdit-app/MarkEdit-theming/wiki#customization">MarkEdit-theming wiki</a> for details.', isMatch: (entry) => entry.category === 'theme' },
+  { id: 'themes', label: 'Themes', hint: 'Color schemes that customize the editor\'s appearance', tip: 'Themes restyle the currently selected built-in theme.</p><p>For new themes and personal color customizations, prefer <a href="https://github.com/MarkEdit-app/MarkEdit/wiki/Theming">native CSS theming</a> (MarkEdit v1.38.0+). Existing <a href="https://github.com/MarkEdit-app/MarkEdit-theming">JavaScript themes</a> remain supported.', isMatch: (entry) => entry.category === 'theme' },
 ];
 
 function escapeHTML(value) {
