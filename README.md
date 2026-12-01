@@ -46,12 +46,14 @@ The folder an entry lives in determines its kind, so an entry's `category` (`ext
 
 ### Themes
 
-A theme only restyles the editor. For new themes, prefer a single stylesheet using [MarkEdit's CSS variables](https://github.com/MarkEdit-app/MarkEdit/wiki/Theming). Existing [JavaScript themes](https://github.com/MarkEdit-app/MarkEdit-theming) remain supported. Put either kind under [themes/](/themes/) and use `theme.schema.json`. Themes require two extra fields:
+A theme only restyles the editor. For new themes, prefer a single stylesheet using [MarkEdit's CSS variables](https://github.com/MarkEdit-app/MarkEdit/wiki/Theming): no JavaScript framework, and installation and theme switching work without restarting MarkEdit. Existing [JavaScript themes](https://github.com/MarkEdit-app/MarkEdit-theming) remain supported with their own settings and restart requirement. Put either kind under [themes/](/themes/) and use `theme.schema.json`. Themes require two extra fields:
 
-- `colorScheme` is `light`, `dark`, or `both`, the schemes the theme supports.
+- `colorScheme` is `light`, `dark`, or `both`, the palettes the theme supports. Installed CSS themes appear alongside built-in themes in Settings, and installation selects them for their supported schemes. Updates preserve the user's selections.
 - `colorPatterns` is a list of one or two palettes used for the illustrated preview in the gallery and Extension Manager. Each palette is a comma-separated list of up to six hex colors in this order: background, text, accent, keyword, string, and comment. Use one palette for `light` or `dark`; for `both`, provide the light palette first and the dark palette second.
 
-For CSS, describe the intended base theme and appearance on the project homepage. Ship a self-contained stylesheet: do not rely on `@import`, external fonts or images, or files next to the stylesheet. Only the submitted file is installed and hash-checked. Keep existing theme IDs on their current format for now; switching a published ID between JavaScript and CSS requires app migration support.
+CSS themes use GitHub Light or GitHub Dark as their internal base; users select only the CSS theme. Ship a self-contained stylesheet: do not rely on `@import`, external fonts or images, or files next to the stylesheet. Only the submitted file is installed and hash-checked. Keep existing theme IDs on their current format for now; switching a published ID between JavaScript and CSS requires app migration support.
+
+For dual-palette CSS themes, use `prefers-color-scheme` queries. Selecting a palette sets the editor window's appearance, just like a built-in theme. Unregistered CSS files remain ordinary customization and do not appear in the theme pickers.
 
 A CSS release uses the same `versions` format as JavaScript (replace the example URL and hash with your own):
 
