@@ -39,17 +39,32 @@ The folder an entry lives in determines its kind, so an entry's `category` (`ext
 - `addedDate` is the UTC hour when the entry was first checked into the registry. The publish workflow adds it after merge.
 - `versions` lists builds newest-first; the newest becomes `latest` in `index.json`. Only the newest 5 are kept, every listed build is hash-checked.
 - `date` is the UTC hour when the version was checked into the registry, carried into `latest`. The publish workflow adds it after merge.
-- `url` points at a versioned `.js` file whose exact bytes are pinned via `sha256`; prefer a GitHub Release asset so downloads are counted.
+- `url` points at one versioned file: `.js` for extensions, `.css` or `.js` for themes. Prefer a GitHub Release asset so downloads are counted.
 - `sha256` pins the exact bytes at `url`.
-- `minAppVersion` (optional) is the lowest MarkEdit version a build supports; it defaults to `1.0.0` and is carried into `latest`.
+- `minAppVersion` is the lowest MarkEdit version a build supports and is carried into `latest`. It defaults to `1.0.0` for JavaScript; every CSS release must explicitly specify `1.38.0` or later.
 - `notes` (optional) is a short release note carried into `latest`; it defaults to `Initial release.` for a first submission.
 
 ### Themes
 
-A theme is an extension that only restyles the editor, via the [MarkEdit-theming](https://github.com/MarkEdit-app/MarkEdit-theming) mechanism. Put its entry under [themes/](/themes/) (which marks it as a theme) and use `theme.schema.json`. Themes require two extra fields:
+A theme only restyles the editor. For new themes, prefer a single stylesheet using [MarkEdit's CSS variables](https://github.com/MarkEdit-app/MarkEdit/wiki/Theming). Existing [JavaScript themes](https://github.com/MarkEdit-app/MarkEdit-theming) remain supported. Put either kind under [themes/](/themes/) and use `theme.schema.json`. Themes require two extra fields:
 
 - `colorScheme` is `light`, `dark`, or `both`, the schemes the theme supports.
 - `colorPatterns` is a list of one or two palettes used for the illustrated preview in the gallery and Extension Manager. Each palette is a comma-separated list of up to six hex colors in this order: background, text, accent, keyword, string, and comment. Use one palette for `light` or `dark`; for `both`, provide the light palette first and the dark palette second.
+
+For CSS, describe the intended base theme and appearance on the project homepage. Ship a self-contained stylesheet: do not rely on `@import`, external fonts or images, or files next to the stylesheet. Only the submitted file is installed and hash-checked. Keep existing theme IDs on their current format for now; switching a published ID between JavaScript and CSS requires app migration support.
+
+A CSS release uses the same `versions` format as JavaScript (replace the example URL and hash with your own):
+
+```json
+{
+  "version": "1.0.0",
+  "url": "https://example.com/releases/v1.0.0/paper.css",
+  "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+  "minAppVersion": "1.38.0"
+}
+```
+
+Example JavaScript theme entry:
 
 ```json
 {
@@ -88,7 +103,7 @@ A theme is an extension that only restyles the editor, via the [MarkEdit-theming
 
 3. Open a pull request.
 
-CI validates the schema, `id`/filename match, and that each `sha256` matches the fetched bytes. On merge, [index.json](/index.json) and the [site](https://markedit-app.github.io/extensions/) are regenerated.
+CI validates the schema, `id`/filename match, artifact format, CSS minimum app version, and SHA-256 of every listed download. On merge, [index.json](/index.json) and the [site](https://markedit-app.github.io/extensions/) are regenerated.
 
 ### Building locally
 

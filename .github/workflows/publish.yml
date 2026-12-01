@@ -28,6 +28,8 @@ jobs:
           cache: yarn
       - run: yarn install --frozen-lockfile
       - name: Build registry
+        env:
+          REGISTRY_BASE_INDEX: index.json
         run: STAMP_DATES=true yarn build
       - name: Commit generated files
         run: |

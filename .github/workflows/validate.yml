@@ -13,10 +13,17 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: yarn
       - run: yarn install --frozen-lockfile
       - run: yarn test
+      - name: Read the published formats from the PR base
+        if: github.event_name == 'pull_request'
+        run: |
+          git show 'HEAD^1:index.json' > "$RUNNER_TEMP/registry-base.json"
+          echo "REGISTRY_BASE_INDEX=$RUNNER_TEMP/registry-base.json" >> "$GITHUB_ENV"
       - run: yarn build
