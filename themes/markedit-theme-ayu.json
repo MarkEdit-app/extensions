@@ -1,0 +1,22 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/theme.schema.json",
+  "id": "markedit-theme-ayu",
+  "name": "Ayu Theme",
+  "description": "Ayu Light and Dark with warm accents and colorful syntax.",
+  "author": "MarkEdit-app",
+  "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-ayu",
+  "colorScheme": "both",
+  "colorPatterns": [
+    "#fcfcfc,#5c6166,#f29718,#fa8532,#86b300,#adaeb1",
+    "#10141c,#bfbdb6,#e6b450,#ff8f40,#aad94c,#5a6673"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-ayu/releases/download/v1.0.0/markedit-theme-ayu.css",
+      "sha256": "66e326e2e3cbb114104f1dc3c5d687d149986bc1a040758d5c390af5e57f1d38",
+      "minAppVersion": "1.38.0",
+      "notes": "Initial release."
+    }
+  ]
+}
