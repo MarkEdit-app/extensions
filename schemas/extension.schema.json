@@ -37,8 +37,8 @@
         "url": {
           "type": "string",
           "format": "uri",
-          "pattern": "^https://",
-          "description": "HTTPS URL of the injectable .js, e.g. the built dist/<id>.js committed at a release tag."
+          "pattern": "^https://[^/?#]+/[^?#]*\\.js(?:[?#].*)?$",
+          "description": "Versioned HTTPS URL whose path ends in .js."
         },
         "sha256": {
           "type": "string",

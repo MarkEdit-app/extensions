@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join, basename } from 'node:path';
 import { renderGallery } from './lib/gallery.mjs';
 import { normalizeRegistryVersion, registryDate, stampRegistryMetadata } from './registry-date.mjs';
+import { isHTMLDownload, validateReleaseArtifacts } from './release-url.mjs';
 import { compare as compareSemver, valid as validSemver } from 'semver';
 
 import Ajv from 'ajv';
@@ -28,6 +29,10 @@ addFormats(ajv);
 
 const readJSON = (filePath) => JSON.parse(readFileSync(filePath, 'utf8'));
 const validateIndex = ajv.compile(readJSON(join(schemasDir, 'index.schema.json')));
+const indexPath = join(root, 'index.json');
+const baseIndexPath = process.env.REGISTRY_BASE_INDEX;
+const publishedURLs = new Map((baseIndexPath ? readJSON(baseIndexPath).extensions : [])
+  .map(({ id, latest }) => [id, latest.url]));
 
 // Each source folder maps to one category; the schema is picked accordingly.
 const sources = [
@@ -78,6 +83,13 @@ for (const { category, dir, validate } of sources) {
     }
 
     if (invalidVersions.length > 0 || invalidMinimums.length > 0) {
+      continue;
+    }
+
+    try {
+      validateReleaseArtifacts(category, data.versions, publishedURLs.get(data.id));
+    } catch (error) {
+      onError(`${file}: ${error.message}`);
       continue;
     }
 
@@ -159,6 +171,11 @@ if (checkIntegrity) {
       }
 
       const buffer = Buffer.from(await response.arrayBuffer());
+      if (new URL(version.url).pathname.endsWith('.css') && isHTMLDownload(response.headers.get('content-type'), buffer)) {
+        onError(`${id}@${version.version}: expected a stylesheet, but ${version.url} returned HTML`);
+        continue;
+      }
+
       const hash = createHash('sha256').update(buffer).digest('hex');
       if (hash.toLowerCase() !== version.sha256.toLowerCase()) {
         onError(`${id}@${version.version}: sha256 mismatch (declared ${version.sha256}, actual ${hash})`);
@@ -179,7 +196,6 @@ if (errors.length > 0) {
 }
 
 entries.sort((a, b) => a.id.localeCompare(b.id));
-const indexPath = join(root, 'index.json');
 const indexData = {
   schemaVersion: 1,
   extensions: entries
