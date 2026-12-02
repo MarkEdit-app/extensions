@@ -34,5 +34,14 @@
       "sha256": "d2abe83583370c16d47d4cc27f61ec96fc65fce7c093b5913f72b2a1bcc8cdd4",
       "notes": "Initial release."
     }
+  ],
+  "cssVersions": [
+    {
+      "version": "1.3.0",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox/releases/download/v1.3.0/markedit-theme-gruvbox.css",
+      "sha256": "dda9576d472a944e69ea85479db051b525100967d3c0dcf5590ffc464f235e12",
+      "minAppVersion": "1.38.0",
+      "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+    }
   ]
 }
