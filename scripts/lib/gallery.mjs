@@ -26,12 +26,12 @@ const ALERTS = {
 };
 
 // The general guidance shown once below the header; body is trusted HTML (contains a link).
-const NOTE_BODY = 'CSS themes install and switch without restarting MarkEdit (v1.38.0+). For themes offering both files, v1.38.0+ automatically uses CSS; older apps use JavaScript. JavaScript extensions and themes still require a restart after installation. For extension development, see the <a href="https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api">MarkEdit API</a>.';
+const NOTE_BODY = 'CSS themes work like built-in themes: choose your light and dark themes in <strong>Settings</strong> (MarkEdit v1.38.0+). JavaScript extensions and themes still require a restart after installation. For extension development, see the <a href="https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api">MarkEdit API</a>.';
 
 const SECTIONS = [
   { id: 'extensions', label: 'Extensions', hint: 'Plugins that customize the editor\'s behavior', isMatch: (entry) => entry.category !== 'theme' },
   // tip is trusted HTML (author-controlled), rendered without escaping.
-  { id: 'themes', label: 'Themes', hint: 'Color schemes that customize the editor\'s appearance', tip: 'Installed CSS themes join the built-in choices in <strong>Settings &gt; Editor</strong>. Installation selects the theme for its supported appearances; choose one theme for light mode and another for dark mode.</p><p>For new themes and personal color customizations, prefer <a href="https://github.com/MarkEdit-app/MarkEdit/wiki/Theming">native CSS theming</a>: one stylesheet, semantic color controls, and no JavaScript framework. Existing <a href="https://github.com/MarkEdit-app/MarkEdit-theming">JavaScript themes</a> remain supported with their own settings.', isMatch: (entry) => entry.category === 'theme' },
+  { id: 'themes', label: 'Themes', hint: 'Color schemes that customize the editor\'s appearance', tip: 'Installed CSS themes appear alongside built-in themes in <strong>Settings</strong>. Switch your light and dark themes there without restarting.</p><p>For new themes and personal color customizations, prefer <a href="https://github.com/MarkEdit-app/MarkEdit/wiki/Theming">CSS theming</a>: one stylesheet, semantic color controls, and no JavaScript framework. Existing <a href="https://github.com/MarkEdit-app/MarkEdit-theming">JavaScript themes</a> remain supported with their own settings.', isMatch: (entry) => entry.category === 'theme' },
 ];
 
 function escapeHTML(value) {
