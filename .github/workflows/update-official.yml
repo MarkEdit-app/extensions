@@ -48,6 +48,8 @@ jobs:
             Updates official extensions from their latest GitHub releases.
 
             Review release notes and raise `minAppVersion` when required. CI verifies every downloaded file against its recorded SHA-256.
+
+            For themes migrating to CSS, preserve the existing JavaScript fallback and review the CSS minimum separately.
           add-paths: |
             extensions/*.json
             themes/*.json

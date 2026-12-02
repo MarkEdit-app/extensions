@@ -36,6 +36,25 @@ test('version label tooltip combines release date and notes', () => {
   assert.match(html, /<span class="ver" title="Aug 12, 2026 UTC: Fix &quot;quotes&quot; &amp; more\." data-date="2026-08-12T02:00:00Z" data-notes="Fix &quot;quotes&quot; &amp; more\.">v1\.0\.0<\/span>/);
 });
 
+test('dual-file themes display and sort by the CSS release while keeping ID-based installation', () => {
+  const theme = {
+    name: 'Theme', description: 'Theme', author: 'Author', homepage: 'https://example.com', category: 'theme',
+    latest: { version: '1.0.0', date: '2026-08-12T00:00:00Z', notes: 'Legacy release.' },
+  };
+
+  const html = renderGallery({
+    generatedAt: '2026-08-20T00:00:00Z',
+    extensions: [
+      { ...theme, id: 'other', latest: { ...theme.latest, date: '2026-08-15T00:00:00Z' } },
+      { ...theme, id: 'dual', latestCss: { version: '2.0.0', date: '2026-08-20T00:00:00Z', notes: 'CSS release.' } },
+    ],
+  });
+
+  assert.deepEqual([...html.matchAll(/<article id="([^"]+)"/g)].map(match => match[1]), ['dual', 'other']);
+  assert.match(html, /title="Aug 20, 2026 UTC: CSS release\."[^>]*>v2\.0\.0<\/span>/);
+  assert.ok(html.includes('href="markedit://install-extension?id=dual"'));
+});
+
 test('gallery uses the app Discover order', () => {
   const entry = (id, fields = {}) => ({
     id,

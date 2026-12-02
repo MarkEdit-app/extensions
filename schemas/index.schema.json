@@ -9,6 +9,49 @@
     "schemaVersion",
     "extensions"
   ],
+  "definitions": {
+    "release": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "url", "sha256"],
+      "if": { "properties": { "url": { "pattern": "^[^?#]+\\.css(?:[?#]|$)" } } },
+      "then": { "required": ["minAppVersion"] },
+      "properties": {
+        "version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z-.]+)?(?:\\+[0-9A-Za-z-.]+)?$",
+          "description": "Resolved newest version, e.g. \"1.2.0\"."
+        },
+        "date": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:00:00Z$",
+          "description": "UTC hour when this version was checked into the registry."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://[^/?#]+/[^?#]*\\.(?:js|css)(?:[?#].*)?$",
+          "description": "Versioned HTTPS URL of the .js file, or .css for a theme."
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-fA-F0-9]{64}$",
+          "description": "SHA-256 of the file at url."
+        },
+        "minAppVersion": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z-.]+)?(?:\\+[0-9A-Za-z-.]+)?$",
+          "description": "Minimum MarkEdit version. CSS requires an explicit minimum of 1.38.0 or later; optional for JavaScript."
+        },
+        "notes": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Short release notes; must not be blank."
+        }
+      }
+    }
+  },
   "properties": {
     "schemaVersion": {
       "const": 1
@@ -85,52 +128,28 @@
             "description": "Illustrated preview palette(s). Comma-separated hex, up to 6 fixed slots: background, text, accent, keyword, string, comment. Two entries for colorScheme \"both\" (light, dark); one otherwise. Present for themes."
           },
           "latest": {
-            "type": "object",
-            "additionalProperties": false,
-            "description": "The newest build the app should install. Full history stays in the source entry.",
-            "required": [
-              "version",
-              "url",
-              "sha256"
-            ],
-            "if": { "properties": { "url": { "pattern": "^[^?#]+\\.css(?:[?#]|$)" } } },
-            "then": { "required": ["minAppVersion"] },
-            "properties": {
-              "version": {
-                "type": "string",
-                "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z-.]+)?(?:\\+[0-9A-Za-z-.]+)?$",
-                "description": "Resolved newest version, e.g. \"1.2.0\"."
-              },
-              "date": {
-                "type": "string",
-                "format": "date-time",
-                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:00:00Z$",
-                "description": "UTC hour when this version was checked into the registry."
-              },
-              "url": {
-                "type": "string",
-                "format": "uri",
-                "pattern": "^https://[^/?#]+/[^?#]*\\.(?:js|css)(?:[?#].*)?$",
-                "description": "Versioned HTTPS URL of the .js file, or .css for a theme."
-              },
-              "sha256": {
-                "type": "string",
-                "pattern": "^[a-fA-F0-9]{64}$",
-                "description": "SHA-256 of the file at url."
-              },
-              "minAppVersion": {
-                "type": "string",
-                "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z-.]+)?(?:\\+[0-9A-Za-z-.]+)?$",
-                "description": "Minimum MarkEdit version. CSS requires an explicit minimum of 1.38.0 or later; optional for JavaScript."
-              },
-              "notes": {
-                "type": "string",
-                "pattern": "\\S",
-                "description": "Short release notes; must not be blank."
+            "description": "Primary release, including CSS-only themes. For a JavaScript theme migrated to CSS, this retains the legacy JavaScript release and v1.38.0+ selects latestCss.",
+            "$ref": "#/definitions/release"
+          },
+          "latestCss": {
+            "description": "CSS release for an existing JavaScript theme migrated under the same ID. MarkEdit v1.38.0+ selects this automatically and honors its minAppVersion. New CSS-only themes use latest instead.",
+            "allOf": [
+              { "$ref": "#/definitions/release" },
+              { "properties": { "url": { "pattern": "^[^?#]+\\.css(?:[?#]|$)" } } }
+            ]
+          }
+        },
+        "allOf": [
+          {
+            "if": { "required": ["latestCss"] },
+            "then": {
+              "properties": {
+                "category": { "const": "theme" },
+                "latest": { "properties": { "url": { "pattern": "^[^?#]+\\.js(?:[?#]|$)" } } }
               }
             }
           }
-        },
+        ],
         "if": {
           "properties": {
             "category": {

@@ -26,7 +26,7 @@ const ALERTS = {
 };
 
 // The general guidance shown once below the header; body is trusted HTML (contains a link).
-const NOTE_BODY = 'CSS themes install and switch without restarting MarkEdit (v1.38.0+). JavaScript extensions and themes still require a restart after installation. For extension development, see the <a href="https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api">MarkEdit API</a>.';
+const NOTE_BODY = 'CSS themes install and switch without restarting MarkEdit (v1.38.0+). For themes offering both files, v1.38.0+ automatically uses CSS; older apps use JavaScript. JavaScript extensions and themes still require a restart after installation. For extension development, see the <a href="https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api">MarkEdit API</a>.';
 
 const SECTIONS = [
   { id: 'extensions', label: 'Extensions', hint: 'Plugins that customize the editor\'s behavior', isMatch: (entry) => entry.category !== 'theme' },
@@ -60,7 +60,7 @@ function renderAlert(kind, bodyHtml) {
 }
 
 function renderVersionTooltip(extension) {
-  const { date, notes } = extension.latest;
+  const { date, notes } = extension.latestCss ?? extension.latest;
   if (date === undefined && notes === undefined) {
     return '';
   }
@@ -166,7 +166,7 @@ function renderCard(extension) {
   return fillTemplate(CARD, {
     ICON: `<span class="icon icon-name ${extension.category === 'theme' ? 'icon-theme' : 'icon-extension'}" aria-hidden="true"></span>`,
     NAME: escapeHTML(extension.name),
-    VERSION: escapeHTML(extension.latest.version),
+    VERSION: escapeHTML((extension.latestCss ?? extension.latest).version),
     VERSION_TOOLTIP: renderVersionTooltip(extension),
     FEATURED: renderFeatured(extension),
     PREVIEW: renderPreview(extension),
@@ -208,7 +208,7 @@ function compareEntries(lhs, rhs) {
   }
 
   const dateValue = (entry) => {
-    const value = Date.parse(entry.latest.date ?? entry.addedDate ?? '');
+    const value = Date.parse((entry.latestCss ?? entry.latest).date ?? entry.addedDate ?? '');
     return Number.isNaN(value) ? Number.NEGATIVE_INFINITY : value;
   };
 

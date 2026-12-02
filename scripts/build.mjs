@@ -31,8 +31,13 @@ const readJSON = (filePath) => JSON.parse(readFileSync(filePath, 'utf8'));
 const validateIndex = ajv.compile(readJSON(join(schemasDir, 'index.schema.json')));
 const indexPath = join(root, 'index.json');
 const baseIndexPath = process.env.REGISTRY_BASE_INDEX;
-const publishedURLs = new Map((baseIndexPath ? readJSON(baseIndexPath).extensions : [])
-  .map(({ id, latest }) => [id, latest.url]));
+const publishedEntries = new Map((baseIndexPath ? readJSON(baseIndexPath).extensions : [])
+  .map(entry => [entry.id, entry]));
+
+function indexRelease(release) {
+  const { notes, ...fields } = normalizeRegistryVersion(release);
+  return notes == null ? fields : { ...fields, notes };
+}
 
 // Each source folder maps to one category; the schema is picked accordingly.
 const sources = [
@@ -69,12 +74,13 @@ for (const { category, dir, validate } of sources) {
       continue;
     }
 
-    const invalidVersions = data.versions.filter(({ version }) => validSemver(version) === null);
+    const allVersions = [...data.versions, ...(data.cssVersions ?? [])];
+    const invalidVersions = allVersions.filter(({ version }) => validSemver(version) === null);
     for (const { version } of invalidVersions) {
       onError(`${file}: invalid semantic version "${version}"`);
     }
 
-    const invalidMinimums = data.versions.filter(({ minAppVersion }) =>
+    const invalidMinimums = allVersions.filter(({ minAppVersion }) =>
       minAppVersion !== undefined && validSemver(minAppVersion) === null
     );
 
@@ -87,7 +93,12 @@ for (const { category, dir, validate } of sources) {
     }
 
     try {
-      validateReleaseArtifacts(category, data.versions, publishedURLs.get(data.id));
+      const published = publishedEntries.get(data.id);
+      validateReleaseArtifacts(category, data.versions, published?.latest.url);
+
+      if (data.cssVersions !== undefined) {
+        validateReleaseArtifacts(category, data.cssVersions, published?.latestCss?.url);
+      }
     } catch (error) {
       onError(`${file}: ${error.message}`);
       continue;
@@ -104,56 +115,49 @@ for (const { category, dir, validate } of sources) {
 
     seenIds.add(data.id);
 
-    // Keep the history short, releases older than the newest few are dropped from the source file.
-    let versions = [...data.versions].sort((a, b) => compareSemver(b.version, a.version));
-    let sourceChanged = JSON.stringify(data.versions) !== JSON.stringify(versions);
-    data.versions = versions;
+    const versionKeys = ['versions', 'cssVersions'].filter(key => data[key] !== undefined);
+    let sourceChanged = false;
+    for (const key of versionKeys) {
+      const sorted = [...data[key]].sort((a, b) => compareSemver(b.version, a.version));
+      sourceChanged = JSON.stringify(data[key]) !== JSON.stringify(sorted) || sourceChanged;
+      data[key] = sorted;
+    }
+
     if (checkInDate !== undefined && stampRegistryMetadata(data, checkInDate)) {
       sourceChanged = true;
     }
 
-    if (versions.length > maxVersions) {
-      versions.length = maxVersions;
-      sourceChanged = true;
-    }
+    // Keep each history independently so CSS releases never displace the JavaScript fallback.
+    for (const key of versionKeys) {
+      const versions = data[key];
+      if (versions.length > maxVersions) {
+        versions.length = maxVersions;
+        sourceChanged = true;
+      }
 
-    versions = versions.map(normalizeRegistryVersion);
-    if (JSON.stringify(data.versions) !== JSON.stringify(versions)) {
-      data.versions = versions;
-      sourceChanged = true;
+      const normalized = versions.map(normalizeRegistryVersion);
+      if (JSON.stringify(versions) !== JSON.stringify(normalized)) {
+        data[key] = normalized;
+        sourceChanged = true;
+      }
+
+      for (const version of data[key]) {
+        verifyTargets.push({ id: data.id, version });
+      }
     }
 
     if (sourceChanged) {
       writeFileSync(join(dir, file), `${JSON.stringify(data, null, 2)}\n`);
     }
 
-    // The registry vouches for every listed build, so verify them all; the index
-    // exposes only the newest one (the rest stays in the source entry).
-    for (const version of versions) {
-      verifyTargets.push({ id: data.id, version });
-    }
-
-    const newest = versions[0];
-    const latest = { version: newest.version };
-
-    if (newest.date !== undefined) {
-      latest.date = newest.date;
-    }
-
-    latest.url = newest.url;
-    latest.sha256 = newest.sha256;
-
-    if (newest.minAppVersion !== undefined) {
-      latest.minAppVersion = newest.minAppVersion;
-    }
-
-    if (newest.notes != null) {
-      latest.notes = newest.notes;
-    }
-
     // category is derived from the folder, not stored in the source file.
-    const { $schema, versions: _history, ...fields } = data;
-    entries.push({ ...fields, category, latest });
+    const { $schema, versions: _history, cssVersions: _cssHistory, ...fields } = data;
+    const entry = { ...fields, category, latest: indexRelease(data.versions[0]) };
+    if (data.cssVersions !== undefined) {
+      entry.latestCss = indexRelease(data.cssVersions[0]);
+    }
+
+    entries.push(entry);
   }
 }
 
@@ -178,10 +182,10 @@ if (checkIntegrity) {
 
       const hash = createHash('sha256').update(buffer).digest('hex');
       if (hash.toLowerCase() !== version.sha256.toLowerCase()) {
-        onError(`${id}@${version.version}: sha256 mismatch (declared ${version.sha256}, actual ${hash})`);
+        onError(`${id}@${version.version}: ${version.url} sha256 mismatch (declared ${version.sha256}, actual ${hash})`);
       }
     } catch (error) {
-      onError(`${id}@${version.version}: fetch failed - ${error.message}`);
+      onError(`${id}@${version.version}: ${version.url} fetch failed - ${error.message}`);
     }
   }
 }
