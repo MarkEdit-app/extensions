@@ -5,8 +5,6 @@ export function registryDate(date = new Date()) {
 }
 
 export function stampRegistryMetadata(entry, date) {
-  const { versions } = entry;
-  const isInitialSubmission = versions.every((version) => version.date === undefined);
   let changed = false;
 
   if (entry.addedDate === undefined) {
@@ -14,16 +12,19 @@ export function stampRegistryMetadata(entry, date) {
     changed = true;
   }
 
-  for (const version of versions) {
-    if (version.date === undefined) {
-      version.date = date;
+  for (const versions of [entry.versions, entry.cssVersions ?? []]) {
+    const isInitialSubmission = versions.every((version) => version.date === undefined);
+    for (const version of versions) {
+      if (version.date === undefined) {
+        version.date = date;
+        changed = true;
+      }
+    }
+
+    if (isInitialSubmission && versions.length > 0 && versions[0].notes == null) {
+      versions[0].notes = 'Initial release.';
       changed = true;
     }
-  }
-
-  if (isInitialSubmission && versions[0]?.notes == null) {
-    versions[0].notes = 'Initial release.';
-    changed = true;
   }
 
   return changed;

@@ -34,12 +34,15 @@ test('updates receive a date without default notes', () => {
       { version: '1.1.0' },
       { version: '1.0.0', date: '2026-08-01T00:00:00Z', notes: 'Initial release.' },
     ],
+    cssVersions: [{ version: '2.0.0' }],
   };
 
   assert.equal(stampRegistryMetadata(entry, '2026-08-12T02:00:00Z'), true);
   assert.equal(entry.addedDate, '2026-08-01T00:00:00Z');
   assert.equal(entry.versions[0].date, '2026-08-12T02:00:00Z');
   assert.equal(entry.versions[0].notes, undefined);
+  assert.equal(entry.cssVersions[0].date, '2026-08-12T02:00:00Z');
+  assert.equal(entry.cssVersions[0].notes, 'Initial release.');
 });
 
 test('existing dates are preserved', () => {

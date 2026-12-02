@@ -37,7 +37,7 @@ The folder an entry lives in determines its kind, so an entry's `category` (`ext
 
 - `id` is kebab-case and must equal the filename.
 - `addedDate` is the UTC hour when the entry was first checked into the registry. The publish workflow adds it after merge.
-- `versions` lists builds newest-first; the newest becomes `latest` in `index.json`. Only the newest 5 are kept, every listed build is hash-checked.
+- `versions` lists builds newest-first; the newest becomes `latest` in `index.json`. Only the newest 5 are kept, every listed build is hash-checked. Existing JavaScript themes migrating to CSS can add `cssVersions`, described below.
 - `date` is the UTC hour when the version was checked into the registry, carried into `latest`. The publish workflow adds it after merge.
 - `url` points at one versioned file: `.js` for extensions, `.css` or `.js` for themes. Prefer a GitHub Release asset so downloads are counted.
 - `sha256` pins the exact bytes at `url`.
@@ -51,7 +51,7 @@ A theme only restyles the editor. For new themes, prefer a single stylesheet usi
 - `colorScheme` is `light`, `dark`, or `both`, the palettes the theme supports. Installed CSS themes appear alongside built-in themes in Settings, and installation selects them for their supported schemes. Updates preserve the user's selections.
 - `colorPatterns` is a list of one or two palettes used for the illustrated preview in the gallery and Extension Manager. Each palette is a comma-separated list of up to six hex colors in this order: background, text, accent, keyword, string, and comment. Use one palette for `light` or `dark`; for `both`, provide the light palette first and the dark palette second.
 
-CSS themes use GitHub Light or GitHub Dark as their internal base; users select only the CSS theme. Ship a self-contained stylesheet: do not rely on `@import`, external fonts or images, or files next to the stylesheet. Only the submitted file is installed and hash-checked. Keep existing theme IDs on their current format for now; switching a published ID between JavaScript and CSS requires app migration support.
+CSS themes use GitHub Light or GitHub Dark as their internal base; users select only the CSS theme. Ship a self-contained stylesheet: do not rely on `@import`, external fonts or images, or files next to the stylesheet. Each submitted file is hash-checked. New CSS-only themes use `versions` normally; they do not need a JavaScript build or `cssVersions`.
 
 For dual-palette CSS themes, use `prefers-color-scheme` queries. Selecting a palette sets the editor window's appearance, just like a built-in theme. Unregistered CSS files remain ordinary customization and do not appear in the theme pickers.
 
@@ -93,6 +93,40 @@ Example JavaScript theme entry:
   ]
 }
 ```
+
+### Migrating JavaScript themes to CSS
+
+Use `cssVersions` when an existing JavaScript theme moves to CSS. Keep its ID and existing JavaScript `versions`, then add the CSS release history. Do not replace the JavaScript URLs in `versions` with CSS URLs.
+
+```json
+{
+  "versions": [
+    {
+      "version": "1.1.0",
+      "url": "https://example.com/releases/v1.1.0/paper.js",
+      "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    }
+  ],
+  "cssVersions": [
+    {
+      "version": "2.0.0",
+      "url": "https://example.com/releases/v2.0.0/paper.css",
+      "sha256": "abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789",
+      "minAppVersion": "1.38.0"
+    }
+  ]
+}
+```
+
+The generated feed keeps JavaScript in `latest` and adds CSS in `latestCss`, without changing `schemaVersion: 1`. Older apps continue to read `latest`; v1.38.0+ selects `latestCss` automatically and honors its `minAppVersion`. This is not a user-facing format choice, and a CSS download failure must not silently switch the installation back to JavaScript.
+
+Both histories are validated, hash-checked, dated, and trimmed independently to five releases. The old JavaScript history can remain frozen; this preserves existing installations during migration, not an expectation of continued JavaScript development.
+
+Continue publishing future CSS releases for that migrated ID in `cssVersions`. A theme that started as CSS-only, such as Ayu, uses only `versions` and `latest`.
+
+For official theme migrations, automation initially detects a CSS release asset matching the legacy JavaScript filename, with `.css` in place of `.js`. Once `cssVersions` exists, it follows the declared CSS filename or configured tagged raw source. A CSS-only release keeps the existing JavaScript fallback without requiring a new JavaScript asset. If a JavaScript asset is also supplied, an unchanged bundle stays at its existing version. Keep the existing JavaScript release files available, but no new JavaScript build is needed for CSS updates.
+
+The gallery displays the CSS release when available. Installation links remain ID-based so the app chooses its file. The registry only publishes release metadata: the app must consume `latestCss` and implement restart-required JavaScript-to-CSS migration. Registry tooling does not convert existing installations.
 
 ## Contributing
 

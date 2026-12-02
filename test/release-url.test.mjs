@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -57,20 +58,27 @@ test('source and feed schemas accept CSS only for themes with a minimum app vers
   assert.equal(index(feed('theme', latest)), true);
   assert.equal(index(feed('theme', withoutMinimum)), false);
   assert.equal(index(feed('extension', latest)), false);
+
+  const legacy = { ...script, sha256: 'b'.repeat(64) };
+  const dual = { ...entry, ...palette, versions: [legacy], cssVersions: [latest] };
+
+  assert.equal(theme(dual), true);
+  assert.equal(theme({ ...dual, versions: [latest] }), false);
+  assert.equal(theme({ ...dual, cssVersions: [legacy] }), false);
+  assert.equal(theme({ ...dual, cssVersions: [withoutMinimum] }), false);
+
+  const dualFeed = { schemaVersion: 1, extensions: [{ ...entry, ...palette, category: 'theme', latest: legacy, latestCss: latest }] };
+  assert.equal(index(dualFeed), true);
+  assert.equal(index({ ...dualFeed, extensions: [{ ...dualFeed.extensions[0], category: 'extension' }] }), false);
+  assert.equal(index({ ...dualFeed, extensions: [{ ...dualFeed.extensions[0], latest }] }), false);
 });
 
-test('a local build is not a published format baseline', context => {
-  const root = mkdtempSync(join(tmpdir(), 'registry-build-'));
-  context.after(() => rmSync(root, { recursive: true, force: true }));
-  cpSync(new URL('../scripts', import.meta.url), join(root, 'scripts'), { recursive: true });
-  for (const dir of ['schemas', 'node_modules']) {
-    symlinkSync(new URL(`../${dir}`, import.meta.url), join(root, dir), 'dir');
-  }
-
-  mkdirSync(join(root, 'themes'));
-  const writeTheme = release => writeFileSync(join(root, 'themes', 'paper.json'), JSON.stringify({
+test('published formats stay stable while CSS alternatives get an independent history', context => {
+  const root = temporaryRegistry(context);
+  const writeTheme = (release, cssVersions) => writeFileSync(join(root, 'themes', 'paper.json'), JSON.stringify({
     id: 'paper', name: 'Paper', description: 'Paper theme', author: 'Example', homepage: 'https://example.com',
     colorScheme: 'light', colorPatterns: ['#fff,#000'], versions: [{ ...release, sha256: 'a'.repeat(64) }],
+    ...(cssVersions === undefined ? {} : { cssVersions }),
   }));
 
   const build = env => spawnSync(process.execPath, ['scripts/build.mjs'], {
@@ -89,6 +97,115 @@ test('a local build is not a published format baseline', context => {
   const published = build({ REGISTRY_BASE_INDEX: 'published.json' });
   assert.equal(published.status, 1, published.stderr);
   assert.match(published.stderr, /changing artifact format/);
+
+  writeTheme(script, Array.from({ length: 6 }, (_, index) => ({
+    ...style, version: `${index + 2}.0.0`, sha256: 'b'.repeat(64),
+  })));
+
+  const dual = build({ REGISTRY_BASE_INDEX: 'published.json' });
+  assert.equal(dual.status, 0, dual.stderr);
+
+  const feed = JSON.parse(readFileSync(join(root, 'index.json'), 'utf8'));
+  const previous = JSON.parse(readFileSync(join(root, 'published.json'), 'utf8'));
+  assert.equal(feed.schemaVersion, 1);
+  assert.deepEqual(feed.extensions[0].latest, previous.extensions[0].latest);
+  assert.equal(feed.extensions[0].latestCss.version, '7.0.0');
+
+  const source = JSON.parse(readFileSync(join(root, 'themes', 'paper.json'), 'utf8'));
+  assert.equal(source.versions.length, 1);
+  assert.deepEqual(source.cssVersions.map(release => release.version), ['7.0.0', '6.0.0', '5.0.0', '4.0.0', '3.0.0']);
+
+  writeTheme(script, [{ ...style, minAppVersion: '1.37.0', sha256: 'b'.repeat(64) }]);
+  const incompatible = build();
+  assert.equal(incompatible.status, 1, incompatible.stderr);
+  assert.match(incompatible.stderr, /minAppVersion 1.38.0/);
+});
+
+test('official CSS releases preserve the JavaScript fallback and verify both files', context => {
+  const root = temporaryRegistry(context);
+  const prefix = 'https://github.com/MarkEdit-app/paper/releases/download';
+  const hash = value => createHash('sha256').update(value).digest('hex');
+  const legacy = { ...script, url: `${prefix}/v1.0.0/paper.js`, sha256: hash('legacy') };
+  const sourcePath = join(root, 'themes', 'paper.json');
+  writeFileSync(sourcePath, JSON.stringify({
+    id: 'paper', author: 'MarkEdit-app', homepage: 'https://github.com/MarkEdit-app/paper', versions: [legacy],
+    name: 'Paper', description: 'Paper theme', colorScheme: 'light', colorPatterns: ['#fff,#123'],
+  }));
+
+  const css = '.cm-editor { color: #123; }';
+  const mock = join(root, 'fetch.mjs');
+  writeFileSync(mock, `
+    globalThis.fetch = async url => {
+      if (url === 'https://api.github.com/repos/MarkEdit-app/paper/releases/latest') {
+        const tag = 'v' + (process.env.RELEASE_VERSION ?? '2.0.0');
+        return Response.json({
+          tag_name: tag,
+          body: 'CSS release.',
+          assets: (process.env.NO_ASSETS ? [] : process.env.CSS_ONLY ? ['css'] : ['js', 'css']).map(ext => {
+            const name = ext === 'css' ? (process.env.CSS_NAME ?? 'paper.css') : 'paper.js';
+            return { name, browser_download_url: '${prefix}/' + tag + '/' + name };
+          }),
+        });
+      }
+      if (url === '${prefix}/v1.0.0/paper.js' || url === '${prefix}/v2.0.0/paper.js') return new Response('legacy');
+      if ([
+        '${prefix}/v2.0.0/paper.css', '${prefix}/v2.0.0/palette.css', '${prefix}/v3.0.0/palette.css',
+        'https://raw.githubusercontent.com/MarkEdit-app/paper/v3.0.0/dist/palette.css',
+        'https://raw.githubusercontent.com/MarkEdit-app/paper/v4.0.0/dist/palette.css',
+      ].includes(url)) {
+        return new Response(process.env.BAD_CSS ? 'changed' : ${JSON.stringify(css)});
+      }
+
+      throw new Error('Unexpected request: ' + url);
+    };
+  `);
+
+  const update = (env = {}) => spawnSync(process.execPath, ['--import', mock, 'scripts/update-official.mjs'], {
+    cwd: root, encoding: 'utf8', env, timeout: 10_000,
+  });
+  const result = update({ CSS_ONLY: '1' });
+  assert.equal(result.status, 0, result.stderr);
+
+  const updated = JSON.parse(readFileSync(sourcePath, 'utf8'));
+  assert.deepEqual(updated.versions, [legacy]);
+  assert.deepEqual(updated.cssVersions, [{
+    version: '2.0.0', url: `${prefix}/v2.0.0/paper.css`, sha256: hash(css), minAppVersion: '1.38.0', notes: 'CSS release.',
+  }]);
+
+  const repeated = update();
+  assert.equal(repeated.status, 0, repeated.stderr);
+  assert.deepEqual(JSON.parse(readFileSync(sourcePath, 'utf8')), updated);
+
+  updated.cssVersions[0].url = `${prefix}/v2.0.0/palette.css`;
+  writeFileSync(sourcePath, JSON.stringify(updated));
+
+  const next = update({ CSS_ONLY: '1', CSS_NAME: 'palette.css', RELEASE_VERSION: '3.0.0' });
+  assert.equal(next.status, 0, next.stderr);
+
+  const renamed = JSON.parse(readFileSync(sourcePath, 'utf8'));
+  assert.deepEqual(renamed.versions, [legacy]);
+  assert.equal(renamed.cssVersions[0].url, `${prefix}/v3.0.0/palette.css`);
+
+  renamed.cssVersions[0].url = 'https://raw.githubusercontent.com/MarkEdit-app/paper/v3.0.0/dist/palette.css';
+  writeFileSync(sourcePath, JSON.stringify(renamed));
+
+  const raw = update({ NO_ASSETS: '1', RELEASE_VERSION: '4.0.0' });
+  assert.equal(raw.status, 0, raw.stderr);
+
+  const rawUpdated = JSON.parse(readFileSync(sourcePath, 'utf8'));
+  assert.deepEqual(rawUpdated.versions, [legacy]);
+  assert.equal(rawUpdated.cssVersions[0].url, 'https://raw.githubusercontent.com/MarkEdit-app/paper/v4.0.0/dist/palette.css');
+
+  const build = env => spawnSync(process.execPath, ['--import', mock, 'scripts/build.mjs'], {
+    cwd: root, encoding: 'utf8', env: { CHECK_INTEGRITY: 'true', ...env }, timeout: 10_000,
+  });
+
+  const verified = build();
+  assert.equal(verified.status, 0, verified.stderr);
+
+  const mismatch = build({ BAD_CSS: '1' });
+  assert.equal(mismatch.status, 1, mismatch.stderr);
+  assert.match(mismatch.stderr, /palette\.css sha256 mismatch/);
 });
 
 test('rejects HTML downloads without requiring a CSS MIME type', () => {
@@ -130,3 +247,15 @@ test('updates a fully qualified raw tag ref', () => {
     'https://raw.githubusercontent.com/MarkEdit-app/example/refs/tags/v2.0.0/dist/example.js'
   );
 });
+
+function temporaryRegistry(context) {
+  const root = mkdtempSync(join(tmpdir(), 'registry-build-'));
+  context.after(() => rmSync(root, { recursive: true, force: true }));
+  cpSync(new URL('../scripts', import.meta.url), join(root, 'scripts'), { recursive: true });
+  for (const dir of ['schemas', 'node_modules']) {
+    symlinkSync(new URL(`../${dir}`, import.meta.url), join(root, dir), 'dir');
+  }
+
+  mkdirSync(join(root, 'themes'));
+  return root;
+}
