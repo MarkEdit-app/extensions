@@ -922,22 +922,6 @@
       }
     },
     {
-      "id": "markedit-theme-zero",
-      "name": "Theme Zero",
-      "description": "A blank theme to start building your own colors.",
-      "author": "MarkEdit-app",
-      "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-zero",
-      "addedDate": "2026-07-09T14:00:00Z",
-      "category": "extension",
-      "latest": {
-        "version": "1.1.0",
-        "date": "2026-08-07T11:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-zero/releases/download/v1.1.0/markedit-theme-zero.js",
-        "sha256": "70b6d8eda20c3a4bfa7527f8052d7fb3ebcdab8b45261065527861a5efafb4b3",
-        "notes": "Upgrade markedit-theming to latest."
-      }
-    },
-    {
       "id": "markedit-typlog",
       "name": "Typlog Publisher",
       "description": "Create and update Typlog drafts from Markdown, with local image uploads, captions, tags, and author selection.",
