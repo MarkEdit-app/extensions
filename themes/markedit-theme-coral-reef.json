@@ -5,6 +5,7 @@
   "description": "Coral Reef Light and Dark with teal backgrounds and colorful syntax, inspired by Xcode.",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-coral-reef",
+  "featured": true,
   "colorScheme": "both",
   "colorPatterns": [
     "#e4fbf6,#232a2c,#007a9c,#007a9c,#c52a1c,#657171",
