@@ -1,0 +1,22 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/theme.schema.json",
+  "id": "markedit-theme-ember",
+  "name": "Ember Theme",
+  "description": "Ember Light and Dark with warm backgrounds and orange accents, inspired by Xcode.",
+  "author": "MarkEdit-app",
+  "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-ember",
+  "colorScheme": "both",
+  "colorPatterns": [
+    "#fff1ea,#312522,#c52a1c,#c52a1c,#644aeb,#796a64",
+    "#470d03,#f9f1f0,#ff8d7a,#ff8d7a,#c89ffe,#d3a998"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-ember/releases/download/v1.0.0/markedit-theme-ember.css",
+      "sha256": "fa740758414c920c146054a2df02f92f90b482ab04416d3082d0b3c9f823e4c2",
+      "minAppVersion": "1.38.0",
+      "notes": "Initial release."
+    }
+  ]
+}

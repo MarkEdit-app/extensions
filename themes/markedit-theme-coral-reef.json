@@ -1,0 +1,22 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/theme.schema.json",
+  "id": "markedit-theme-coral-reef",
+  "name": "Coral Reef Theme",
+  "description": "Coral Reef Light and Dark with teal backgrounds and colorful syntax, inspired by Xcode.",
+  "author": "MarkEdit-app",
+  "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-coral-reef",
+  "colorScheme": "both",
+  "colorPatterns": [
+    "#e4fbf6,#232a2c,#007a9c,#007a9c,#c52a1c,#657171",
+    "#002f21,#e6f9ef,#00dc92,#00dc92,#eba800,#8cc0b6"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-coral-reef/releases/download/v1.0.0/markedit-theme-coral-reef.css",
+      "sha256": "e6d51943256608c2ccb5cb8dd80942bf910283a17348edefe28e272f0c0db166",
+      "minAppVersion": "1.38.0",
+      "notes": "Initial release."
+    }
+  ]
+}
