@@ -13,10 +13,12 @@
   "versions": [
     {
       "version": "1.0.0",
+      "date": "2026-12-03T09:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-emerald/releases/download/v1.0.0/markedit-theme-emerald.css",
       "sha256": "1e175b369c60fd961942894894c6af58a50d3199187729bc07a7f6560b5dfee5",
       "minAppVersion": "1.38.0",
       "notes": "Initial release."
     }
-  ]
+  ],
+  "addedDate": "2026-12-03T09:00:00Z"
 }

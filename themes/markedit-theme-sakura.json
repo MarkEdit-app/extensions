@@ -13,10 +13,12 @@
   "versions": [
     {
       "version": "1.0.0",
+      "date": "2026-12-03T09:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sakura/releases/download/v1.0.0/markedit-theme-sakura.css",
       "sha256": "59995ea332c12d588558f44769d11fba24ea314b7543955ae3aab88b568b304f",
       "minAppVersion": "1.38.0",
       "notes": "Initial release."
     }
-  ]
+  ],
+  "addedDate": "2026-12-03T09:00:00Z"
 }
