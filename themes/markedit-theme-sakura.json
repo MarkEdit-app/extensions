@@ -1,0 +1,22 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/theme.schema.json",
+  "id": "markedit-theme-sakura",
+  "name": "Sakura Theme",
+  "description": "Sakura Light and Dark with cherry-blossom colors, inspired by Xcode.",
+  "author": "MarkEdit-app",
+  "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-sakura",
+  "colorScheme": "both",
+  "colorPatterns": [
+    "#ffeffd,#312428,#bf236b,#bf236b,#007e86,#7b6773",
+    "#38123f,#f9f1f3,#ff82b3,#ff82b3,#eba800,#d5a2c1"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sakura/releases/download/v1.0.0/markedit-theme-sakura.css",
+      "sha256": "59995ea332c12d588558f44769d11fba24ea314b7543955ae3aab88b568b304f",
+      "minAppVersion": "1.38.0",
+      "notes": "Initial release."
+    }
+  ]
+}
