@@ -683,7 +683,6 @@
       "author": "MarkEdit-app",
       "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin",
       "addedDate": "2026-07-09T14:00:00Z",
-      "featured": true,
       "colorScheme": "both",
       "colorPatterns": [
         "#eff1f5,#4c4f69,#1e66f5,#8839ef,#40a02b,#7c7f93",
@@ -704,6 +703,7 @@
       "description": "Coral Reef Light and Dark with teal backgrounds and colorful syntax, inspired by Xcode.",
       "author": "MarkEdit-app",
       "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-coral-reef",
+      "featured": true,
       "colorScheme": "both",
       "colorPatterns": [
         "#e4fbf6,#232a2c,#007a9c,#007a9c,#c52a1c,#657171",
@@ -983,6 +983,7 @@
       "description": "Sakura Light and Dark with cherry-blossom colors, inspired by Xcode.",
       "author": "MarkEdit-app",
       "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-sakura",
+      "featured": true,
       "colorScheme": "both",
       "colorPatterns": [
         "#ffeffd,#312428,#bf236b,#bf236b,#007e86,#7b6773",
