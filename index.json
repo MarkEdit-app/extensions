@@ -779,6 +779,14 @@
         "url": "https://github.com/MarkEdit-app/MarkEdit-theme-nord/releases/download/v1.1.0/markedit-theme-nord.js",
         "sha256": "6030e533a0bcce69b49c4862d38dfc93e3e58d5f10c52ebb92f0916997543f52",
         "notes": "Upgrade markedit-theming to latest."
+      },
+      "latestCss": {
+        "version": "1.2.0",
+        "date": "2026-12-03T02:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-nord/releases/download/v1.2.0/markedit-theme-nord.css",
+        "sha256": "24cd5d4964435074827a010cc2cd661b3a5eea0e1099b325beecc3d27316ba37",
+        "minAppVersion": "1.38.0",
+        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
       }
     },
     {
