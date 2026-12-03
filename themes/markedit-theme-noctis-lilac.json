@@ -29,6 +29,7 @@
   "cssVersions": [
     {
       "version": "1.2.0",
+      "date": "2026-12-03T03:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-noctis-lilac/releases/download/v1.2.0/markedit-theme-noctis-lilac.css",
       "sha256": "65b9028310e9cb4e1a794c715eeb5b677acefdf0b0c360bc1b9c8b125e850586",
       "minAppVersion": "1.38.0",

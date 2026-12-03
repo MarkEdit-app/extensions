@@ -29,6 +29,7 @@
   "cssVersions": [
     {
       "version": "1.3.0",
+      "date": "2026-12-03T03:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-nord/releases/download/v1.3.0/markedit-theme-nord.css",
       "sha256": "22ba7460cf893af82eed576fb62786cbc2886269b35a819027ea5e20cbbd9dc5",
       "minAppVersion": "1.38.0",
