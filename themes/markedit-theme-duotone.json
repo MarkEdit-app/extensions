@@ -30,6 +30,7 @@
   "cssVersions": [
     {
       "version": "1.2.0",
+      "date": "2026-12-03T05:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-duotone/releases/download/v1.2.0/markedit-theme-duotone.css",
       "sha256": "9a770d4137e37050e84eb9cc53c0dcd6d7fce9ed97eb369212924d85235e6398",
       "minAppVersion": "1.38.0",

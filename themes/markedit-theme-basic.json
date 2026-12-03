@@ -30,6 +30,7 @@
   "cssVersions": [
     {
       "version": "1.2.0",
+      "date": "2026-12-03T05:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-basic/releases/download/v1.2.0/markedit-theme-basic.css",
       "sha256": "a764afb8485de5c82bc56ea952eb5ef20aa81338cb57712bc878299ab7301687",
       "minAppVersion": "1.38.0",

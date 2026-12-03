@@ -29,6 +29,7 @@
   "cssVersions": [
     {
       "version": "1.2.0",
+      "date": "2026-12-03T05:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-one-dark/releases/download/v1.2.0/markedit-theme-one-dark.css",
       "sha256": "f3600f7b78f98e426d5d906a2d4b37bfdab2fdb86ce6aa0a1412289d5f9db5d3",
       "minAppVersion": "1.38.0",

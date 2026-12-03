@@ -666,6 +666,14 @@
         "url": "https://github.com/MarkEdit-app/MarkEdit-theme-basic/releases/download/v1.1.0/markedit-theme-basic.js",
         "sha256": "fcc16b6c5aab8cbb82934ea023fa064d409e7950fbd9d24c3086f14d21836c53",
         "notes": "Upgrade markedit-theming to latest."
+      },
+      "latestCss": {
+        "version": "1.2.0",
+        "date": "2026-12-03T05:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-basic/releases/download/v1.2.0/markedit-theme-basic.css",
+        "sha256": "a764afb8485de5c82bc56ea952eb5ef20aa81338cb57712bc878299ab7301687",
+        "minAppVersion": "1.38.0",
+        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
       }
     },
     {
@@ -709,6 +717,14 @@
         "url": "https://github.com/MarkEdit-app/MarkEdit-theme-duotone/releases/download/v1.1.0/markedit-theme-duotone.js",
         "sha256": "74c777e5873edfee6d2e526289d1ce0876078d8fb943e8420fc43357f134d9e3",
         "notes": "Upgrade markedit-theming to latest."
+      },
+      "latestCss": {
+        "version": "1.2.0",
+        "date": "2026-12-03T05:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-duotone/releases/download/v1.2.0/markedit-theme-duotone.css",
+        "sha256": "9a770d4137e37050e84eb9cc53c0dcd6d7fce9ed97eb369212924d85235e6398",
+        "minAppVersion": "1.38.0",
+        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
       }
     },
     {
@@ -836,6 +852,14 @@
         "url": "https://github.com/MarkEdit-app/MarkEdit-theme-one-dark/releases/download/v1.1.0/markedit-theme-one-dark.js",
         "sha256": "54dcad1c6a1594592efeaeb6c2a0e95eaf09a3333238de911a88972e0279e6bf",
         "notes": "Upgrade markedit-theming to latest."
+      },
+      "latestCss": {
+        "version": "1.2.0",
+        "date": "2026-12-03T05:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-one-dark/releases/download/v1.2.0/markedit-theme-one-dark.css",
+        "sha256": "f3600f7b78f98e426d5d906a2d4b37bfdab2fdb86ce6aa0a1412289d5f9db5d3",
+        "minAppVersion": "1.38.0",
+        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
       }
     },
     {
@@ -856,6 +880,14 @@
         "url": "https://github.com/MarkEdit-app/MarkEdit-theme-quietlight/releases/download/v1.1.0/markedit-theme-quietlight.js",
         "sha256": "2ce3a603f31f268945e71493bbb1a65abe7783d59c3a0a3d994a538919b0633e",
         "notes": "Upgrade markedit-theming to latest."
+      },
+      "latestCss": {
+        "version": "1.2.0",
+        "date": "2026-12-03T05:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-quietlight/releases/download/v1.2.0/markedit-theme-quietlight.css",
+        "sha256": "aa9e5a83f76361244c2f19a99f8d441530f15c49211d0ad1c4640c4f0c05a2d0",
+        "minAppVersion": "1.38.0",
+        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
       }
     },
     {
@@ -898,6 +930,14 @@
         "url": "https://github.com/MarkEdit-app/MarkEdit-theme-tokyo-night/releases/download/v1.1.0/markedit-theme-tokyo-night.js",
         "sha256": "329ca79666cc6dddf5ef7c9def49919758d4f280c6bb968033dd105c3a5220bc",
         "notes": "Upgrade markedit-theming to latest."
+      },
+      "latestCss": {
+        "version": "1.2.0",
+        "date": "2026-12-03T05:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-tokyo-night/releases/download/v1.2.0/markedit-theme-tokyo-night.css",
+        "sha256": "0c8753e0207c1e326d9717036bc05737f238c7948df0b9d4fe589cf49ae37e7f",
+        "minAppVersion": "1.38.0",
+        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
       }
     },
     {
@@ -919,6 +959,14 @@
         "url": "https://github.com/MarkEdit-app/MarkEdit-theme-vscode/releases/download/v1.2.0/markedit-theme-vscode.js",
         "sha256": "f563fa0dfcf010bc90253271fda5bf3040ccf28063ebe53d34d341a51ce78c69",
         "notes": "Upgrade dependency and fix selection color."
+      },
+      "latestCss": {
+        "version": "1.3.0",
+        "date": "2026-12-03T05:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-vscode/releases/download/v1.3.0/markedit-theme-vscode.css",
+        "sha256": "9faa3417c1dd00e93e69a307b7f93f7ab3600c3fc70358c0740d2423fe318f40",
+        "minAppVersion": "1.38.0",
+        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
       }
     },
     {
