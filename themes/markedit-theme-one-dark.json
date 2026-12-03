@@ -25,5 +25,14 @@
       "sha256": "0cd771f25cf73773332d38e6b5b9368bb24c2b77895c32ebecd0356e04511f02",
       "notes": "Initial release."
     }
+  ],
+  "cssVersions": [
+    {
+      "version": "1.2.0",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-one-dark/releases/download/v1.2.0/markedit-theme-one-dark.css",
+      "sha256": "f3600f7b78f98e426d5d906a2d4b37bfdab2fdb86ce6aa0a1412289d5f9db5d3",
+      "minAppVersion": "1.38.0",
+      "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+    }
   ]
 }

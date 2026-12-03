@@ -26,5 +26,14 @@
       "sha256": "f1b1e8773292a87efd13ae5b291efcbda4daef87fa752279f22a1251a876875e",
       "notes": "Initial release."
     }
+  ],
+  "cssVersions": [
+    {
+      "version": "1.2.0",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-duotone/releases/download/v1.2.0/markedit-theme-duotone.css",
+      "sha256": "9a770d4137e37050e84eb9cc53c0dcd6d7fce9ed97eb369212924d85235e6398",
+      "minAppVersion": "1.38.0",
+      "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+    }
   ]
 }

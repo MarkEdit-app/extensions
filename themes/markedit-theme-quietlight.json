@@ -25,5 +25,14 @@
       "sha256": "f121285a5de1b5ffa281a9077aab287715bf88ec1cdc70bedf8f80a64a701f4f",
       "notes": "Initial release."
     }
+  ],
+  "cssVersions": [
+    {
+      "version": "1.2.0",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-quietlight/releases/download/v1.2.0/markedit-theme-quietlight.css",
+      "sha256": "aa9e5a83f76361244c2f19a99f8d441530f15c49211d0ad1c4640c4f0c05a2d0",
+      "minAppVersion": "1.38.0",
+      "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+    }
   ]
 }

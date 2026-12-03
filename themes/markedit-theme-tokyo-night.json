@@ -26,5 +26,14 @@
       "sha256": "82f4b0724c654d9aa5270f444a5e39cf887da3f7c1d18d45db69bd31c5496de6",
       "notes": "Initial release."
     }
+  ],
+  "cssVersions": [
+    {
+      "version": "1.2.0",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-tokyo-night/releases/download/v1.2.0/markedit-theme-tokyo-night.css",
+      "sha256": "0c8753e0207c1e326d9717036bc05737f238c7948df0b9d4fe589cf49ae37e7f",
+      "minAppVersion": "1.38.0",
+      "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+    }
   ]
 }
