@@ -1,0 +1,16 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
+  "id": "markedit-preview-theme-pack",
+  "name": "Preview Theme Pack",
+  "description": "Five switchable preview themes for Markdown View Modes, with folding levels, sticky table headers, and themed HTML export. Requires Markdown View Modes.",
+  "author": "fast01",
+  "homepage": "https://github.com/fast01/markedit-preview-theme-pack",
+  "versions": [
+    {
+      "version": "1.6.1",
+      "url": "https://github.com/fast01/markedit-preview-theme-pack/releases/download/v1.6.1/markedit-theme-pack.js",
+      "sha256": "9f8c8afbd851a36c1b5b3024e53ac8b44d070da8140f24d7c60950494862ff9b",
+      "notes": "Initial release: five preview themes, folding control, sticky headers, and themed HTML export."
+    }
+  ]
+}
