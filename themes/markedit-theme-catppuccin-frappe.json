@@ -12,10 +12,12 @@
   "versions": [
     {
       "version": "1.2.0",
+      "date": "2026-12-04T04:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.0/markedit-theme-catppuccin-frappe.css",
       "sha256": "8ee0ad2a76de811e16007f83ec0ecbcd55c687e230f5727aa22993d17aec3eeb",
       "minAppVersion": "1.38.0",
       "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
     }
-  ]
+  ],
+  "addedDate": "2026-12-04T04:00:00Z"
 }
