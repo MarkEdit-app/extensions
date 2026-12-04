@@ -1,0 +1,21 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/theme.schema.json",
+  "id": "markedit-theme-catppuccin-frappe",
+  "name": "Catppuccin Frappé Theme",
+  "description": "Catppuccin's Frappé flavor, a soft pastel dark theme.",
+  "author": "MarkEdit-app",
+  "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin",
+  "colorScheme": "dark",
+  "colorPatterns": [
+    "#303446,#c6d0f5,#8caaee,#ca9ee6,#a6d189,#949cbb"
+  ],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.0/markedit-theme-catppuccin-frappe.css",
+      "sha256": "8ee0ad2a76de811e16007f83ec0ecbcd55c687e230f5727aa22993d17aec3eeb",
+      "minAppVersion": "1.38.0",
+      "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+    }
+  ]
+}

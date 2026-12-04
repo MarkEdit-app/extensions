@@ -1,0 +1,21 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/theme.schema.json",
+  "id": "markedit-theme-catppuccin-macchiato",
+  "name": "Catppuccin Macchiato Theme",
+  "description": "Catppuccin's Macchiato flavor, a rich pastel dark theme.",
+  "author": "MarkEdit-app",
+  "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin",
+  "colorScheme": "dark",
+  "colorPatterns": [
+    "#24273a,#cad3f5,#8aadf4,#c6a0f6,#a6da95,#939ab7"
+  ],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.0/markedit-theme-catppuccin-macchiato.css",
+      "sha256": "33c36f5c46efb7b68f16cda29e48a68fa623ac28571ddfc354ad990e50d6a845",
+      "minAppVersion": "1.38.0",
+      "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+    }
+  ]
+}
