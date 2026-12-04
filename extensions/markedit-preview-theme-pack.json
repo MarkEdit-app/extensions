@@ -8,9 +8,11 @@
   "versions": [
     {
       "version": "1.6.1",
+      "date": "2026-12-04T12:00:00Z",
       "url": "https://github.com/fast01/markedit-preview-theme-pack/releases/download/v1.6.1/markedit-theme-pack.js",
       "sha256": "9f8c8afbd851a36c1b5b3024e53ac8b44d070da8140f24d7c60950494862ff9b",
       "notes": "Initial release: five preview themes, folding control, sticky headers, and themed HTML export."
     }
-  ]
+  ],
+  "addedDate": "2026-12-04T12:00:00Z"
 }
