@@ -29,6 +29,13 @@
   ],
   "cssVersions": [
     {
+      "version": "1.2.1",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.1/markedit-theme-catppuccin.css",
+      "sha256": "c76fb94ca7e8b83e602a90c8e1f72f8d9cfa535a0f9148aa5ff79429221d0c4d",
+      "minAppVersion": "1.38.0",
+      "notes": "Keep selections visible in inline code"
+    },
+    {
       "version": "1.2.0",
       "date": "2026-12-04T04:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.0/markedit-theme-catppuccin.css",
