@@ -713,12 +713,12 @@
         "notes": "Upgrade markedit-theming to latest."
       },
       "latestCss": {
-        "version": "1.2.0",
-        "date": "2026-12-04T04:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.0/markedit-theme-catppuccin.css",
-        "sha256": "d157ef588f782a94ef8e34f75997538c7cf1f4c540573b3ac35391130b07b2ab",
+        "version": "1.2.1",
+        "date": "2026-12-05T10:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.1/markedit-theme-catppuccin.css",
+        "sha256": "c76fb94ca7e8b83e602a90c8e1f72f8d9cfa535a0f9148aa5ff79429221d0c4d",
         "minAppVersion": "1.38.0",
-        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+        "notes": "Keep selections visible in inline code"
       }
     },
     {
@@ -734,12 +734,12 @@
       "addedDate": "2026-12-04T04:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.2.0",
-        "date": "2026-12-04T04:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.0/markedit-theme-catppuccin-frappe.css",
-        "sha256": "8ee0ad2a76de811e16007f83ec0ecbcd55c687e230f5727aa22993d17aec3eeb",
+        "version": "1.2.1",
+        "date": "2026-12-05T10:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.1/markedit-theme-catppuccin-frappe.css",
+        "sha256": "85c2ab7cdb2e7374ae66d84ac32e18febd9f225de9e7a8986c290e0069518077",
         "minAppVersion": "1.38.0",
-        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+        "notes": "Keep selections visible in inline code"
       }
     },
     {
@@ -755,12 +755,12 @@
       "addedDate": "2026-12-04T04:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.2.0",
-        "date": "2026-12-04T04:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.0/markedit-theme-catppuccin-macchiato.css",
-        "sha256": "33c36f5c46efb7b68f16cda29e48a68fa623ac28571ddfc354ad990e50d6a845",
+        "version": "1.2.1",
+        "date": "2026-12-05T10:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.1/markedit-theme-catppuccin-macchiato.css",
+        "sha256": "26330333a99865466b0f348eb9d5f9ead75dc3c194dbf4960312981452f715c8",
         "minAppVersion": "1.38.0",
-        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+        "notes": "Keep selections visible in inline code"
       }
     },
     {
@@ -881,12 +881,12 @@
         "notes": "Improve color contrast ratio for inline code."
       },
       "latestCss": {
-        "version": "1.3.0",
-        "date": "2026-12-02T04:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox/releases/download/v1.3.0/markedit-theme-gruvbox.css",
-        "sha256": "dda9576d472a944e69ea85479db051b525100967d3c0dcf5590ffc464f235e12",
+        "version": "1.3.1",
+        "date": "2026-12-05T10:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox/releases/download/v1.3.1/markedit-theme-gruvbox.css",
+        "sha256": "70cd38c42d9cbe50b27e730e18ef75009d4790c086cb356c5d26fae44a17457c",
         "minAppVersion": "1.38.0",
-        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+        "notes": "Keep selections visible in inline code"
       }
     },
     {
@@ -937,12 +937,12 @@
         "notes": "Upgrade markedit-theming to latest."
       },
       "latestCss": {
-        "version": "1.3.0",
-        "date": "2026-12-03T03:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-nord/releases/download/v1.3.0/markedit-theme-nord.css",
-        "sha256": "22ba7460cf893af82eed576fb62786cbc2886269b35a819027ea5e20cbbd9dc5",
+        "version": "1.3.1",
+        "date": "2026-12-05T10:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-nord/releases/download/v1.3.1/markedit-theme-nord.css",
+        "sha256": "4ede69b6fa4a5d14577aa20780e50fdb88498228eb7ce33f8348f20040630994",
         "minAppVersion": "1.38.0",
-        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+        "notes": "Keep selections visible in inline code"
       }
     },
     {
