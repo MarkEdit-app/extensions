@@ -12,6 +12,13 @@
   ],
   "versions": [
     {
+      "version": "1.0.1",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-ember/releases/download/v1.0.1/markedit-theme-ember.css",
+      "sha256": "a06fae9055a233bc156a5d09b9957aa294ed140d0ff35f02e88c490497212046",
+      "minAppVersion": "1.38.0",
+      "notes": "Keep selections visible in inline code"
+    },
+    {
       "version": "1.0.0",
       "date": "2026-12-03T09:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-ember/releases/download/v1.0.0/markedit-theme-ember.css",
