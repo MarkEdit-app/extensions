@@ -37,6 +37,13 @@
   ],
   "cssVersions": [
     {
+      "version": "1.3.1",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox/releases/download/v1.3.1/markedit-theme-gruvbox.css",
+      "sha256": "70cd38c42d9cbe50b27e730e18ef75009d4790c086cb356c5d26fae44a17457c",
+      "minAppVersion": "1.38.0",
+      "notes": "Keep selections visible in inline code"
+    },
+    {
       "version": "1.3.0",
       "date": "2026-12-02T04:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox/releases/download/v1.3.0/markedit-theme-gruvbox.css",

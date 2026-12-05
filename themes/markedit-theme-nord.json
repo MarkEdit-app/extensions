@@ -28,6 +28,13 @@
   ],
   "cssVersions": [
     {
+      "version": "1.3.1",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-nord/releases/download/v1.3.1/markedit-theme-nord.css",
+      "sha256": "4ede69b6fa4a5d14577aa20780e50fdb88498228eb7ce33f8348f20040630994",
+      "minAppVersion": "1.38.0",
+      "notes": "Keep selections visible in inline code"
+    },
+    {
       "version": "1.3.0",
       "date": "2026-12-03T03:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-nord/releases/download/v1.3.0/markedit-theme-nord.css",
