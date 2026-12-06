@@ -1,0 +1,22 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/theme.schema.json",
+  "id": "markedit-theme-neon-noir",
+  "name": "Neon Noir Theme",
+  "description": "Neon Noir Light and Dark with cool blue and violet colors, inspired by Xcode.",
+  "author": "MarkEdit-app",
+  "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-neon-noir",
+  "colorScheme": "both",
+  "colorPatterns": [
+    "#eaf4ff,#2a2532,#8a35d8,#8a35d8,#a8511a,#676c81",
+    "#002f53,#f4f2f9,#c9a1fe,#c9a1fe,#ff981f,#adb4ce"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-neon-noir/releases/download/v1.0.0/markedit-theme-neon-noir.css",
+      "sha256": "cbca9f79cfa558be4fec392787b3a391bc00d33ba08c866fd1c74e80ab8069f8",
+      "minAppVersion": "1.38.0",
+      "notes": "Initial release."
+    }
+  ]
+}
