@@ -1,0 +1,21 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/theme.schema.json",
+  "id": "markedit-theme-monokai-pro",
+  "name": "Monokai Pro (CE)",
+  "description": "A community port of Monokai Pro's default dark palette.",
+  "author": "MarkEdit-app",
+  "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-monokai-pro",
+  "colorScheme": "dark",
+  "colorPatterns": [
+    "#2d2a2e,#fcfcfa,#a9dc76,#ff6188,#ffd866,#939293"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-monokai-pro/releases/download/v1.0.0/markedit-theme-monokai-pro.css",
+      "sha256": "a6d6f84141ac457e14f41716448bc4d0ee7046b4cbc7f93b559e352bd7c1473c",
+      "minAppVersion": "1.38.0",
+      "notes": "Initial release."
+    }
+  ]
+}
