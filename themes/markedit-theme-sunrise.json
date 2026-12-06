@@ -1,0 +1,22 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/theme.schema.json",
+  "id": "markedit-theme-sunrise",
+  "name": "Sunrise Theme",
+  "description": "Sunrise Light and Dark with warm golden colors, inspired by Xcode.",
+  "author": "MarkEdit-app",
+  "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-sunrise",
+  "colorScheme": "both",
+  "colorPatterns": [
+    "#fff1e7,#292923,#747216,#747216,#c02367,#746d64",
+    "#3a1d00,#ebf9e1,#eba800,#eba800,#00dc92,#bfb48d"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sunrise/releases/download/v1.0.0/markedit-theme-sunrise.css",
+      "sha256": "c644d5cc6be1d52e8b99cb11cbf6cb08661c3fc6ddcb4876ff8f4b7656e8f388",
+      "minAppVersion": "1.38.0",
+      "notes": "Initial release."
+    }
+  ]
+}
