@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-preview",
+  "group": "display",
   "name": "Markdown View Modes",
   "description": "Edit with hidden syntax or preview Markdown side by side or as an overlay.",
   "author": "MarkEdit-app",

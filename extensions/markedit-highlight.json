@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-highlight",
+  "group": "editing",
   "name": "Text Highlight",
   "description": "Adds ==highlight== syntax for marking text.",
   "author": "MarkEdit-app",

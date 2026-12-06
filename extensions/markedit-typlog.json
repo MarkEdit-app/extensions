@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-typlog",
+  "group": "export",
   "name": "Typlog Publisher",
   "description": "Create and update Typlog drafts from Markdown, with local image uploads, captions, tags, and author selection.",
   "author": "haohailong",

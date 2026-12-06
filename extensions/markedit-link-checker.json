@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-link-checker",
+  "group": "writing",
   "name": "Link Checker",
   "description": "Find broken links, anchors, and file references in the current document.",
   "author": "akurach",

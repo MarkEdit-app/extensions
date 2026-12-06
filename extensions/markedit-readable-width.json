@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-readable-width",
+  "group": "display",
   "name": "Readable Width",
   "description": "Keeps the editor at a readable maximum width and centers it when the window is wider.",
   "author": "MarkEdit-app",

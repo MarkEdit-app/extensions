@@ -28,10 +28,22 @@ const ALERTS = {
 // The general guidance shown once below the header; body is trusted HTML (contains a link).
 const NOTE_BODY = 'CSS themes work like built-in themes: choose your light and dark themes in <strong>Settings</strong> (MarkEdit v1.38.0+). JavaScript extensions and themes still require a restart after installation. For extension development, see the <a href="https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api">MarkEdit API</a>.';
 
+const GROUP_LABELS = new Map([
+  ['editing', 'Editing'],
+  ['writing', 'Writing & Review'],
+  ['navigation', 'Navigation'],
+  ['display', 'Display & Preview'],
+  ['export', 'Export & Publishing'],
+  ['utility', 'Utilities'],
+]);
+
 const SECTIONS = [
-  { id: 'extensions', label: 'Extensions', hint: 'Plugins that customize the editor\'s behavior', isMatch: (entry) => entry.category !== 'theme' },
+  ...Array.from(GROUP_LABELS, ([group, label]) => ({
+    id: `group-${group}`, label,
+    isMatch: entry => entry.category !== 'theme' && (GROUP_LABELS.has(entry.group) ? entry.group : 'utility') === group,
+  })),
   // tip is trusted HTML (author-controlled), rendered without escaping.
-  { id: 'themes', label: 'Themes', hint: 'Color schemes that customize the editor\'s appearance', tip: 'Installed CSS themes appear alongside built-in themes in <strong>Settings</strong>. Switch your light and dark themes there without restarting.</p><p>For new themes and personal color customizations, prefer <a href="https://github.com/MarkEdit-app/MarkEdit/wiki/Theming">CSS theming</a>: one stylesheet, semantic color controls, and no JavaScript framework. Existing <a href="https://github.com/MarkEdit-app/MarkEdit-theming">JavaScript themes</a> remain supported with their own settings.', isMatch: (entry) => entry.category === 'theme' },
+  { id: 'themes', label: 'Themes', tip: 'Installed CSS themes appear alongside built-in themes in <strong>Settings</strong>. Switch your light and dark themes there without restarting.</p><p>For new themes and personal color customizations, prefer <a href="https://github.com/MarkEdit-app/MarkEdit/wiki/Theming">CSS theming</a>: one stylesheet, semantic color controls, and no JavaScript framework. Existing <a href="https://github.com/MarkEdit-app/MarkEdit-theming">JavaScript themes</a> remain supported with their own settings.', isMatch: (entry) => entry.category === 'theme' },
 ];
 
 function escapeHTML(value) {
@@ -178,27 +190,26 @@ function renderCard(extension) {
   });
 }
 
-function renderSection({ id, label, hint, tip }, items) {
+function renderSection({ id, label, tip }, items) {
   if (items.length === 0) {
     return '';
   }
 
   const cards = items.map(renderCard).join('');
-  const note = hint ? ` <span class="group-note">(${escapeHTML(hint)})</span>` : '';
   const footer = tip ? renderAlert('tip', tip) : '';
-  return `<section id="${id}" class="group"><h2 class="group-title">${escapeHTML(label)}${note}</h2><div class="grid">${cards}</div>${footer}</section>`;
+  return `<section id="${id}" class="group"><h2 class="group-title">${escapeHTML(label)}</h2><div class="grid">${cards}</div>${footer}</section>`;
 }
 
 function renderNav(populated) {
-  if (populated.length < 2) {
+  if (populated.length === 0) {
     return '';
   }
 
-  const links = populated
-    .map(({ section, items }) => `<a href="#${section.id}">${escapeHTML(section.label)} <span class="nav-count">${items.length}</span></a>`)
+  const options = populated
+    .map(({ section, items }) => `<option value="${section.id}">${escapeHTML(section.label)} (${items.length})</option>`)
     .join('');
 
-  return `<nav class="jump">${links}</nav>`;
+  return `<select class="jump" aria-label="Jump to group"><option value="" selected disabled>Group</option>${options}</select>`;
 }
 
 function compareEntries(lhs, rhs) {

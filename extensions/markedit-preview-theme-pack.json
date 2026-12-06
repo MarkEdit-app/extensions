@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-preview-theme-pack",
+  "group": "display",
   "name": "Preview Theme Pack",
   "description": "Five switchable preview themes for Markdown View Modes, with folding levels, sticky table headers, and themed HTML export. Requires Markdown View Modes.",
   "author": "fast01",

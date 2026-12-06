@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-hitl-review",
+  "group": "writing",
   "name": "HITL Review",
   "description": "Human-in-the-loop review with multi-reviewer attribution.",
   "author": "beauzone",

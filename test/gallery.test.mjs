@@ -55,7 +55,7 @@ test('dual-file themes display and sort by the CSS release while keeping ID-base
   assert.ok(html.includes('href="markedit://install-extension?id=dual"'));
 });
 
-test('gallery uses the app Discover order', () => {
+test('gallery keeps Discover order within a group', () => {
   const entry = (id, fields = {}) => ({
     id,
     name: fields.name ?? id,
@@ -98,4 +98,30 @@ test('gallery uses the app Discover order', () => {
     'theme-2',
     'theme-10',
   ]);
+});
+
+test('Group dropdown in the header links to populated sections, with a single card per entry', () => {
+  const entries = [
+    ['paper', 'theme'], ['paste', 'extension', 'editing'], ['writer', 'extension', 'writing'],
+    ['formatter', 'extension', 'editing'], ['legacy', 'extension'], ['future', 'extension', 'unknown'],
+  ];
+
+  const html = renderGallery({
+    generatedAt: '2026-12-06T00:00:00Z',
+    extensions: entries.map(([id, category, group]) => ({
+      id, category, group, name: id, description: id, author: 'Author', homepage: 'https://example.com', latest: { version: '1' },
+    })),
+  });
+
+  const header = html.match(/<header>([\s\S]*?)<\/header>/)[1];
+  const menu = header.match(/<select class="jump" aria-label="Jump to group">([\s\S]*?)<\/select>/)[1];
+  const sections = [...html.matchAll(/<section id="([^"]+)" class="group">([\s\S]*?)<\/section>/g)];
+  assert.deepEqual(sections.map(([, id, body]) => [id, [...body.matchAll(/<article id="([^"]+)"/g)].map(match => match[1])]), [
+    ['group-editing', ['formatter', 'paste']], ['group-writing', ['writer']], ['group-utility', ['future', 'legacy']], ['themes', ['paper']],
+  ]);
+
+  assert.match(menu, /<option value="" selected disabled>Group<\/option>/);
+  assert.deepEqual([...menu.matchAll(/<option value="([^"]+)">[^<]*\((\d+)\)<\/option>/g)].map(match => match.slice(1)),
+    [['group-editing', '2'], ['group-writing', '1'], ['group-utility', '2'], ['themes', '1']]);
+  assert.ok(header.indexOf('</select>') < header.indexOf('class="submit"'));
 });

@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-pika",
+  "group": "export",
   "name": "Pika",
   "description": "Sync Markdown drafts to Pika and publish with automatic image uploads.",
   "author": "alexsereno",

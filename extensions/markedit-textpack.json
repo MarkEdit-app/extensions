@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-textpack",
+  "group": "export",
   "name": "Textpack Export",
   "description": "Export Markdown as a TextBundle v2 .textpack archive with local assets.",
   "author": "haohailong",

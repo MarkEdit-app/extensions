@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-smart-list",
+  "group": "editing",
   "name": "Smart List",
   "description": "Smarter list indentation and automatic numbering.",
   "author": "MarkEdit-app",

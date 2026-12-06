@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-reference-style-links",
+  "group": "editing",
   "name": "Reference Style Links",
   "description": "Quick insertion of reference-style links.",
   "author": "MarkEdit-app",
