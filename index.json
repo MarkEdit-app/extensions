@@ -890,6 +890,28 @@
       }
     },
     {
+      "id": "markedit-theme-neon-noir",
+      "name": "Neon Noir Theme",
+      "description": "Neon Noir Light and Dark with cool blue and violet colors, inspired by Xcode.",
+      "author": "MarkEdit-app",
+      "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-neon-noir",
+      "colorScheme": "both",
+      "colorPatterns": [
+        "#eaf4ff,#2a2532,#8a35d8,#8a35d8,#a8511a,#676c81",
+        "#002f53,#f4f2f9,#c9a1fe,#c9a1fe,#ff981f,#adb4ce"
+      ],
+      "addedDate": "2026-12-06T00:00:00Z",
+      "category": "theme",
+      "latest": {
+        "version": "1.0.0",
+        "date": "2026-12-06T00:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-neon-noir/releases/download/v1.0.0/markedit-theme-neon-noir.css",
+        "sha256": "cbca9f79cfa558be4fec392787b3a391bc00d33ba08c866fd1c74e80ab8069f8",
+        "minAppVersion": "1.38.0",
+        "notes": "Initial release."
+      }
+    },
+    {
       "id": "markedit-theme-noctis-lilac",
       "name": "Noctis Lilac Theme",
       "description": "A light theme with a lilac background, from the Noctis family.",
@@ -1064,6 +1086,28 @@
         "sha256": "79cd6fd617ab5d5707ec3fb6e779818c28ebb6fe12600be1bf48ec92968c76b6",
         "minAppVersion": "1.38.0",
         "notes": "Keep selections visible in inline code"
+      }
+    },
+    {
+      "id": "markedit-theme-sunrise",
+      "name": "Sunrise Theme",
+      "description": "Sunrise Light and Dark with warm golden colors, inspired by Xcode.",
+      "author": "MarkEdit-app",
+      "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-sunrise",
+      "colorScheme": "both",
+      "colorPatterns": [
+        "#fff1e7,#292923,#747216,#747216,#c02367,#746d64",
+        "#3a1d00,#ebf9e1,#eba800,#eba800,#00dc92,#bfb48d"
+      ],
+      "addedDate": "2026-12-06T00:00:00Z",
+      "category": "theme",
+      "latest": {
+        "version": "1.0.0",
+        "date": "2026-12-06T00:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sunrise/releases/download/v1.0.0/markedit-theme-sunrise.css",
+        "sha256": "c644d5cc6be1d52e8b99cb11cbf6cb08661c3fc6ddcb4876ff8f4b7656e8f388",
+        "minAppVersion": "1.38.0",
+        "notes": "Initial release."
       }
     },
     {
