@@ -153,6 +153,10 @@ for (const { category, dir, validate } of sources) {
     // category is derived from the folder, not stored in the source file.
     const { $schema, versions: _history, cssVersions: _cssHistory, ...fields } = data;
     const entry = { ...fields, category, latest: indexRelease(data.versions[0]) };
+    if (category === 'extension') {
+      entry.group = data.group ?? 'utility';
+    }
+
     if (data.cssVersions !== undefined) {
       entry.latestCss = indexRelease(data.cssVersions[0]);
     }

@@ -73,6 +73,41 @@ test('source and feed schemas accept CSS only for themes with a minimum app vers
   assert.equal(index({ ...dualFeed, extensions: [{ ...dualFeed.extensions[0], latest }] }), false);
 });
 
+test('build emits extension groups, defaults to utility, and leaves themes ungrouped', context => {
+  const root = temporaryRegistry(context);
+  mkdirSync(join(root, 'extensions'));
+
+  const writeEntry = (dir, id, fields) => writeFileSync(join(root, dir, `${id}.json`), JSON.stringify({
+    id, name: id, description: 'Example', author: 'Example', homepage: 'https://example.com',
+    versions: [{ ...script, sha256: 'a'.repeat(64) }], ...fields,
+  }));
+
+  const build = () => spawnSync(process.execPath, ['scripts/build.mjs'], {
+    cwd: root, encoding: 'utf8', env: { CHECK_INTEGRITY: 'false' },
+  });
+
+  const palette = { colorScheme: 'light', colorPatterns: ['#fff'] };
+  writeEntry('extensions', 'outline', { group: 'navigation' });
+  writeEntry('extensions', 'tools', {});
+  writeEntry('themes', 'paper', palette);
+
+  const result = build();
+  assert.equal(result.status, 0, result.stderr);
+
+  const { extensions } = JSON.parse(readFileSync(join(root, 'index.json'), 'utf8'));
+  assert.deepEqual(extensions.map(({ id, group }) => [id, group]), [
+    ['outline', 'navigation'], ['paper', undefined], ['tools', 'utility'],
+  ]);
+
+  writeEntry('extensions', 'outline', { group: 'navigaton' });
+  writeEntry('themes', 'paper', { ...palette, group: 'display' });
+
+  const invalid = build();
+  assert.equal(invalid.status, 1);
+  assert.match(invalid.stderr, /outline\.json: \/group/);
+  assert.match(invalid.stderr, /paper\.json: .*additional properties/);
+});
+
 test('published formats stay stable while CSS alternatives get an independent history', context => {
   const root = temporaryRegistry(context);
   const writeTheme = (release, cssVersions) => writeFileSync(join(root, 'themes', 'paper.json'), JSON.stringify({

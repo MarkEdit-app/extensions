@@ -68,6 +68,12 @@
       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
       "description": "Unique identifier; kebab-case; must equal the filename."
     },
+    "group": {
+      "type": "string",
+      "enum": ["editing", "writing", "navigation", "display", "export", "utility"],
+      "default": "utility",
+      "description": "Recommended browse group. Choose the extension's primary user task."
+    },
     "name": {
       "type": "string",
       "pattern": "\\S",

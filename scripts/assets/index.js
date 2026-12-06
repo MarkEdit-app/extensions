@@ -49,7 +49,7 @@ const formatLocalDate = (isoString, options) => {
   const scrollToTarget = (target) => {
     stopScrolling();
     const current = window.scrollY;
-    const destination = target.getBoundingClientRect().top + current - 14;
+    const destination = target.getBoundingClientRect().top + current - parseFloat(getComputedStyle(target).scrollMarginTop);
 
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
       window.scrollTo(0, destination);
@@ -69,6 +69,30 @@ const formatLocalDate = (isoString, options) => {
   };
 
   const getHashTarget = (hash) => document.getElementById(hash.slice(1));
+  const jumpTo = (target) => {
+    const hash = `#${target.id}`;
+    if (location.hash !== hash) {
+      history.pushState(null, '', hash);
+    }
+
+    addHighlight(target);
+    scrollToTarget(target);
+  };
+
+  const menu = document.querySelector('select.jump');
+  menu?.addEventListener('change', () => {
+    const section = document.getElementById(menu.value);
+    menu.value = '';
+    if (!section) {
+      return;
+    }
+
+    const heading = section.querySelector('.group-title');
+    heading?.setAttribute('tabindex', '-1');
+    heading?.focus({ preventScroll: true });
+    jumpTo(section);
+  });
+
   addEventListener('popstate', () => {
     stopScrolling();
     addHighlight(getHashTarget(location.hash));
@@ -82,9 +106,13 @@ const formatLocalDate = (isoString, options) => {
 
   document.addEventListener('click', (event) => {
     const link = event.target instanceof Element
-      ? event.target.closest('.jump a[href^="#"], .permalink[href^="#"]')
+      ? event.target.closest('.permalink[href^="#"]')
       : null;
     if (!link) {
+      return;
+    }
+
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
       return;
     }
 
@@ -96,12 +124,7 @@ const formatLocalDate = (isoString, options) => {
 
     event.preventDefault();
     event.stopPropagation();
-    if (location.hash !== hash) {
-      history.pushState(null, '', hash);
-    }
-
-    addHighlight(target);
-    scrollToTarget(target);
+    jumpTo(target);
   });
 
   addHighlight(getHashTarget(location.hash));

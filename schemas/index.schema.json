@@ -81,6 +81,11 @@
             "enum": ["extension", "theme"],
             "description": "Entry kind. Themes only customize the editor's appearance."
           },
+          "group": {
+            "type": "string",
+            "enum": ["editing", "writing", "navigation", "display", "export", "utility"],
+            "description": "Extension browse group. Defaults to utility; absent for themes."
+          },
           "name": {
             "type": "string",
             "pattern": "\\S",
@@ -158,7 +163,8 @@
           }
         },
         "then": {
-          "required": ["colorScheme", "colorPatterns"]
+          "required": ["colorScheme", "colorPatterns"],
+          "not": { "required": ["group"] }
         },
         "else": {
           "properties": {

@@ -18,6 +18,7 @@ The folder an entry lives in determines its kind, so an entry's `category` (`ext
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-preview",
+  "group": "display",
   "name": "Markdown View Modes",
   "description": "Edit with hidden syntax or preview Markdown side by side or as an overlay.",
   "author": "MarkEdit-app",
@@ -43,6 +44,19 @@ The folder an entry lives in determines its kind, so an entry's `category` (`ext
 - `sha256` pins the exact bytes at `url`.
 - `minAppVersion` is the lowest MarkEdit version a build supports and is carried into `latest`. It defaults to `1.0.0` for JavaScript; every CSS release must explicitly specify `1.38.0` or later.
 - `notes` (optional) is a short release note carried into `latest`; it defaults to `Initial release.` for a first submission.
+
+### Extension groups
+
+For entries under `extensions/`, `group` is optional but recommended. Choose one group by the main task a user would look for. For example, a PDF exporter belongs in `export` even if it uses a preview to generate its output. If omitted, the feed uses `utility`. Do not set `group` on themes; they already have their own category.
+
+| Group | Use for |
+| --- | --- |
+| `editing` | Inserting, selecting, formatting, or transforming text and Markdown. |
+| `writing` | Drafting, proofreading, and reviewing a document. |
+| `navigation` | Moving around a document, between files, or through version history. |
+| `display` | Changing how editor content is displayed or previewed. |
+| `export` | Exporting documents or publishing them to another service. |
+| `utility` | General-purpose tools and workflows that don't fit the groups above. |
 
 ### Themes
 

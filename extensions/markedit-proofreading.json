@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-proofreading",
+  "group": "writing",
   "name": "Proofreading",
   "description": "On-device grammar checker based on Harper.",
   "author": "MarkEdit-app",

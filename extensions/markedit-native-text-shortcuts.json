@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-native-text-shortcuts",
+  "group": "navigation",
   "name": "Native Text Shortcuts",
   "description": "Makes MarkEdit’s Option+Arrow Key text navigation behave like native macOS text fields.",
   "author": "Nigelw",

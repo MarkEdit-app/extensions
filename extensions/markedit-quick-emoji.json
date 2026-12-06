@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-quick-emoji",
+  "group": "editing",
   "name": "Quick Emoji",
   "description": "Converts emoticons into emoji as you type.",
   "author": "MarkEdit-app",

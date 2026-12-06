@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-devtools",
+  "group": "utility",
   "name": "Dev Tools",
   "description": "Base64, UUID, hashing, and other developer utilities.",
   "author": "MarkEdit-app",

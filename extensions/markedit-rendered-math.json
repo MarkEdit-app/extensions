@@ -1,6 +1,7 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-rendered-math",
+  "group": "display",
   "name": "Rendered Math",
   "description": "Render math inline using mathjax.",
   "author": "lewallen",
