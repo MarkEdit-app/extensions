@@ -890,6 +890,27 @@
       }
     },
     {
+      "id": "markedit-theme-monokai-pro",
+      "name": "Monokai Pro (CE)",
+      "description": "A community port of Monokai Pro's default dark palette.",
+      "author": "MarkEdit-app",
+      "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-monokai-pro",
+      "colorScheme": "dark",
+      "colorPatterns": [
+        "#2d2a2e,#fcfcfa,#a9dc76,#ff6188,#ffd866,#939293"
+      ],
+      "addedDate": "2026-12-06T03:00:00Z",
+      "category": "theme",
+      "latest": {
+        "version": "1.0.0",
+        "date": "2026-12-06T03:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-monokai-pro/releases/download/v1.0.0/markedit-theme-monokai-pro.css",
+        "sha256": "a6d6f84141ac457e14f41716448bc4d0ee7046b4cbc7f93b559e352bd7c1473c",
+        "minAppVersion": "1.38.0",
+        "notes": "Initial release."
+      }
+    },
+    {
       "id": "markedit-theme-neon-noir",
       "name": "Neon Noir Theme",
       "description": "Neon Noir Light and Dark with cool blue and violet colors, inspired by Xcode.",

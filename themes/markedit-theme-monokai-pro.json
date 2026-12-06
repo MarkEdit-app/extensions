@@ -12,10 +12,12 @@
   "versions": [
     {
       "version": "1.0.0",
+      "date": "2026-12-06T03:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-monokai-pro/releases/download/v1.0.0/markedit-theme-monokai-pro.css",
       "sha256": "a6d6f84141ac457e14f41716448bc4d0ee7046b4cbc7f93b559e352bd7c1473c",
       "minAppVersion": "1.38.0",
       "notes": "Initial release."
     }
-  ]
+  ],
+  "addedDate": "2026-12-06T03:00:00Z"
 }
