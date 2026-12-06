@@ -209,7 +209,7 @@ function renderNav(populated) {
     .map(({ section, items }) => `<option value="${section.id}">${escapeHTML(section.label)} (${items.length})</option>`)
     .join('');
 
-  return `<select class="jump" aria-label="Jump to group"><option value="" selected disabled>Group</option>${options}</select>`;
+  return `<select class="jump" aria-label="Jump to category"><option value="" selected disabled>Category</option>${options}</select>`;
 }
 
 function compareEntries(lhs, rhs) {
