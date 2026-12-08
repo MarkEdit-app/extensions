@@ -4,6 +4,7 @@
   "group": "editing",
   "name": "Enhanced Paste",
   "description": "Converts pasted HTML and other content to Markdown.",
+  "keywords": "clipboard, html to markdown, rich text, paste images, link titles, url, plain text, turndown",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-enhanced-paste",
   "addedDate": "2026-07-09T11:00:00Z",

@@ -4,6 +4,7 @@
   "group": "editing",
   "name": "Smart List",
   "description": "Smarter list indentation and automatic numbering.",
+  "keywords": "ordered lists, numbered lists, nested lists, bullets, indentation, outdent, renumbering, tab",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-smart-list",
   "versions": [

@@ -94,6 +94,12 @@
       "pattern": "\\S",
       "description": "One-line summary; must not be blank."
     },
+    "keywords": {
+      "type": "string",
+      "maxLength": 256,
+      "pattern": "^\\s*[^,\\s][^,]*(?:,\\s*[^,\\s][^,]*)*$",
+      "description": "Optional comma-separated search keywords; terms must not be blank."
+    },
     "author": {
       "type": "string",
       "pattern": "\\S",

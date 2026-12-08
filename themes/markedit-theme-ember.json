@@ -3,6 +3,7 @@
   "id": "markedit-theme-ember",
   "name": "Ember Theme",
   "description": "Ember Light and Dark with warm backgrounds and orange accents, inspired by Xcode.",
+  "keywords": "xcode, light, dark, warm, orange, red, rust, earthy",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-ember",
   "colorScheme": "both",

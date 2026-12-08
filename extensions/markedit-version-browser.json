@@ -4,6 +4,7 @@
   "group": "navigation",
   "name": "Version Browser",
   "description": "Browse version history with nicely rendered diffs.",
+  "keywords": "document history, saved versions, compare, diff, restore, revisions, unified diff, split diff",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-version-browser",
   "versions": [

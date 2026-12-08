@@ -21,6 +21,7 @@ The folder an entry lives in determines its kind, so an entry's `category` (`ext
   "group": "display",
   "name": "Markdown View Modes",
   "description": "Edit with hidden syntax or preview Markdown side by side or as an overlay.",
+  "keywords": "preview, live preview, reading mode",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-preview",
   "addedDate": "2026-07-09T11:00:00Z",
@@ -37,6 +38,7 @@ The folder an entry lives in determines its kind, so an entry's `category` (`ext
 ```
 
 - `id` is kebab-case and must equal the filename.
+- `keywords` is a comma-separated string of nonblank search terms, up to 256 characters.
 - `addedDate` is the UTC hour when the entry was first checked into the registry. The publish workflow adds it after merge.
 - `versions` lists builds newest-first; the newest becomes `latest` in `index.json`. Only the newest 5 are kept, every listed build is hash-checked. Existing JavaScript themes migrating to CSS can add `cssVersions`, described below.
 - `date` is the UTC hour when the version was checked into the registry, carried into `latest`. The publish workflow adds it after merge.
@@ -88,6 +90,7 @@ Example JavaScript theme entry:
   "id": "markedit-theme-catppuccin",
   "name": "Catppuccin",
   "description": "Soothing pastel theme for MarkEdit.",
+  "keywords": "pastel, latte, mocha",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin",
   "addedDate": "2026-07-09T14:00:00Z",

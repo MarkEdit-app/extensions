@@ -4,6 +4,7 @@
   "group": "editing",
   "name": "Vim Keybindings",
   "description": "Vim-style editing with modes and motions.",
+  "keywords": "vi, modal editing, normal mode, insert mode, visual mode, replace mode, motions, key mappings, keyboard navigation",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-vim",
   "addedDate": "2026-07-09T11:00:00Z",

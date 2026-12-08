@@ -4,6 +4,7 @@
   "group": "display",
   "name": "Markdown View Modes",
   "description": "Edit with hidden syntax or preview Markdown side by side or as an overlay.",
+  "keywords": "live preview, reading mode, split view, side by side, mixed mode, hidden syntax, inline rendering, mermaid, diagrams, math, latex, katex, html, quick look",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-preview",
   "addedDate": "2026-07-09T11:00:00Z",

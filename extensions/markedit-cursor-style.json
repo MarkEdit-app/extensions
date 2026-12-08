@@ -4,6 +4,7 @@
   "group": "display",
   "name": "Cursor Style",
   "description": "Customize the cursor with bar, underline, and block styles, colors, and blinking.",
+  "keywords": "caret, insertion point, block cursor, underline cursor, bar cursor, blinking, cursor color",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-cursor-style",
   "versions": [

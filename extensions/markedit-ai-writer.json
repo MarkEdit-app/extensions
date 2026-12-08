@@ -4,6 +4,7 @@
   "group": "writing",
   "name": "AI Writer",
   "description": "Writing assistant based on Apple Foundation Models.",
+  "keywords": "apple intelligence, foundation models, rewrite, rephrase, writing assistant, text improvement, custom prompts",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-ai-writer",
   "addedDate": "2026-07-09T11:00:00Z",
