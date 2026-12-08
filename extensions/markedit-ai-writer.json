@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-ai-writer",
   "group": "writing",
+  "icon": "wand.and.stars",
   "name": "AI Writer",
   "description": "Writing assistant based on Apple Foundation Models.",
   "keywords": "apple intelligence, foundation models, rewrite, rephrase, writing assistant, text improvement, custom prompts",

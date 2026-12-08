@@ -86,6 +86,11 @@
             "enum": ["editing", "writing", "navigation", "display", "export", "utility"],
             "description": "Extension browse group. Defaults to utility; absent for themes."
           },
+          "icon": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)*$",
+            "description": "Optional name of an SF Symbol available in macOS 26.0, e.g. eye."
+          },
           "name": {
             "type": "string",
             "pattern": "\\S",
@@ -170,7 +175,7 @@
         },
         "then": {
           "required": ["colorScheme", "colorPatterns"],
-          "not": { "required": ["group"] }
+          "properties": { "group": false, "icon": false }
         },
         "else": {
           "properties": {

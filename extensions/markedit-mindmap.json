@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-mindmap",
   "group": "display",
+  "icon": "point.bottomleft.forward.to.arrow.triangle.scurvepath",
   "name": "Mind Map",
   "description": "Interactive mind maps for Markdown documents.",
   "keywords": "markmap, brainstorming, outline visualization, diagram, branches, zoom, export",

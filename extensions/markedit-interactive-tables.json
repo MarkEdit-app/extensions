@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-interactive-tables",
   "group": "editing",
+  "icon": "tablecells.badge.ellipsis",
   "name": "Interactive Tables",
   "description": "Create and edit Markdown tables visually, without wrestling with pipes and dashes.",
   "keywords": "table editor, visual editing, cells, rows, columns, grid, alignment, table creation",

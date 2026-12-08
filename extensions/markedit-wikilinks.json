@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-wikilinks",
   "group": "navigation",
+  "icon": "books.vertical",
   "name": "Wikilinks",
   "description": "Adds [[wikilinks]] syntax for linking notes.",
   "author": "nuc",

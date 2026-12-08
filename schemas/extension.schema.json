@@ -74,6 +74,11 @@
       "default": "utility",
       "description": "Recommended browse group. Choose the extension's primary user task."
     },
+    "icon": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)*$",
+      "description": "Optional name of an SF Symbol available in macOS 26.0, e.g. eye."
+    },
     "name": {
       "type": "string",
       "pattern": "\\S",

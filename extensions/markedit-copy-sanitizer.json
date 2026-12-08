@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-copy-sanitizer",
   "group": "editing",
+  "icon": "eraser",
   "name": "Copy Sanitizer",
   "description": "Sanitizes copied content based on rules.",
   "keywords": "clipboard, copy cleanup, sanitize, regex, regular expressions, text replacement, mailto",
