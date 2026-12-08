@@ -4,6 +4,7 @@
   "group": "display",
   "name": "Readable Width",
   "description": "Keeps the editor at a readable maximum width and centers it when the window is wider.",
+  "keywords": "line length, max width, centered editor, margins, narrow column, reading comfort, preview width",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-readable-width",
   "versions": [

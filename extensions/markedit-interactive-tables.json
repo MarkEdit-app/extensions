@@ -4,6 +4,7 @@
   "group": "editing",
   "name": "Interactive Tables",
   "description": "Create and edit Markdown tables visually, without wrestling with pipes and dashes.",
+  "keywords": "table editor, visual editing, cells, rows, columns, grid, alignment, table creation",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-interactive-tables",
   "featured": true,

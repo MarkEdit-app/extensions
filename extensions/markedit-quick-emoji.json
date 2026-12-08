@@ -4,6 +4,7 @@
   "group": "editing",
   "name": "Quick Emoji",
   "description": "Converts emoticons into emoji as you type.",
+  "keywords": "emoticons, smileys, autocomplete, suggestions, text replacement, custom mappings",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-quick-emoji",
   "addedDate": "2026-08-10T09:00:00Z",

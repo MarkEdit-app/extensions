@@ -108,6 +108,85 @@ test('build emits extension groups, defaults to utility, and leaves themes ungro
   assert.match(invalid.stderr, /paper\.json: .*additional properties/);
 });
 
+test('source and feed schemas validate keyword format and length', () => {
+  const ajv = new Ajv({ strict: false });
+  addFormats(ajv);
+
+  const schema = name => ajv.compile(JSON.parse(readFileSync(new URL(`../schemas/${name}.schema.json`, import.meta.url), 'utf8')));
+  const index = schema('index');
+  const latest = { ...script, sha256: 'a'.repeat(64) };
+  const cases = [
+    ['preview', true],
+    ['live preview,reading mode', true],
+    [' preview , reading mode ', true],
+    ['\u9884\u89c8, caf\u00e9', true],
+    ['a'.repeat(256), true],
+    ['a'.repeat(257), false],
+    ['', false],
+    [' \t\n ', false],
+    [',preview', false],
+    ['preview,', false],
+    ['preview,,markdown', false],
+    ['preview, \t ,markdown', false],
+  ];
+
+  for (const category of ['extension', 'theme']) {
+    const validate = schema(category);
+    for (const [keywords, valid] of cases) {
+      const entry = {
+        id: 'sample', name: 'Sample', description: 'Example', author: 'Example', homepage: 'https://example.com',
+        keywords,
+        ...(category === 'theme' ? { colorScheme: 'light', colorPatterns: ['#fff'] } : {}),
+      };
+
+      assert.equal(validate({ ...entry, versions: [latest] }), valid, `${category} source: ${JSON.stringify(keywords)}`);
+      assert.equal(index({ schemaVersion: 1, extensions: [{ ...entry, category, latest }] }), valid, `${category} feed: ${JSON.stringify(keywords)}`);
+    }
+  }
+});
+
+test('build preserves optional string keywords for extensions and themes', context => {
+  const root = temporaryRegistry(context);
+  mkdirSync(join(root, 'extensions'));
+
+  const keywords = 'preview, Live Preview, reading mode';
+  const writeEntry = (category, id, fields) => writeFileSync(join(root, `${category}s`, `${id}.json`), JSON.stringify({
+    id, name: id, description: 'Example', author: 'Example', homepage: 'https://example.com',
+    versions: [{ ...script, sha256: 'a'.repeat(64) }],
+    ...(category === 'theme' ? { colorScheme: 'light', colorPatterns: ['#fff'] } : {}),
+    ...fields,
+  }));
+
+  const build = () => spawnSync(process.execPath, ['scripts/build.mjs'], {
+    cwd: root, encoding: 'utf8', env: { CHECK_INTEGRITY: 'false' },
+  });
+
+  for (const category of ['extension', 'theme']) {
+    writeEntry(category, `${category}-keywords`, { keywords });
+    writeEntry(category, `${category}-plain`, {});
+  }
+
+  const result = build();
+  assert.equal(result.status, 0, result.stderr);
+
+  const { extensions } = JSON.parse(readFileSync(join(root, 'index.json'), 'utf8'));
+  for (const category of ['extension', 'theme']) {
+    assert.equal(extensions.find(entry => entry.id === `${category}-keywords`).keywords, keywords);
+    assert.equal(Object.hasOwn(extensions.find(entry => entry.id === `${category}-plain`), 'keywords'), false);
+  }
+
+  for (const invalidKeywords of [['preview', 'markdown'], 42, null]) {
+    for (const category of ['extension', 'theme']) {
+      writeEntry(category, `${category}-keywords`, { keywords: invalidKeywords });
+    }
+
+    const invalid = build();
+    assert.equal(invalid.status, 1);
+    assert.match(invalid.stderr, /extension-keywords\.json: \/keywords must be string/);
+    assert.match(invalid.stderr, /theme-keywords\.json: \/keywords must be string/);
+  }
+});
+
 test('published formats stay stable while CSS alternatives get an independent history', context => {
   const root = temporaryRegistry(context);
   const writeTheme = (release, cssVersions) => writeFileSync(join(root, 'themes', 'paper.json'), JSON.stringify({

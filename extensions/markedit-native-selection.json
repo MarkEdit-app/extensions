@@ -4,6 +4,7 @@
   "group": "editing",
   "name": "Native Selection",
   "description": "macOS-style text selections.",
+  "keywords": "selection highlight, selection background, full height, caret, blinking cursor, macos appearance",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-native-selection",
   "versions": [

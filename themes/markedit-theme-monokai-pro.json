@@ -3,6 +3,7 @@
   "id": "markedit-theme-monokai-pro",
   "name": "Monokai Pro (CE)",
   "description": "A community port of Monokai Pro's default dark palette.",
+  "keywords": "dark, monokai, charcoal, vivid, pink, yellow, green, community edition",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-theme-monokai-pro",
   "colorScheme": "dark",
