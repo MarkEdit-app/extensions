@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-highlight",
   "group": "editing",
+  "icon": "highlighter",
   "name": "Text Highlight",
   "description": "Adds ==highlight== syntax for marking text.",
   "keywords": "highlighter, marker, emphasis, marked text, double equals",

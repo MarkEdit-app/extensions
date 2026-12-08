@@ -4,6 +4,7 @@
     {
       "id": "markedit-ai-writer",
       "group": "writing",
+      "icon": "wand.and.stars",
       "name": "AI Writer",
       "description": "Writing assistant based on Apple Foundation Models.",
       "keywords": "apple intelligence, foundation models, rewrite, rephrase, writing assistant, text improvement, custom prompts",
@@ -23,6 +24,7 @@
     {
       "id": "markedit-authorship",
       "group": "writing",
+      "icon": "signature",
       "name": "AI Authorship",
       "description": "Marks AI-written text with a rainbow gradient, iA Writer style.",
       "author": "cinkoman",
@@ -40,6 +42,7 @@
     {
       "id": "markedit-autosave",
       "group": "utility",
+      "icon": "arrow.down.doc",
       "name": "AutoSave",
       "description": "Per-document periodic AutoSave with an initial save prompt, preset and custom intervals, and optional settings.json support.",
       "author": "arthurlee116",
@@ -58,6 +61,7 @@
     {
       "id": "markedit-bidirectional-preview-sync",
       "group": "display",
+      "icon": "arrow.left.arrow.right",
       "name": "Bidirectional Preview Sync",
       "description": "Keeps the scroll position of MarkEdit's editor and preview panes synced in both directions.",
       "author": "Nigelw",
@@ -75,6 +79,7 @@
     {
       "id": "markedit-copy-sanitizer",
       "group": "editing",
+      "icon": "eraser",
       "name": "Copy Sanitizer",
       "description": "Sanitizes copied content based on rules.",
       "keywords": "clipboard, copy cleanup, sanitize, regex, regular expressions, text replacement, mailto",
@@ -93,6 +98,7 @@
     {
       "id": "markedit-cursor-style",
       "group": "display",
+      "icon": "character.cursor.ibeam",
       "name": "Cursor Style",
       "description": "Customize the cursor with bar, underline, and block styles, colors, and blinking.",
       "keywords": "caret, insertion point, block cursor, underline cursor, bar cursor, blinking, cursor color",
@@ -111,6 +117,7 @@
     {
       "id": "markedit-devtools",
       "group": "utility",
+      "icon": "wrench.and.screwdriver",
       "name": "Dev Tools",
       "description": "Base64, UUID, hashing, and other developer utilities.",
       "keywords": "base64, uuid, encode, decode, url encoding, html entities, hashing, checksum, text case, uppercase, lowercase",
@@ -129,6 +136,7 @@
     {
       "id": "markedit-direct-preview",
       "group": "display",
+      "icon": "switch.2",
       "name": "Direct Preview",
       "description": "Adds a one-click Edit and Preview toggle to Preview Mode.",
       "author": "Squarelight-ai",
@@ -146,6 +154,7 @@
     {
       "id": "markedit-dot-fountain",
       "group": "writing",
+      "icon": "film",
       "name": "Dot Fountain",
       "description": "Fountain screenplay support: live screenplay formatting, a print-accurate preview pane, scene navigation, and document stats.",
       "author": "dyiapanis",
@@ -163,6 +172,7 @@
     {
       "id": "markedit-enhanced-paste",
       "group": "editing",
+      "icon": "doc.on.clipboard",
       "name": "Enhanced Paste",
       "description": "Converts pasted HTML and other content to Markdown.",
       "keywords": "clipboard, html to markdown, rich text, paste images, link titles, url, plain text, turndown",
@@ -182,6 +192,7 @@
     {
       "id": "markedit-export",
       "group": "export",
+      "icon": "square.and.arrow.up",
       "name": "PDF & HTML Export",
       "description": "Export Markdown to offline math HTML or local XeLaTeX PDF. PDF requires the companion helper.",
       "author": "chonngyi",
@@ -200,6 +211,7 @@
     {
       "id": "markedit-export-pdf-with-theme",
       "group": "export",
+      "icon": "paintbrush.pointed",
       "name": "Export PDF with Theme",
       "description": "Export the document as a PDF that keeps your editor theme, in light or dark. Requires Markdown View Modes.",
       "author": "NikhilMank",
@@ -217,6 +229,7 @@
     {
       "id": "markedit-file-explorer",
       "group": "navigation",
+      "icon": "folder",
       "name": "File Explorer",
       "description": "A VS Code-style file explorer sidebar: browse, open, create, rename and move files beside the editor.",
       "author": "dorkusprime",
@@ -235,6 +248,7 @@
     {
       "id": "markedit-highlight",
       "group": "editing",
+      "icon": "highlighter",
       "name": "Text Highlight",
       "description": "Adds ==highlight== syntax for marking text.",
       "keywords": "highlighter, marker, emphasis, marked text, double equals",
@@ -253,6 +267,7 @@
     {
       "id": "markedit-hitl-review",
       "group": "writing",
+      "icon": "person.2",
       "name": "HITL Review",
       "description": "Human-in-the-loop review with multi-reviewer attribution.",
       "author": "beauzone",
@@ -270,6 +285,7 @@
     {
       "id": "markedit-html-validate",
       "group": "utility",
+      "icon": "exclamationmark.triangle",
       "name": "HTML Validate",
       "description": "Finds raw HTML that silently breaks rendering, and reports where the rendered output stops.",
       "author": "johnhegs",
@@ -287,6 +303,7 @@
     {
       "id": "markedit-interactive-tables",
       "group": "editing",
+      "icon": "tablecells.badge.ellipsis",
       "name": "Interactive Tables",
       "description": "Create and edit Markdown tables visually, without wrestling with pipes and dashes.",
       "keywords": "table editor, visual editing, cells, rows, columns, grid, alignment, table creation",
@@ -306,6 +323,7 @@
     {
       "id": "markedit-language-data",
       "group": "display",
+      "icon": "curlybraces",
       "name": "Language Data",
       "description": "Inline HTML support and code block highlighting for programming languages.",
       "keywords": "syntax highlighting, fenced code blocks, programming languages, inline html, code colors",
@@ -325,6 +343,7 @@
     {
       "id": "markedit-link-checker",
       "group": "writing",
+      "icon": "link",
       "name": "Link Checker",
       "description": "Find broken links, anchors, and file references in the current document.",
       "author": "akurach",
@@ -342,6 +361,7 @@
     {
       "id": "markedit-mindmap",
       "group": "display",
+      "icon": "point.bottomleft.forward.to.arrow.triangle.scurvepath",
       "name": "Mind Map",
       "description": "Interactive mind maps for Markdown documents.",
       "keywords": "markmap, brainstorming, outline visualization, diagram, branches, zoom, export",
@@ -360,6 +380,7 @@
     {
       "id": "markedit-mte",
       "group": "editing",
+      "icon": "tablecells",
       "name": "Table Formatter",
       "description": "Formats and navigates Markdown tables (use \"Interactive Tables\" for richer table editing features).",
       "keywords": "markdown table editor, mte, pipe tables, cell navigation, tab, column alignment, rows, columns, table formatting",
@@ -378,6 +399,7 @@
     {
       "id": "markedit-native-selection",
       "group": "editing",
+      "icon": "selection.pin.in.out",
       "name": "Native Selection",
       "description": "macOS-style text selections.",
       "keywords": "selection highlight, selection background, full height, caret, blinking cursor, macos appearance",
@@ -396,6 +418,7 @@
     {
       "id": "markedit-native-text-shortcuts",
       "group": "navigation",
+      "icon": "option",
       "name": "Native Text Shortcuts",
       "description": "Makes MarkEdit’s Option+Arrow Key text navigation behave like native macOS text fields.",
       "author": "Nigelw",
@@ -413,6 +436,7 @@
     {
       "id": "markedit-outline-sidebar",
       "group": "navigation",
+      "icon": "list.bullet.indent",
       "name": "Outline Sidebar",
       "description": "A table-of-contents / outline sidebar for MarkEdit, usable in both edit and preview modes.",
       "author": "Nigelw",
@@ -430,6 +454,7 @@
     {
       "id": "markedit-pdf-export-pretty",
       "group": "export",
+      "icon": "printer",
       "name": "PDF Export (Pretty)",
       "description": "Export the current document as a nicely rendered PDF.",
       "author": "akurach",
@@ -447,6 +472,7 @@
     {
       "id": "markedit-pika",
       "group": "export",
+      "icon": "paperplane",
       "name": "Pika",
       "description": "Sync Markdown drafts to Pika and publish with automatic image uploads.",
       "author": "alexsereno",
@@ -465,6 +491,7 @@
     {
       "id": "markedit-prettier",
       "group": "editing",
+      "icon": "text.alignleft",
       "name": "Prettier Formatter",
       "description": "Formats Markdown documents with a consistent style.",
       "keywords": "prettify, autoformat, beautify, indentation, prose wrapping, line endings, commonmark, gfm, format document",
@@ -484,6 +511,7 @@
     {
       "id": "markedit-preview",
       "group": "display",
+      "icon": "eye",
       "name": "Markdown View Modes",
       "description": "Edit with hidden syntax or preview Markdown side by side or as an overlay.",
       "keywords": "live preview, reading mode, split view, side by side, mixed mode, hidden syntax, inline rendering, mermaid, diagrams, math, latex, katex, html, quick look",
@@ -503,6 +531,7 @@
     {
       "id": "markedit-preview-obsidian",
       "group": "display",
+      "icon": "square.stack.3d.up",
       "name": "Markdown View Modes (Obsidian)",
       "description": "Markdown View Modes with Obsidian syntax: callouts, highlights, comments, tags, embeds, and Quick Look wikilinks. Replaces Markdown View Modes, don't install both.",
       "author": "astrawrld",
@@ -520,6 +549,7 @@
     {
       "id": "markedit-preview-theme-pack",
       "group": "display",
+      "icon": "paintpalette",
       "name": "Preview Theme Pack",
       "description": "Five switchable preview themes for Markdown View Modes, with folding levels, sticky table headers, and themed HTML export. Requires Markdown View Modes.",
       "author": "fast01",
@@ -537,6 +567,7 @@
     {
       "id": "markedit-proofreading",
       "group": "writing",
+      "icon": "text.magnifyingglass",
       "name": "Proofreading",
       "description": "On-device grammar checker based on Harper.",
       "keywords": "grammar, spelling, spellcheck, typos, punctuation, harper, writing review, readability, dictionary, offline",
@@ -555,6 +586,7 @@
     {
       "id": "markedit-prose",
       "group": "writing",
+      "icon": "textformat.abc",
       "name": "Prose",
       "description": "Local English parts-of-speech highlighting and style suggestions. Turn off Inline Predictions before use.",
       "author": "alexsereno",
@@ -572,6 +604,7 @@
     {
       "id": "markedit-quick-emoji",
       "group": "editing",
+      "icon": "face.smiling",
       "name": "Quick Emoji",
       "description": "Converts emoticons into emoji as you type.",
       "keywords": "emoticons, smileys, autocomplete, suggestions, text replacement, custom mappings",
@@ -590,6 +623,7 @@
     {
       "id": "markedit-readable-width",
       "group": "display",
+      "icon": "arrow.left.and.right",
       "name": "Readable Width",
       "description": "Keeps the editor at a readable maximum width and centers it when the window is wider.",
       "keywords": "line length, max width, centered editor, margins, narrow column, reading comfort, preview width",
@@ -608,6 +642,7 @@
     {
       "id": "markedit-reference-style-links",
       "group": "editing",
+      "icon": "link.badge.plus",
       "name": "Reference Style Links",
       "description": "Quick insertion of reference-style links.",
       "keywords": "reference links, link definitions, named links, hyperlink, url, insert link, keyboard shortcut",
@@ -626,6 +661,7 @@
     {
       "id": "markedit-rendered-math",
       "group": "display",
+      "icon": "function",
       "name": "Rendered Math",
       "description": "Render math inline using mathjax.",
       "author": "lewallen",
@@ -643,6 +679,7 @@
     {
       "id": "markedit-smart-list",
       "group": "editing",
+      "icon": "list.number",
       "name": "Smart List",
       "description": "Smarter list indentation and automatic numbering.",
       "keywords": "ordered lists, numbered lists, nested lists, bullets, indentation, outdent, renumbering, tab",
@@ -661,6 +698,7 @@
     {
       "id": "markedit-textpack",
       "group": "export",
+      "icon": "shippingbox",
       "name": "Textpack Export",
       "description": "Export Markdown as a TextBundle v2 .textpack archive with local assets.",
       "author": "haohailong",
@@ -1268,6 +1306,7 @@
     {
       "id": "markedit-typlog",
       "group": "export",
+      "icon": "square.and.pencil",
       "name": "Typlog Publisher",
       "description": "Create and update Typlog drafts from Markdown, with local image uploads, captions, tags, and author selection.",
       "author": "haohailong",
@@ -1286,6 +1325,7 @@
     {
       "id": "markedit-vector-pdf",
       "group": "export",
+      "icon": "point.topleft.down.to.point.bottomright.curvepath",
       "name": "Vector PDF Export",
       "description": "Export to a vector PDF that matches the preview, with a live preview dialog: selectable text (incl. CJK), KaTeX math, Mermaid diagrams, images, bookmarks and links. Requires Markdown View Modes.",
       "author": "RichardYi-SYSU",
@@ -1304,6 +1344,7 @@
     {
       "id": "markedit-version-browser",
       "group": "navigation",
+      "icon": "clock.arrow.circlepath",
       "name": "Version Browser",
       "description": "Browse version history with nicely rendered diffs.",
       "keywords": "document history, saved versions, compare, diff, restore, revisions, unified diff, split diff",
@@ -1323,6 +1364,7 @@
     {
       "id": "markedit-vim",
       "group": "editing",
+      "icon": "keyboard",
       "name": "Vim Keybindings",
       "description": "Vim-style editing with modes and motions.",
       "keywords": "vi, modal editing, normal mode, insert mode, visual mode, replace mode, motions, key mappings, keyboard navigation",
@@ -1341,6 +1383,7 @@
     {
       "id": "markedit-wikilinks",
       "group": "navigation",
+      "icon": "books.vertical",
       "name": "Wikilinks",
       "description": "Adds [[wikilinks]] syntax for linking notes.",
       "author": "nuc",

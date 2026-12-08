@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-export-pdf-with-theme",
   "group": "export",
+  "icon": "paintbrush.pointed",
   "name": "Export PDF with Theme",
   "description": "Export the document as a PDF that keeps your editor theme, in light or dark. Requires Markdown View Modes.",
   "author": "NikhilMank",

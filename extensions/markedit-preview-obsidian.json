@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-preview-obsidian",
   "group": "display",
+  "icon": "square.stack.3d.up",
   "name": "Markdown View Modes (Obsidian)",
   "description": "Markdown View Modes with Obsidian syntax: callouts, highlights, comments, tags, embeds, and Quick Look wikilinks. Replaces Markdown View Modes, don't install both.",
   "author": "astrawrld",

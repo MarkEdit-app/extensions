@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-authorship",
   "group": "writing",
+  "icon": "signature",
   "name": "AI Authorship",
   "description": "Marks AI-written text with a rainbow gradient, iA Writer style.",
   "author": "cinkoman",

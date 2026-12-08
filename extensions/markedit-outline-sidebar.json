@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-outline-sidebar",
   "group": "navigation",
+  "icon": "list.bullet.indent",
   "name": "Outline Sidebar",
   "description": "A table-of-contents / outline sidebar for MarkEdit, usable in both edit and preview modes.",
   "author": "Nigelw",

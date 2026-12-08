@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-vim",
   "group": "editing",
+  "icon": "keyboard",
   "name": "Vim Keybindings",
   "description": "Vim-style editing with modes and motions.",
   "keywords": "vi, modal editing, normal mode, insert mode, visual mode, replace mode, motions, key mappings, keyboard navigation",

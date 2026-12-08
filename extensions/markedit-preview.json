@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-preview",
   "group": "display",
+  "icon": "eye",
   "name": "Markdown View Modes",
   "description": "Edit with hidden syntax or preview Markdown side by side or as an overlay.",
   "keywords": "live preview, reading mode, split view, side by side, mixed mode, hidden syntax, inline rendering, mermaid, diagrams, math, latex, katex, html, quick look",

@@ -108,6 +108,31 @@ test('build emits extension groups, defaults to utility, and leaves themes ungro
   assert.match(invalid.stderr, /paper\.json: .*additional properties/);
 });
 
+test('source and feed schemas allow optional SF Symbol names only on extensions', () => {
+  const ajv = new Ajv({ strict: false });
+  addFormats(ajv);
+  const schema = name => ajv.compile(JSON.parse(readFileSync(new URL(`../schemas/${name}.schema.json`, import.meta.url), 'utf8')));
+  const index = schema('index');
+  const latest = { ...script, sha256: 'a'.repeat(64) };
+
+  for (const category of ['extension', 'theme']) {
+    const validate = schema(category);
+    const entry = { id: 'preview', name: 'Preview', description: 'Example', author: 'Example', homepage: 'https://example.com' };
+    const palette = category === 'theme' ? { colorScheme: 'light', colorPatterns: ['#fff'] } : {};
+    for (const [fields, valid] of [
+      [{}, true],
+      [{ icon: 'rectangle.split.2x1' }, category === 'extension'],
+      [{ icon: ' ' }, false],
+      [{ icon: 'a..b' }, false],
+      [{ icon: 42 }, false],
+    ]) {
+      const metadata = { ...entry, ...palette, ...fields };
+      assert.equal(validate({ ...metadata, versions: [latest] }), valid);
+      assert.equal(index({ schemaVersion: 1, extensions: [{ ...metadata, category, latest }] }), valid);
+    }
+  }
+});
+
 test('source and feed schemas validate keyword format and length', () => {
   const ajv = new Ajv({ strict: false });
   addFormats(ajv);

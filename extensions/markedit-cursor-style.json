@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-cursor-style",
   "group": "display",
+  "icon": "character.cursor.ibeam",
   "name": "Cursor Style",
   "description": "Customize the cursor with bar, underline, and block styles, colors, and blinking.",
   "keywords": "caret, insertion point, block cursor, underline cursor, bar cursor, blinking, cursor color",

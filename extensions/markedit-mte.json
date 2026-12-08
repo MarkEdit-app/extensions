@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-mte",
   "group": "editing",
+  "icon": "tablecells",
   "name": "Table Formatter",
   "description": "Formats and navigates Markdown tables (use \"Interactive Tables\" for richer table editing features).",
   "keywords": "markdown table editor, mte, pipe tables, cell navigation, tab, column alignment, rows, columns, table formatting",

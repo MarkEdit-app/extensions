@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-enhanced-paste",
   "group": "editing",
+  "icon": "doc.on.clipboard",
   "name": "Enhanced Paste",
   "description": "Converts pasted HTML and other content to Markdown.",
   "keywords": "clipboard, html to markdown, rich text, paste images, link titles, url, plain text, turndown",

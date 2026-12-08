@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-version-browser",
   "group": "navigation",
+  "icon": "clock.arrow.circlepath",
   "name": "Version Browser",
   "description": "Browse version history with nicely rendered diffs.",
   "keywords": "document history, saved versions, compare, diff, restore, revisions, unified diff, split diff",

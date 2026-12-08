@@ -2,6 +2,7 @@
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-vector-pdf",
   "group": "export",
+  "icon": "point.topleft.down.to.point.bottomright.curvepath",
   "name": "Vector PDF Export",
   "description": "Export to a vector PDF that matches the preview, with a live preview dialog: selectable text (incl. CJK), KaTeX math, Mermaid diagrams, images, bookmarks and links. Requires Markdown View Modes.",
   "author": "RichardYi-SYSU",

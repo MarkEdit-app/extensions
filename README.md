@@ -19,6 +19,7 @@ The folder an entry lives in determines its kind, so an entry's `category` (`ext
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
   "id": "markedit-preview",
   "group": "display",
+  "icon": "eye",
   "name": "Markdown View Modes",
   "description": "Edit with hidden syntax or preview Markdown side by side or as an overlay.",
   "keywords": "preview, live preview, reading mode",
@@ -38,6 +39,7 @@ The folder an entry lives in determines its kind, so an entry's `category` (`ext
 ```
 
 - `id` is kebab-case and must equal the filename.
+- `icon` (extensions only) is an optional [SF Symbol](https://developer.apple.com/sf-symbols/) name, such as `eye`. Choose a symbol available in macOS 26.0 that represents the extension's main task. Themes use a fixed icon and must omit this field.
 - `keywords` is a comma-separated string of nonblank search terms, up to 256 characters.
 - `addedDate` is the UTC hour when the entry was first checked into the registry. The publish workflow adds it after merge.
 - `versions` lists builds newest-first; the newest becomes `latest` in `index.json`. Only the newest 5 are kept, every listed build is hash-checked. Existing JavaScript themes migrating to CSS can add `cssVersions`, described below.
