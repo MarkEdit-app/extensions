@@ -1,0 +1,19 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
+  "id": "markedit-preview-and-export",
+  "group": "display",
+  "icon": "paintpalette",
+  "name": "Preview and Export",
+  "description": "21 switchable preview themes after markdown.style and Markdown CSS, with folding levels, sticky table headers, and themed HTML and PDF export. Requires Markdown View Modes.",
+  "keywords": "preview, theme, markdown.style, typography, folding, export, pdf, print, toolbar",
+  "author": "rubjo",
+  "homepage": "https://github.com/rubjo/markedit-preview-and-export",
+  "versions": [
+    {
+      "version": "2.3.0",
+      "url": "https://github.com/rubjo/markedit-preview-and-export/releases/download/v2.3.0/markedit-preview-and-export.js",
+      "sha256": "f714292d8135c46ebbe8bb9705cd38b624369e00f046b47d6ce2b0af145c0f6e",
+      "notes": "Initial release. Based on fast01/markedit-preview-theme-pack."
+    }
+  ]
+}
