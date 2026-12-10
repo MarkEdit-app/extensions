@@ -12,6 +12,7 @@
   "versions": [
     {
       "version": "1.1.0",
+      "date": "2026-12-10T07:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-proofreading/releases/download/v1.1.0/markedit-proofreading.js",
       "sha256": "aa7ee9b6d77b32b026777af2c5c2667306fabde830102ac40fa7831a457f2a61",
       "notes": "Upgrade harper.js, add dialect selection, and improve styling to better match editor themes."

@@ -11,6 +11,7 @@
   "versions": [
     {
       "version": "1.1.0",
+      "date": "2026-12-10T07:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-version-browser/releases/download/v1.1.0/markedit-version-browser.js",
       "sha256": "4ebff19d00a7c5cd353041251920cb7eb468a3d62fdcf1a018d51272dd88fd88",
       "minAppVersion": "1.35.0",

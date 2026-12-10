@@ -12,6 +12,7 @@
   "versions": [
     {
       "version": "1.3.0",
+      "date": "2026-12-10T07:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-prettier/releases/download/v1.3.0/markedit-prettier.js",
       "sha256": "4a3ce09323d47f287b369845681435fd52251e708cffec1f1c18392570292656",
       "minAppVersion": "1.24.0",
