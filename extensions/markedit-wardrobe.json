@@ -11,9 +11,11 @@
   "versions": [
     {
       "version": "2.4.0",
+      "date": "2026-12-11T10:00:00Z",
       "url": "https://github.com/rubjo/markedit-wardrobe/releases/download/v2.4.0/markedit-wardrobe.js",
       "sha256": "38fda38938a02f6d49f3589d0210e5861bbc59494d360e3af508055275669e0d",
       "notes": "Initial release. Based on fast01/markedit-preview-theme-pack."
     }
-  ]
+  ],
+  "addedDate": "2026-12-11T10:00:00Z"
 }
