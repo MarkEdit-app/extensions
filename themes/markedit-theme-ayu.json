@@ -14,6 +14,7 @@
   "versions": [
     {
       "version": "1.0.1",
+      "date": "2026-12-14T09:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-ayu/releases/download/v1.0.1/markedit-theme-ayu.css",
       "sha256": "84f1b52c2595307b612659ed94110b943e95c926e9c7faed669cd623193d9479",
       "minAppVersion": "1.38.0",

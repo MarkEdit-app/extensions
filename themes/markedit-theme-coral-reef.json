@@ -15,6 +15,7 @@
   "versions": [
     {
       "version": "1.0.2",
+      "date": "2026-12-14T09:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-coral-reef/releases/download/v1.0.2/markedit-theme-coral-reef.css",
       "sha256": "8c77c8ded2014db8ea8a8263848565c88d554ca56e92fe128972b423d59d5e8b",
       "minAppVersion": "1.38.0",

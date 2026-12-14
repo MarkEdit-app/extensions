@@ -38,6 +38,7 @@
   "cssVersions": [
     {
       "version": "1.3.1",
+      "date": "2026-12-14T09:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-vscode/releases/download/v1.3.1/markedit-theme-vscode.css",
       "sha256": "59fbb668bc6643df68697286e7b0204e581124ca641bd351bcea687d9357f050",
       "minAppVersion": "1.38.0",

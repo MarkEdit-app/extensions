@@ -31,6 +31,7 @@
   "cssVersions": [
     {
       "version": "1.2.1",
+      "date": "2026-12-14T09:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-tokyo-night/releases/download/v1.2.1/markedit-theme-tokyo-night.css",
       "sha256": "533a452488bad44754daf8f20ab06a6577c64628bd160a30849b62db9852bf33",
       "minAppVersion": "1.38.0",

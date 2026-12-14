@@ -31,6 +31,7 @@
   "cssVersions": [
     {
       "version": "1.2.2",
+      "date": "2026-12-14T09:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.2/markedit-theme-catppuccin.css",
       "sha256": "7cd5553e409ed671a2aa005bb8769ef21bbb97460c71f07c7a262ad705262f92",
       "minAppVersion": "1.38.0",

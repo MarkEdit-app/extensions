@@ -729,12 +729,12 @@
       "addedDate": "2026-12-01T02:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.0.0",
-        "date": "2026-12-01T02:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-ayu/releases/download/v1.0.0/markedit-theme-ayu.css",
-        "sha256": "66e326e2e3cbb114104f1dc3c5d687d149986bc1a040758d5c390af5e57f1d38",
+        "version": "1.0.1",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-ayu/releases/download/v1.0.1/markedit-theme-ayu.css",
+        "sha256": "84f1b52c2595307b612659ed94110b943e95c926e9c7faed669cd623193d9479",
         "minAppVersion": "1.38.0",
-        "notes": "Initial release."
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -780,12 +780,12 @@
         "notes": "Upgrade markedit-theming to latest."
       },
       "latestCss": {
-        "version": "1.2.0",
-        "date": "2026-12-03T05:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-basic/releases/download/v1.2.0/markedit-theme-basic.css",
-        "sha256": "a764afb8485de5c82bc56ea952eb5ef20aa81338cb57712bc878299ab7301687",
+        "version": "1.2.1",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-basic/releases/download/v1.2.1/markedit-theme-basic.css",
+        "sha256": "2de1cf9c77f2cac99d8f43f9d63186a169d28506dd06a9c42a29d9ac90f0473c",
         "minAppVersion": "1.38.0",
-        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -810,12 +810,12 @@
         "notes": "Upgrade markedit-theming to latest."
       },
       "latestCss": {
-        "version": "1.2.1",
-        "date": "2026-12-05T10:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.1/markedit-theme-catppuccin.css",
-        "sha256": "c76fb94ca7e8b83e602a90c8e1f72f8d9cfa535a0f9148aa5ff79429221d0c4d",
+        "version": "1.2.2",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.2/markedit-theme-catppuccin.css",
+        "sha256": "7cd5553e409ed671a2aa005bb8769ef21bbb97460c71f07c7a262ad705262f92",
         "minAppVersion": "1.38.0",
-        "notes": "Keep selections visible in inline code"
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -832,12 +832,12 @@
       "addedDate": "2026-12-04T04:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.2.1",
-        "date": "2026-12-05T10:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.1/markedit-theme-catppuccin-frappe.css",
-        "sha256": "85c2ab7cdb2e7374ae66d84ac32e18febd9f225de9e7a8986c290e0069518077",
+        "version": "1.2.2",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.2/markedit-theme-catppuccin-frappe.css",
+        "sha256": "6a4ffa578eaf7984a7bbaf26f5c1a9f235ba3bff1c080b391180af68ac0fe2ab",
         "minAppVersion": "1.38.0",
-        "notes": "Keep selections visible in inline code"
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -854,12 +854,12 @@
       "addedDate": "2026-12-04T04:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.2.1",
-        "date": "2026-12-05T10:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.1/markedit-theme-catppuccin-macchiato.css",
-        "sha256": "26330333a99865466b0f348eb9d5f9ead75dc3c194dbf4960312981452f715c8",
+        "version": "1.2.2",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin/releases/download/v1.2.2/markedit-theme-catppuccin-macchiato.css",
+        "sha256": "9f5d5d556de9feded69d03dcf28fb0cc9ece4c9b8b7c9f845f15498276ff75d2",
         "minAppVersion": "1.38.0",
-        "notes": "Keep selections visible in inline code"
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -878,12 +878,12 @@
       "addedDate": "2026-12-03T09:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.0.1",
-        "date": "2026-12-05T10:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-coral-reef/releases/download/v1.0.1/markedit-theme-coral-reef.css",
-        "sha256": "73f7f9b52de6793e6aacc4cb21a30a0bbff8ac3777d8599b61d353472a81f8de",
+        "version": "1.0.2",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-coral-reef/releases/download/v1.0.2/markedit-theme-coral-reef.css",
+        "sha256": "8c77c8ded2014db8ea8a8263848565c88d554ca56e92fe128972b423d59d5e8b",
         "minAppVersion": "1.38.0",
-        "notes": "Keep selections visible in inline code"
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -908,12 +908,12 @@
         "notes": "Upgrade markedit-theming to latest."
       },
       "latestCss": {
-        "version": "1.2.0",
-        "date": "2026-12-03T05:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-duotone/releases/download/v1.2.0/markedit-theme-duotone.css",
-        "sha256": "9a770d4137e37050e84eb9cc53c0dcd6d7fce9ed97eb369212924d85235e6398",
+        "version": "1.2.1",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-duotone/releases/download/v1.2.1/markedit-theme-duotone.css",
+        "sha256": "0b162345034682b5c7c00746ab74d504c48153dd0d8d425b40d3797d1e0d38f9",
         "minAppVersion": "1.38.0",
-        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -931,12 +931,12 @@
       "addedDate": "2026-12-03T09:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.0.1",
-        "date": "2026-12-05T10:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-ember/releases/download/v1.0.1/markedit-theme-ember.css",
-        "sha256": "a06fae9055a233bc156a5d09b9957aa294ed140d0ff35f02e88c490497212046",
+        "version": "1.0.2",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-ember/releases/download/v1.0.2/markedit-theme-ember.css",
+        "sha256": "5b6d2235021ea63a8bf257d703ef0bc74dc6716ac70da1ae313d6433d8f0a325",
         "minAppVersion": "1.38.0",
-        "notes": "Keep selections visible in inline code"
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -954,12 +954,12 @@
       "addedDate": "2026-12-03T09:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.0.1",
-        "date": "2026-12-05T10:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-emerald/releases/download/v1.0.1/markedit-theme-emerald.css",
-        "sha256": "8733af2f532bfbfe7ad01ad16e6b5b1a4eba660e4bf697a02773e4c90f85d8f3",
+        "version": "1.0.2",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-emerald/releases/download/v1.0.2/markedit-theme-emerald.css",
+        "sha256": "47ef0fe13f3eeaf1fccf2479060170664a4c9930e2eea71d9826289ad0abde72",
         "minAppVersion": "1.38.0",
-        "notes": "Keep selections visible in inline code"
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -985,12 +985,12 @@
         "notes": "Improve color contrast ratio for inline code."
       },
       "latestCss": {
-        "version": "1.3.1",
-        "date": "2026-12-05T10:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox/releases/download/v1.3.1/markedit-theme-gruvbox.css",
-        "sha256": "70cd38c42d9cbe50b27e730e18ef75009d4790c086cb356c5d26fae44a17457c",
+        "version": "1.3.2",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox/releases/download/v1.3.2/markedit-theme-gruvbox.css",
+        "sha256": "33e37f2387c8db40ffe09c335738353d64758536a3ade116e31700459f82ab5f",
         "minAppVersion": "1.38.0",
-        "notes": "Keep selections visible in inline code"
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -1007,12 +1007,12 @@
       "addedDate": "2026-12-06T03:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.0.0",
-        "date": "2026-12-06T03:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-monokai-pro/releases/download/v1.0.0/markedit-theme-monokai-pro.css",
-        "sha256": "a6d6f84141ac457e14f41716448bc4d0ee7046b4cbc7f93b559e352bd7c1473c",
+        "version": "1.0.1",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-monokai-pro/releases/download/v1.0.1/markedit-theme-monokai-pro.css",
+        "sha256": "2ba21ba2692a19ec5166c9dd907b2c81fbc76ab004306f2abe18557574087b76",
         "minAppVersion": "1.38.0",
-        "notes": "Initial release."
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -1030,12 +1030,12 @@
       "addedDate": "2026-12-06T00:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.0.0",
-        "date": "2026-12-06T00:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-neon-noir/releases/download/v1.0.0/markedit-theme-neon-noir.css",
-        "sha256": "cbca9f79cfa558be4fec392787b3a391bc00d33ba08c866fd1c74e80ab8069f8",
+        "version": "1.0.1",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-neon-noir/releases/download/v1.0.1/markedit-theme-neon-noir.css",
+        "sha256": "4d2234f3aff66c3a03bf190ee19810ace57493324c21563b07dd9396e2e1f7fc",
         "minAppVersion": "1.38.0",
-        "notes": "Initial release."
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -1059,12 +1059,12 @@
         "notes": "Upgrade markedit-theming to latest."
       },
       "latestCss": {
-        "version": "1.2.0",
-        "date": "2026-12-03T03:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-noctis-lilac/releases/download/v1.2.0/markedit-theme-noctis-lilac.css",
-        "sha256": "65b9028310e9cb4e1a794c715eeb5b677acefdf0b0c360bc1b9c8b125e850586",
+        "version": "1.2.1",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-noctis-lilac/releases/download/v1.2.1/markedit-theme-noctis-lilac.css",
+        "sha256": "350ce78ebc42413ab5bd25bb8e565b9f077b3777feb9ca3d5dcbc7baa7e5ec93",
         "minAppVersion": "1.38.0",
-        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -1088,12 +1088,12 @@
         "notes": "Upgrade markedit-theming to latest."
       },
       "latestCss": {
-        "version": "1.3.1",
-        "date": "2026-12-05T10:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-nord/releases/download/v1.3.1/markedit-theme-nord.css",
-        "sha256": "4ede69b6fa4a5d14577aa20780e50fdb88498228eb7ce33f8348f20040630994",
+        "version": "1.3.2",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-nord/releases/download/v1.3.2/markedit-theme-nord.css",
+        "sha256": "6958431421ce5d6e34279b0c33ec6fb29407ae16911889f8e03ea8cd999ae9f0",
         "minAppVersion": "1.38.0",
-        "notes": "Keep selections visible in inline code"
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -1138,12 +1138,12 @@
         "notes": "Upgrade markedit-theming to latest."
       },
       "latestCss": {
-        "version": "1.2.0",
-        "date": "2026-12-03T05:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-one-dark/releases/download/v1.2.0/markedit-theme-one-dark.css",
-        "sha256": "f3600f7b78f98e426d5d906a2d4b37bfdab2fdb86ce6aa0a1412289d5f9db5d3",
+        "version": "1.2.1",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-one-dark/releases/download/v1.2.1/markedit-theme-one-dark.css",
+        "sha256": "b66ef5494dddd329d3a0abeb645a779881feb0f9eec0e337ce4a0e6cd5adb6c6",
         "minAppVersion": "1.38.0",
-        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -1167,12 +1167,12 @@
         "notes": "Upgrade markedit-theming to latest."
       },
       "latestCss": {
-        "version": "1.2.0",
-        "date": "2026-12-03T05:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-quietlight/releases/download/v1.2.0/markedit-theme-quietlight.css",
-        "sha256": "aa9e5a83f76361244c2f19a99f8d441530f15c49211d0ad1c4640c4f0c05a2d0",
+        "version": "1.2.1",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-quietlight/releases/download/v1.2.1/markedit-theme-quietlight.css",
+        "sha256": "c6005d7c5ed08acf97ed0255a4333590c9ce4b2e57d47253359309254622df18",
         "minAppVersion": "1.38.0",
-        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -1212,12 +1212,12 @@
       "addedDate": "2026-12-03T09:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.0.1",
-        "date": "2026-12-05T10:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sakura/releases/download/v1.0.1/markedit-theme-sakura.css",
-        "sha256": "79cd6fd617ab5d5707ec3fb6e779818c28ebb6fe12600be1bf48ec92968c76b6",
+        "version": "1.0.2",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sakura/releases/download/v1.0.2/markedit-theme-sakura.css",
+        "sha256": "631d21f8651cbfe63e84e51e1045d06fad0f867419d9f2dc439f48ad5e057a97",
         "minAppVersion": "1.38.0",
-        "notes": "Keep selections visible in inline code"
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -1235,12 +1235,12 @@
       "addedDate": "2026-12-06T00:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.0.0",
-        "date": "2026-12-06T00:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sunrise/releases/download/v1.0.0/markedit-theme-sunrise.css",
-        "sha256": "c644d5cc6be1d52e8b99cb11cbf6cb08661c3fc6ddcb4876ff8f4b7656e8f388",
+        "version": "1.0.1",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sunrise/releases/download/v1.0.1/markedit-theme-sunrise.css",
+        "sha256": "91f3b244d5af8c55a3cba478915ffe696e5c74248647ba349440d6e213d2f814",
         "minAppVersion": "1.38.0",
-        "notes": "Initial release."
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -1265,12 +1265,12 @@
         "notes": "Upgrade markedit-theming to latest."
       },
       "latestCss": {
-        "version": "1.2.0",
-        "date": "2026-12-03T05:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-tokyo-night/releases/download/v1.2.0/markedit-theme-tokyo-night.css",
-        "sha256": "0c8753e0207c1e326d9717036bc05737f238c7948df0b9d4fe589cf49ae37e7f",
+        "version": "1.2.1",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-tokyo-night/releases/download/v1.2.1/markedit-theme-tokyo-night.css",
+        "sha256": "533a452488bad44754daf8f20ab06a6577c64628bd160a30849b62db9852bf33",
         "minAppVersion": "1.38.0",
-        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+        "notes": "Use text-only active gutters."
       }
     },
     {
@@ -1295,12 +1295,12 @@
         "notes": "Upgrade dependency and fix selection color."
       },
       "latestCss": {
-        "version": "1.3.0",
-        "date": "2026-12-03T05:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-vscode/releases/download/v1.3.0/markedit-theme-vscode.css",
-        "sha256": "9faa3417c1dd00e93e69a307b7f93f7ab3600c3fc70358c0740d2423fe318f40",
+        "version": "1.3.1",
+        "date": "2026-12-14T09:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-vscode/releases/download/v1.3.1/markedit-theme-vscode.css",
+        "sha256": "59fbb668bc6643df68697286e7b0204e581124ca641bd351bcea687d9357f050",
         "minAppVersion": "1.38.0",
-        "notes": "Add CSS theme support for MarkEdit 1.38.0 and later."
+        "notes": "Use text-only active gutters."
       }
     },
     {
