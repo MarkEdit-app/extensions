@@ -29,6 +29,13 @@
   ],
   "cssVersions": [
     {
+      "version": "1.2.1",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-quietlight/releases/download/v1.2.1/markedit-theme-quietlight.css",
+      "sha256": "c6005d7c5ed08acf97ed0255a4333590c9ce4b2e57d47253359309254622df18",
+      "minAppVersion": "1.38.0",
+      "notes": "Use text-only active gutters."
+    },
+    {
       "version": "1.2.0",
       "date": "2026-12-03T05:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-quietlight/releases/download/v1.2.0/markedit-theme-quietlight.css",

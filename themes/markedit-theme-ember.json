@@ -13,6 +13,13 @@
   ],
   "versions": [
     {
+      "version": "1.0.2",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-ember/releases/download/v1.0.2/markedit-theme-ember.css",
+      "sha256": "5b6d2235021ea63a8bf257d703ef0bc74dc6716ac70da1ae313d6433d8f0a325",
+      "minAppVersion": "1.38.0",
+      "notes": "Use text-only active gutters."
+    },
+    {
       "version": "1.0.1",
       "date": "2026-12-05T10:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-ember/releases/download/v1.0.1/markedit-theme-ember.css",
