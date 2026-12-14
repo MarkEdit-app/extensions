@@ -521,11 +521,11 @@
       "featured": true,
       "category": "extension",
       "latest": {
-        "version": "1.15.0",
-        "date": "2026-12-01T02:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-preview/releases/download/v1.15.0/markedit-preview.js",
-        "sha256": "67fb6c7fd0e95070a4f2479e87046e99c6b6265f3562ccbe9fcae79ddf2b80c5",
-        "notes": "Bug fixes and toolbar item support coming in the next MarkEdit release."
+        "version": "1.15.1",
+        "date": "2026-12-14T02:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-preview/releases/download/v1.15.1/markedit-preview.js",
+        "sha256": "ba06796a571568d91e89b975ddcc7479523e333acc94bede1e2c13e6b4b174c7",
+        "notes": "Upgrade dependencies and improve syntax revealing for headings."
       }
     },
     {
