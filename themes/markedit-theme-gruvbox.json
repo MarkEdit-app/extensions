@@ -38,6 +38,13 @@
   ],
   "cssVersions": [
     {
+      "version": "1.3.2",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox/releases/download/v1.3.2/markedit-theme-gruvbox.css",
+      "sha256": "33e37f2387c8db40ffe09c335738353d64758536a3ade116e31700459f82ab5f",
+      "minAppVersion": "1.38.0",
+      "notes": "Use text-only active gutters."
+    },
+    {
       "version": "1.3.1",
       "date": "2026-12-05T10:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox/releases/download/v1.3.1/markedit-theme-gruvbox.css",
