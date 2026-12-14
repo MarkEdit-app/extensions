@@ -313,11 +313,11 @@
       "addedDate": "2026-09-30T02:00:00Z",
       "category": "extension",
       "latest": {
-        "version": "1.3.0",
-        "date": "2026-11-30T09:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-interactive-tables/releases/download/v1.3.0/markedit-interactive-tables.js",
-        "sha256": "3c66df6905cae8eac5521fda66df28b7c3e28d0181c38090c377186238016114",
-        "notes": "Respect CSS colors from the editor."
+        "version": "1.4.0",
+        "date": "2026-12-14T05:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-interactive-tables/releases/download/v1.4.0/markedit-interactive-tables.js",
+        "sha256": "d221a757b8204ccd467041e8865d0db21127407c3922adbf37086f4d911932d2",
+        "notes": "Add configurable view modes for interactive tables."
       }
     },
     {
