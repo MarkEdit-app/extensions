@@ -1,0 +1,25 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
+  "id": "markedit-breadcrumb",
+  "group": "navigation",
+  "icon": "chevron.left.forwardslash.chevron.right",
+  "name": "Heading Breadcrumb",
+  "description": "A heading path across the top of the editor. Click a segment to jump to that heading.",
+  "keywords": "breadcrumb, headings, outline, navigation",
+  "author": "Robb-Joseph",
+  "homepage": "https://github.com/RobbK17/markedit-breadcrumb",
+  "versions": [
+    {
+      "version": "0.1.1",
+      "url": "https://github.com/RobbK17/markedit-breadcrumb/releases/download/v0.1.1/markedit-breadcrumb.js",
+      "sha256": "8bc74809995fb075733e01d476491366b4a045c5f7245d4f9a23a9fa972bac50",
+      "notes": "Debounce heading scans on large documents, and keep headings after a lone leading ---."
+    },
+    {
+      "version": "0.1.0",
+      "url": "https://github.com/RobbK17/markedit-breadcrumb/releases/download/v0.1.0/markedit-breadcrumb.js",
+      "sha256": "aa94519460f82c253ffdc147c66309d3e75c33861f712f3547efa9e2a879a820",
+      "notes": "Initial release."
+    }
+  ]
+}
