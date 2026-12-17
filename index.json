@@ -126,11 +126,11 @@
       "addedDate": "2026-09-10T14:00:00Z",
       "category": "extension",
       "latest": {
-        "version": "1.0.0",
-        "date": "2026-09-10T14:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-cursor-style/releases/download/v1.0.0/markedit-cursor-style.js",
-        "sha256": "cff08b94e90d836541be0a219d2578efdf08888fbc0efb89a160d4c95cc8d903",
-        "notes": "Initial release."
+        "version": "1.0.1",
+        "date": "2026-12-17T11:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-cursor-style/releases/download/v1.0.1/markedit-cursor-style.js",
+        "sha256": "c1a72f950e7f2eee990c46acbc3545f04fc66469030eca7dbd91f43b942db83c",
+        "notes": "Fix cursor blinking when editor is not focused."
       }
     },
     {
@@ -446,11 +446,11 @@
       "addedDate": "2026-10-04T08:00:00Z",
       "category": "extension",
       "latest": {
-        "version": "1.0.2",
-        "date": "2026-11-05T23:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-native-selection/releases/download/v1.0.2/markedit-native-selection.js",
-        "sha256": "6195fe811a35a46f70b0b312bb9ef4c22f76389149beeb397bbff3c5467b297d",
-        "notes": "Improve line geometry calculation."
+        "version": "1.0.3",
+        "date": "2026-12-17T11:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-native-selection/releases/download/v1.0.3/markedit-native-selection.js",
+        "sha256": "a54aa5ccbc0c3c496c10332f194605942384f15d494ab2f3d6d98eb48db80c91",
+        "notes": "Fix cursor blinking when editor is not focused."
       }
     },
     {

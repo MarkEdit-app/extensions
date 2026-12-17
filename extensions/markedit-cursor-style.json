@@ -11,6 +11,7 @@
   "versions": [
     {
       "version": "1.0.1",
+      "date": "2026-12-17T11:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-cursor-style/releases/download/v1.0.1/markedit-cursor-style.js",
       "sha256": "c1a72f950e7f2eee990c46acbc3545f04fc66469030eca7dbd91f43b942db83c",
       "notes": "Fix cursor blinking when editor is not focused."
