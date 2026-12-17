@@ -10,6 +10,12 @@
   "homepage": "https://github.com/RobbK17/markedit-minimap",
   "versions": [
     {
+      "version": "0.1.1",
+      "url": "https://github.com/RobbK17/markedit-minimap/releases/download/v0.1.1/markedit-minimap.js",
+      "sha256": "d5b234759493e3823712288c8af25dd8d9b918588469983aafa6af2da1fad235",
+      "notes": "Defer minimap redraws on large documents while typing."
+    },
+    {
       "version": "0.1.0",
       "url": "https://github.com/RobbK17/markedit-minimap/releases/download/v0.1.0/markedit-minimap.js",
       "sha256": "edaa4c3bf4e934a4cf2e24615763d33a0185e649ee2052f34513a640c17ed859",
