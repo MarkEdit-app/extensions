@@ -11,15 +11,18 @@
   "versions": [
     {
       "version": "0.1.1",
+      "date": "2026-12-17T02:00:00Z",
       "url": "https://github.com/RobbK17/markedit-ruler/releases/download/v0.1.1/markedit-ruler.js",
       "sha256": "63d678457057f4cce8177521f61fa026ce715e7abf22443a15365576673d6dc5",
       "notes": "Place the caret on character boundaries, follow wrapped rows, and stop the ruler from stalling typing."
     },
     {
       "version": "0.1.0",
+      "date": "2026-12-17T02:00:00Z",
       "url": "https://github.com/RobbK17/markedit-ruler/releases/download/v0.1.0/markedit-ruler.js",
       "sha256": "b644c3974b956328dbd5e37402b401b50886265a636bb8cfac1382b9ad8a8220",
       "notes": "Initial release."
     }
-  ]
+  ],
+  "addedDate": "2026-12-17T02:00:00Z"
 }
