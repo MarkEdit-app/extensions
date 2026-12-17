@@ -397,6 +397,25 @@
       }
     },
     {
+      "id": "markedit-minimap",
+      "group": "display",
+      "icon": "rectangle.righthalf.inset.filled",
+      "name": "Minimap",
+      "description": "A narrow copy of the document on the right edge, with a band on the visible area.",
+      "keywords": "minimap, scroll, overview",
+      "author": "Robb-Joseph",
+      "homepage": "https://github.com/RobbK17/markedit-minimap",
+      "addedDate": "2026-12-17T02:00:00Z",
+      "category": "extension",
+      "latest": {
+        "version": "0.1.1",
+        "date": "2026-12-17T02:00:00Z",
+        "url": "https://github.com/RobbK17/markedit-minimap/releases/download/v0.1.1/markedit-minimap.js",
+        "sha256": "d5b234759493e3823712288c8af25dd8d9b918588469983aafa6af2da1fad235",
+        "notes": "Defer minimap redraws on large documents while typing."
+      }
+    },
+    {
       "id": "markedit-mte",
       "group": "editing",
       "icon": "tablecells",
