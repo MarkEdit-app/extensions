@@ -12,6 +12,7 @@
   "versions": [
     {
       "version": "0.1.1",
+      "date": "2026-12-17T02:00:00Z",
       "url": "https://github.com/RobbK17/markedit-status-bar/releases/download/v0.1.1/markedit-status-bar.js",
       "sha256": "bdee202e597bdf7756aa717e150de8776e04b60614302150c203932d06d245dd",
       "notes": "Debounce word counting on large documents, pause file checks while the bar is hidden, and refresh the line ending without a text edit."
