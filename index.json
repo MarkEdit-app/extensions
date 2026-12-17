@@ -696,6 +696,25 @@
       }
     },
     {
+      "id": "markedit-status-bar",
+      "group": "display",
+      "icon": "rectangle.bottomthird.inset.filled",
+      "name": "Status Bar",
+      "description": "A VS Code-style status bar with file, cursor, selection, word count, indent, and line ending.",
+      "keywords": "status bar, line, column, word count, footer",
+      "author": "Robb-Joseph",
+      "homepage": "https://github.com/RobbK17/markedit-status-bar",
+      "addedDate": "2026-12-17T01:00:00Z",
+      "category": "extension",
+      "latest": {
+        "version": "0.1.0",
+        "date": "2026-12-17T01:00:00Z",
+        "url": "https://github.com/RobbK17/markedit-status-bar/releases/download/v0.1.0/markedit-status-bar.js",
+        "sha256": "de08221260c85f2ce4d4dcc0764da0d3c9c6dc7d78bae2488b93f3f07cc0c0c3",
+        "notes": "Initial release."
+      }
+    },
+    {
       "id": "markedit-textpack",
       "group": "export",
       "icon": "shippingbox",
