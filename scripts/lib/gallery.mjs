@@ -248,6 +248,7 @@ export function renderGallery(index) {
     NAV: renderNav(populated),
     NOTE: renderAlert('note', NOTE_BODY),
     CARDS: groups.map(({ section, items }) => renderSection(section, items)).join(''),
+    TOTAL: index.extensions.length,
     GENERATED_ISO: escapeHTML(index.generatedAt),
     GENERATED_UTC: escapeHTML(formatDate(index.generatedAt)),
   });

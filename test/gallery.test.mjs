@@ -124,4 +124,5 @@ test('Category dropdown in the header links to populated sections, with a single
   assert.deepEqual([...menu.matchAll(/<option value="([^"]+)">[^<]*\((\d+)\)<\/option>/g)].map(match => match.slice(1)),
     [['group-editing', '2'], ['group-writing', '1'], ['group-utility', '2'], ['themes', '1']]);
   assert.ok(header.indexOf('</select>') < header.indexOf('class="submit"'));
+  assert.match(html, /<footer>\s*Total: 6\b/);
 });
