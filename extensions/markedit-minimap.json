@@ -1,0 +1,19 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
+  "id": "markedit-minimap",
+  "group": "display",
+  "icon": "rectangle.righthalf.inset.filled",
+  "name": "Minimap",
+  "description": "A narrow copy of the document on the right edge, with a band on the visible area.",
+  "keywords": "minimap, scroll, overview",
+  "author": "Robb-Joseph",
+  "homepage": "https://github.com/RobbK17/markedit-minimap",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "url": "https://github.com/RobbK17/markedit-minimap/releases/download/v0.1.0/markedit-minimap.js",
+      "sha256": "edaa4c3bf4e934a4cf2e24615763d33a0185e649ee2052f34513a640c17ed859",
+      "notes": "Initial release."
+    }
+  ]
+}
