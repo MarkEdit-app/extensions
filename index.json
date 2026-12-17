@@ -77,6 +77,25 @@
       }
     },
     {
+      "id": "markedit-breadcrumb",
+      "group": "navigation",
+      "icon": "chevron.left.forwardslash.chevron.right",
+      "name": "Heading Breadcrumb",
+      "description": "A heading path across the top of the editor. Click a segment to jump to that heading.",
+      "keywords": "breadcrumb, headings, outline, navigation",
+      "author": "Robb-Joseph",
+      "homepage": "https://github.com/RobbK17/markedit-breadcrumb",
+      "addedDate": "2026-12-17T02:00:00Z",
+      "category": "extension",
+      "latest": {
+        "version": "0.1.1",
+        "date": "2026-12-17T02:00:00Z",
+        "url": "https://github.com/RobbK17/markedit-breadcrumb/releases/download/v0.1.1/markedit-breadcrumb.js",
+        "sha256": "8bc74809995fb075733e01d476491366b4a045c5f7245d4f9a23a9fa972bac50",
+        "notes": "Debounce heading scans on large documents, and keep headings after a lone leading ---."
+      }
+    },
+    {
       "id": "markedit-copy-sanitizer",
       "group": "editing",
       "icon": "eraser",
