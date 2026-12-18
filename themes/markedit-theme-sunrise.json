@@ -13,6 +13,13 @@
   ],
   "versions": [
     {
+      "version": "1.0.2",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sunrise/releases/download/v1.0.2/markedit-theme-sunrise.css",
+      "sha256": "9ba1d8523f9ab19c5cc557fe26213c47e7dbf25e64c999ace54d2c5d049a1f0a",
+      "minAppVersion": "1.38.0",
+      "notes": "Use amber for selection matches."
+    },
+    {
       "version": "1.0.1",
       "date": "2026-12-14T09:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sunrise/releases/download/v1.0.1/markedit-theme-sunrise.css",
