@@ -11,6 +11,7 @@
   "versions": [
     {
       "version": "0.1.2",
+      "date": "2026-12-18T02:00:00Z",
       "url": "https://github.com/RobbK17/markedit-ruler/releases/download/v0.1.2/markedit-ruler.js",
       "sha256": "98ecdefe6f6ca4d3d7b8486fcedf8d4ee62893fe1e3fbf9ab670709841ed9fbc",
       "notes": "Add indent guides through nested lists and block quotes."
