@@ -954,12 +954,12 @@
       "addedDate": "2026-12-03T09:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.0.2",
-        "date": "2026-12-14T09:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-coral-reef/releases/download/v1.0.2/markedit-theme-coral-reef.css",
-        "sha256": "8c77c8ded2014db8ea8a8263848565c88d554ca56e92fe128972b423d59d5e8b",
+        "version": "1.0.3",
+        "date": "2026-12-18T06:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-coral-reef/releases/download/v1.0.3/markedit-theme-coral-reef.css",
+        "sha256": "2b74f89599e12297b1858643916b4475590f2a73180653cc5f45a7ce11ee2a67",
         "minAppVersion": "1.38.0",
-        "notes": "Use text-only active gutters."
+        "notes": "Use amber for selection matches."
       }
     },
     {
@@ -1007,12 +1007,12 @@
       "addedDate": "2026-12-03T09:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.0.2",
-        "date": "2026-12-14T09:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-ember/releases/download/v1.0.2/markedit-theme-ember.css",
-        "sha256": "5b6d2235021ea63a8bf257d703ef0bc74dc6716ac70da1ae313d6433d8f0a325",
+        "version": "1.0.3",
+        "date": "2026-12-18T06:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-ember/releases/download/v1.0.3/markedit-theme-ember.css",
+        "sha256": "0ba9ae51df8fecdb8845453065c82e324489892c3f4c5decea6997db6155b6fd",
         "minAppVersion": "1.38.0",
-        "notes": "Use text-only active gutters."
+        "notes": "Use amber for selection matches."
       }
     },
     {
@@ -1030,12 +1030,12 @@
       "addedDate": "2026-12-03T09:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.0.2",
-        "date": "2026-12-14T09:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-emerald/releases/download/v1.0.2/markedit-theme-emerald.css",
-        "sha256": "47ef0fe13f3eeaf1fccf2479060170664a4c9930e2eea71d9826289ad0abde72",
+        "version": "1.0.3",
+        "date": "2026-12-18T06:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-emerald/releases/download/v1.0.3/markedit-theme-emerald.css",
+        "sha256": "5ccb994767bafcda2ce0036b35da494d39bc32ca90cd7252cba91b1bb256a8f6",
         "minAppVersion": "1.38.0",
-        "notes": "Use text-only active gutters."
+        "notes": "Use amber for selection matches."
       }
     },
     {
@@ -1106,12 +1106,12 @@
       "addedDate": "2026-12-06T00:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.0.1",
-        "date": "2026-12-14T09:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-neon-noir/releases/download/v1.0.1/markedit-theme-neon-noir.css",
-        "sha256": "4d2234f3aff66c3a03bf190ee19810ace57493324c21563b07dd9396e2e1f7fc",
+        "version": "1.0.2",
+        "date": "2026-12-18T06:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-neon-noir/releases/download/v1.0.2/markedit-theme-neon-noir.css",
+        "sha256": "36dc1f2f2b36c932b06afe2505f1aaac40d2a70b96bb1be216c58df0cefdf0ad",
         "minAppVersion": "1.38.0",
-        "notes": "Use text-only active gutters."
+        "notes": "Use amber for selection matches."
       }
     },
     {
@@ -1288,12 +1288,12 @@
       "addedDate": "2026-12-03T09:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.0.2",
-        "date": "2026-12-14T09:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sakura/releases/download/v1.0.2/markedit-theme-sakura.css",
-        "sha256": "631d21f8651cbfe63e84e51e1045d06fad0f867419d9f2dc439f48ad5e057a97",
+        "version": "1.0.3",
+        "date": "2026-12-18T06:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sakura/releases/download/v1.0.3/markedit-theme-sakura.css",
+        "sha256": "57126baba777158ecc14bb5b999cc31b7143d208b84d6b4668d70f3f24065728",
         "minAppVersion": "1.38.0",
-        "notes": "Use text-only active gutters."
+        "notes": "Use amber for selection matches."
       }
     },
     {
@@ -1311,12 +1311,12 @@
       "addedDate": "2026-12-06T00:00:00Z",
       "category": "theme",
       "latest": {
-        "version": "1.0.1",
-        "date": "2026-12-14T09:00:00Z",
-        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sunrise/releases/download/v1.0.1/markedit-theme-sunrise.css",
-        "sha256": "91f3b244d5af8c55a3cba478915ffe696e5c74248647ba349440d6e213d2f814",
+        "version": "1.0.2",
+        "date": "2026-12-18T06:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sunrise/releases/download/v1.0.2/markedit-theme-sunrise.css",
+        "sha256": "9ba1d8523f9ab19c5cc557fe26213c47e7dbf25e64c999ace54d2c5d049a1f0a",
         "minAppVersion": "1.38.0",
-        "notes": "Use text-only active gutters."
+        "notes": "Use amber for selection matches."
       }
     },
     {

@@ -14,6 +14,7 @@
   "versions": [
     {
       "version": "1.0.2",
+      "date": "2026-12-18T06:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-neon-noir/releases/download/v1.0.2/markedit-theme-neon-noir.css",
       "sha256": "36dc1f2f2b36c932b06afe2505f1aaac40d2a70b96bb1be216c58df0cefdf0ad",
       "minAppVersion": "1.38.0",

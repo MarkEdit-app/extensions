@@ -14,6 +14,7 @@
   "versions": [
     {
       "version": "1.0.3",
+      "date": "2026-12-18T06:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-ember/releases/download/v1.0.3/markedit-theme-ember.css",
       "sha256": "0ba9ae51df8fecdb8845453065c82e324489892c3f4c5decea6997db6155b6fd",
       "minAppVersion": "1.38.0",

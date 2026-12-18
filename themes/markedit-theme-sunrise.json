@@ -14,6 +14,7 @@
   "versions": [
     {
       "version": "1.0.2",
+      "date": "2026-12-18T06:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sunrise/releases/download/v1.0.2/markedit-theme-sunrise.css",
       "sha256": "9ba1d8523f9ab19c5cc557fe26213c47e7dbf25e64c999ace54d2c5d049a1f0a",
       "minAppVersion": "1.38.0",
