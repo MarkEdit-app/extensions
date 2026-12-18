@@ -13,6 +13,7 @@
   "versions": [
     {
       "version": "1.15.2",
+      "date": "2026-12-18T13:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-preview/releases/download/v1.15.2/markedit-preview.js",
       "sha256": "4780a1eb6d53bf40a72da86b5647797e91f9d8e9f8a80c724523d382fd9425f4",
       "notes": "Bug fixes and performance improvements."
