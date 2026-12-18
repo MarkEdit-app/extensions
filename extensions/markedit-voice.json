@@ -11,9 +11,11 @@
   "versions": [
     {
       "version": "0.3.0",
+      "date": "2026-12-18T01:00:00Z",
       "url": "https://github.com/MaiwulanjiangMaiming/Markedit-Voice/releases/download/v0.3.0/markedit-voice.js",
       "sha256": "2ca451cc0c935a49b2cdc5e443091a95bdbfb0d48fe1df8c61c3b2dcb4fda00c",
       "notes": "Option-click any sentence to start reading. Adjust the voice, speed and highlight color in Settings."
     }
-  ]
+  ],
+  "addedDate": "2026-12-18T01:00:00Z"
 }

@@ -1457,6 +1457,25 @@
       }
     },
     {
+      "id": "markedit-voice",
+      "group": "utility",
+      "icon": "headphones",
+      "name": "MarkEdit Voice",
+      "description": "Read Markdown aloud with local English and Chinese voices, sentence highlighting and auto-scroll.",
+      "keywords": "text to speech, tts, read aloud, listen, narration, accessibility, English, Chinese, 朗读, 语音",
+      "author": "MaiwulanjiangMaiming",
+      "homepage": "https://github.com/MaiwulanjiangMaiming/Markedit-Voice",
+      "addedDate": "2026-12-18T01:00:00Z",
+      "category": "extension",
+      "latest": {
+        "version": "0.3.0",
+        "date": "2026-12-18T01:00:00Z",
+        "url": "https://github.com/MaiwulanjiangMaiming/Markedit-Voice/releases/download/v0.3.0/markedit-voice.js",
+        "sha256": "2ca451cc0c935a49b2cdc5e443091a95bdbfb0d48fe1df8c61c3b2dcb4fda00c",
+        "notes": "Option-click any sentence to start reading. Adjust the voice, speed and highlight color in Settings."
+      }
+    },
+    {
       "id": "markedit-wardrobe",
       "group": "display",
       "icon": "paintpalette",
