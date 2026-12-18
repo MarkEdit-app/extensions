@@ -14,6 +14,13 @@
   ],
   "versions": [
     {
+      "version": "1.0.3",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sakura/releases/download/v1.0.3/markedit-theme-sakura.css",
+      "sha256": "57126baba777158ecc14bb5b999cc31b7143d208b84d6b4668d70f3f24065728",
+      "minAppVersion": "1.38.0",
+      "notes": "Use amber for selection matches."
+    },
+    {
       "version": "1.0.2",
       "date": "2026-12-14T09:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-theme-sakura/releases/download/v1.0.2/markedit-theme-sakura.css",
