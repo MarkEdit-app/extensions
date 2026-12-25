@@ -4,7 +4,7 @@
   "group": "display",
   "icon": "curlybraces",
   "name": "Language Data",
-  "description": "Inline HTML support and code block highlighting for programming languages.",
+  "description": "Inline HTML support and syntax highlighting for programming languages.",
   "keywords": "syntax highlighting, fenced code blocks, programming languages, inline html, code colors",
   "author": "MarkEdit-app",
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-language-data",
