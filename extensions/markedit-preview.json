@@ -13,6 +13,7 @@
   "versions": [
     {
       "version": "1.15.3",
+      "date": "2026-12-25T11:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-preview/releases/download/v1.15.3/markedit-preview.js",
       "sha256": "16173d91cfe3c4b572177b4265ebef3aeb3162b4021ded17fc923554f4aaa8c3",
       "notes": "Fix issues working with workspaces."

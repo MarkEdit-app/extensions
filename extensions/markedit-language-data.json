@@ -13,6 +13,7 @@
   "versions": [
     {
       "version": "1.2.0",
+      "date": "2026-12-25T11:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-language-data/releases/download/v1.2.0/markedit-language-data.js",
       "sha256": "57b094cdd2a25b1c775d140137dcd14829f8822f52320384870e52e65d146ebc",
       "notes": "Add source file highlighting."
