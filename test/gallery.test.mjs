@@ -2,6 +2,11 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { renderGallery } from '../scripts/lib/gallery.mjs';
 
+function sectionLinks(html, id) {
+  const section = html.split(`<section id="${id}"`)[1].split('</section>')[0];
+  return [...section.matchAll(/class="permalink" href="#([^"]+)"/g)].map(match => match[1]);
+}
+
 test('gallery includes search metadata in the document head', () => {
   const html = renderGallery({
     generatedAt: '2026-08-12T02:00:00Z',
@@ -55,7 +60,7 @@ test('dual-file themes display and sort by the CSS release while keeping ID-base
   assert.ok(html.includes('href="markedit://install-extension?id=dual"'));
 });
 
-test('gallery keeps Discover order within a group', () => {
+test('Discover and Featured have independent ordering and link to unique category anchors', () => {
   const entry = (id, fields = {}) => ({
     id,
     name: fields.name ?? id,
@@ -86,21 +91,26 @@ test('gallery keeps Discover order within a group', () => {
     ],
   });
 
+  assert.deepEqual(sectionLinks(html, 'group-discover'), ['theme', 'updated', 'newer', 'featured', 'older']);
+  assert.deepEqual(sectionLinks(html, 'group-featured'), ['featured', 'theme']);
+
   const ids = [...html.matchAll(/<article id="([^"]+)" class="card">/g)].map((match) => match[1]);
   assert.deepEqual(ids, [
+    'theme',
+    'theme-2',
+    'theme-10',
     'featured',
     'updated',
     'newer',
     'older',
     'same-a',
     'same-z',
-    'theme',
-    'theme-2',
-    'theme-10',
   ]);
+
+  assert.match(html, /<footer>\s*Total: 9\b/);
 });
 
-test('Category dropdown in the header links to populated sections, with a single card per entry', () => {
+test('Category dropdown keeps Discover, Featured and Themes before populated extension groups', () => {
   const entries = [
     ['paper', 'theme'], ['paste', 'extension', 'editing'], ['writer', 'extension', 'writing'],
     ['formatter', 'extension', 'editing'], ['legacy', 'extension'], ['future', 'extension', 'unknown'],
@@ -117,12 +127,13 @@ test('Category dropdown in the header links to populated sections, with a single
   const menu = header.match(/<select class="jump" aria-label="Jump to category">([\s\S]*?)<\/select>/)[1];
   const sections = [...html.matchAll(/<section id="([^"]+)" class="group">([\s\S]*?)<\/section>/g)];
   assert.deepEqual(sections.map(([, id, body]) => [id, [...body.matchAll(/<article id="([^"]+)"/g)].map(match => match[1])]), [
-    ['group-editing', ['formatter', 'paste']], ['group-writing', ['writer']], ['group-utility', ['future', 'legacy']], ['themes', ['paper']],
+    ['group-discover', []], ['group-featured', []], ['themes', ['paper']],
+    ['group-editing', ['formatter', 'paste']], ['group-writing', ['writer']], ['group-utility', ['future', 'legacy']],
   ]);
 
   assert.match(menu, /<option value="" selected disabled>Category<\/option>/);
   assert.deepEqual([...menu.matchAll(/<option value="([^"]+)">[^<]*\((\d+)\)<\/option>/g)].map(match => match.slice(1)),
-    [['group-editing', '2'], ['group-writing', '1'], ['group-utility', '2'], ['themes', '1']]);
+    [['group-discover', '0'], ['group-featured', '0'], ['themes', '1'], ['group-editing', '2'], ['group-writing', '1'], ['group-utility', '2']]);
   assert.ok(header.indexOf('</select>') < header.indexOf('class="submit"'));
   assert.match(html, /<footer>\s*Total: 6\b/);
 });

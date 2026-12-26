@@ -38,12 +38,14 @@ const GROUP_LABELS = new Map([
 ]);
 
 const SECTIONS = [
+  { id: 'group-discover', label: 'Discover', collection: true, empty: 'No recent releases.', select: recentReleases },
+  { id: 'group-featured', label: 'Featured', collection: true, empty: 'No featured entries.', select: featuredEntries },
+  { id: 'themes', label: 'Themes', empty: 'No themes available.', select: entries => entries.filter(entry => entry.category === 'theme').sort(compareEntries),
+    tip: 'Installed CSS themes appear alongside built-in themes in <strong>Settings</strong>. Switch your light and dark themes there without restarting.</p><p>For new themes and personal color customizations, prefer <a href="https://github.com/MarkEdit-app/MarkEdit/wiki/Theming">CSS theming</a>: one stylesheet, semantic color controls, and no JavaScript framework. Existing <a href="https://github.com/MarkEdit-app/MarkEdit-theming">JavaScript themes</a> remain supported with their own settings.' },
   ...Array.from(GROUP_LABELS, ([group, label]) => ({
     id: `group-${group}`, label,
-    isMatch: entry => entry.category !== 'theme' && (GROUP_LABELS.has(entry.group) ? entry.group : 'utility') === group,
+    select: entries => entries.filter(entry => entry.category !== 'theme' && (GROUP_LABELS.has(entry.group) ? entry.group : 'utility') === group).sort(compareEntries),
   })),
-  // tip is trusted HTML (author-controlled), rendered without escaping.
-  { id: 'themes', label: 'Themes', tip: 'Installed CSS themes appear alongside built-in themes in <strong>Settings</strong>. Switch your light and dark themes there without restarting.</p><p>For new themes and personal color customizations, prefer <a href="https://github.com/MarkEdit-app/MarkEdit/wiki/Theming">CSS theming</a>: one stylesheet, semantic color controls, and no JavaScript framework. Existing <a href="https://github.com/MarkEdit-app/MarkEdit-theming">JavaScript themes</a> remain supported with their own settings.', isMatch: (entry) => entry.category === 'theme' },
 ];
 
 function escapeHTML(value) {
@@ -174,8 +176,9 @@ function renderPreview(extension) {
   return `<div class="preview">${renderSwatch(patterns[0], variant, alt)}</div>`;
 }
 
-function renderCard(extension) {
+function renderCard(extension, collection) {
   return fillTemplate(CARD, {
+    ANCHOR: collection ? '' : ` id="${escapeHTML(extension.id)}"`,
     ICON: `<span class="icon icon-name ${extension.category === 'theme' ? 'icon-theme' : 'icon-extension'}" aria-hidden="true"></span>`,
     NAME: escapeHTML(extension.name),
     VERSION: escapeHTML((extension.latestCss ?? extension.latest).version),
@@ -190,39 +193,26 @@ function renderCard(extension) {
   });
 }
 
-function renderSection({ id, label, tip }, items) {
-  if (items.length === 0) {
-    return '';
-  }
-
-  const cards = items.map(renderCard).join('');
-  const footer = tip ? renderAlert('tip', tip) : '';
+function renderSection({ id, label, tip, collection, empty }, items) {
+  const cards = items.length ? items.map(entry => renderCard(entry, collection)).join('') : `<p>${escapeHTML(empty)}</p>`;
+  const footer = tip && items.length ? renderAlert('tip', tip) : '';
   return `<section id="${id}" class="group"><h2 class="group-title">${escapeHTML(label)}</h2><div class="grid">${cards}</div>${footer}</section>`;
 }
 
-function renderNav(populated) {
-  if (populated.length === 0) {
-    return '';
-  }
-
-  const options = populated
+function renderNav(groups) {
+  const options = groups
     .map(({ section, items }) => `<option value="${section.id}">${escapeHTML(section.label)} (${items.length})</option>`)
     .join('');
 
   return `<select class="jump" aria-label="Jump to category"><option value="" selected disabled>Category</option>${options}</select>`;
 }
 
-function compareEntries(lhs, rhs) {
-  const featuredOrder = Number(rhs.featured === true) - Number(lhs.featured === true);
-  if (featuredOrder !== 0) {
-    return featuredOrder;
-  }
+function dateValue(entry) {
+  const value = Date.parse((entry.latestCss ?? entry.latest).date ?? entry.addedDate ?? '');
+  return Number.isNaN(value) ? Number.NEGATIVE_INFINITY : value;
+}
 
-  const dateValue = (entry) => {
-    const value = Date.parse((entry.latestCss ?? entry.latest).date ?? entry.addedDate ?? '');
-    return Number.isNaN(value) ? Number.NEGATIVE_INFINITY : value;
-  };
-
+function compareReleases(lhs, rhs) {
   const lhsDate = dateValue(lhs);
   const rhsDate = dateValue(rhs);
   if (lhsDate !== rhsDate) {
@@ -237,15 +227,42 @@ function compareEntries(lhs, rhs) {
   return lhs.id < rhs.id ? -1 : Number(lhs.id > rhs.id);
 }
 
-export function renderGallery(index) {
-  const groups = SECTIONS.map((section) => ({
-    section,
-    items: index.extensions.filter(section.isMatch).sort(compareEntries),
-  }));
+function compareEntries(lhs, rhs) {
+  return Number(rhs.featured === true) - Number(lhs.featured === true) || compareReleases(lhs, rhs);
+}
 
-  const populated = groups.filter(({ items }) => items.length > 0);
+function featuredEntries(entries) {
+  return entries.filter(entry => entry.featured === true).sort((lhs, rhs) =>
+    Number(lhs.category === 'theme') - Number(rhs.category === 'theme') || compareReleases(lhs, rhs));
+}
+
+function recentReleases(entries, asOf) {
+  const perCategory = 8;
+  const limit = 2 * perCategory;
+
+  const ranked = entries.filter(entry => {
+    const date = dateValue(entry);
+    return Number.isFinite(date) && date <= asOf;
+  }).sort(compareReleases);
+
+  const extensions = ranked.filter(entry => entry.category !== 'theme');
+  const themes = ranked.filter(entry => entry.category === 'theme');
+
+  return [
+    ...extensions.slice(0, Math.max(perCategory, limit - themes.length)),
+    ...themes.slice(0, Math.max(perCategory, limit - extensions.length)),
+  ].sort(compareReleases);
+}
+
+export function renderGallery(index) {
+  const asOf = Date.parse(index.generatedAt);
+  const groups = SECTIONS.map(section => ({
+    section,
+    items: section.select(index.extensions, asOf),
+  })).filter(({ section, items }) => section.empty || items.length > 0);
+
   return fillTemplate(SHELL, {
-    NAV: renderNav(populated),
+    NAV: renderNav(groups),
     NOTE: renderAlert('note', NOTE_BODY),
     CARDS: groups.map(({ section, items }) => renderSection(section, items)).join(''),
     TOTAL: index.extensions.length,
