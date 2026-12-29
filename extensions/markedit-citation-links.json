@@ -10,6 +10,12 @@
   "homepage": "https://github.com/tobiashochguertel/markedit-citation-links",
   "versions": [
     {
+      "version": "0.2.1",
+      "url": "https://github.com/tobiashochguertel/markedit-citation-links/releases/download/v0.2.1/markedit-citation-links.js",
+      "sha256": "66496cc14c4b9475acd84827ab86e3ddf82c2df6ddf8db48ca3a66a598aedbd0",
+      "notes": "Fixes the hover preview tooltip disappearing on the next animation frame (tooltip moved outside the observed preview subtree; citation links are no longer rebuilt on unrelated DOM mutations)."
+    },
+    {
       "version": "0.2.0",
       "url": "https://github.com/tobiashochguertel/markedit-citation-links/releases/download/v0.2.0/markedit-citation-links.js",
       "sha256": "507bda65c919e0a927fb6f40d93456fc3dfac8d0ca6b98d07a42e94377b1b587",
