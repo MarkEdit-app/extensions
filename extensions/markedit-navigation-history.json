@@ -1,0 +1,19 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
+  "id": "markedit-navigation-history",
+  "group": "navigation",
+  "icon": "arrow.uturn.backward",
+  "name": "Navigation History",
+  "description": "Per-document Back and Forward navigation history for the source editor and preview.",
+  "keywords": "back, forward, history, navigation, goto, citation, preview, jump",
+  "author": "Tobias Hochgürtel",
+  "homepage": "https://github.com/tobiashochguertel/markedit-navigation-history",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "url": "https://github.com/tobiashochguertel/markedit-navigation-history/releases/download/v0.1.0/markedit-navigation-history.js",
+      "sha256": "414ca8f94a6a7802363691bfae92af0ab8e2444bcf1c40710ee3984409003fd3",
+      "notes": "Initial release: per-document Back/Forward navigation history across editor and preview, with Back (Option+Command+Left) and Forward (Option+Command+Right) shortcuts and menu commands."
+    }
+  ]
+}
