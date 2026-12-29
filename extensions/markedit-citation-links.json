@@ -10,6 +10,12 @@
   "homepage": "https://github.com/tobiashochguertel/markedit-citation-links",
   "versions": [
     {
+      "version": "0.2.0",
+      "url": "https://github.com/tobiashochguertel/markedit-citation-links/releases/download/v0.2.0/markedit-citation-links.js",
+      "sha256": "507bda65c919e0a927fb6f40d93456fc3dfac8d0ca6b98d07a42e94377b1b587",
+      "notes": "Adds a hover preview tooltip showing the reference entry text, its URL and the click action; toggle with Show Hover Preview or extension.markeditCitationLinks.showTooltip."
+    },
+    {
       "version": "0.1.0",
       "url": "https://github.com/tobiashochguertel/markedit-citation-links/releases/download/v0.1.0/markedit-citation-links.js",
       "sha256": "c6245cf164c3967f99c786f333074d04b2e440ff40ef3a0a651334fad0525229",
