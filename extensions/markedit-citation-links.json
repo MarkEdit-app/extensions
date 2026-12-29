@@ -10,6 +10,12 @@
   "homepage": "https://github.com/tobiashochguertel/markedit-citation-links",
   "versions": [
     {
+      "version": "0.3.0",
+      "url": "https://github.com/tobiashochguertel/markedit-citation-links/releases/download/v0.3.0/markedit-citation-links.js",
+      "sha256": "692fb5de748d6e25cb40bf881f00b2e2f199c2c43686eb69db519f9da3e18618",
+      "notes": "Adds source editor support: dotted-underlined [1] citations, hover tooltip, Cmd-click to jump to the reference entry and back via the reference label, plus Jump to Reference Entry / Jump Back to Citation menu commands."
+    },
+    {
       "version": "0.2.1",
       "url": "https://github.com/tobiashochguertel/markedit-citation-links/releases/download/v0.2.1/markedit-citation-links.js",
       "sha256": "66496cc14c4b9475acd84827ab86e3ddf82c2df6ddf8db48ca3a66a598aedbd0",
