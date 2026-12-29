@@ -10,6 +10,12 @@
   "homepage": "https://github.com/tobiashochguertel/markedit-citation-links",
   "versions": [
     {
+      "version": "0.3.1",
+      "url": "https://github.com/tobiashochguertel/markedit-citation-links/releases/download/v0.3.1/markedit-citation-links.js",
+      "sha256": "2421d2c607ca69b09acfc0d704f36a6ba08f189a8a32addecb4c4d50bc47e86f",
+      "notes": "Reports citation navigation origins to the companion Navigation History extension."
+    },
+    {
       "version": "0.3.0",
       "url": "https://github.com/tobiashochguertel/markedit-citation-links/releases/download/v0.3.0/markedit-citation-links.js",
       "sha256": "692fb5de748d6e25cb40bf881f00b2e2f199c2c43686eb69db519f9da3e18618",
