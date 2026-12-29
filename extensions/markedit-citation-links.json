@@ -1,0 +1,19 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
+  "id": "markedit-citation-links",
+  "group": "display",
+  "icon": "link",
+  "name": "Citation Links",
+  "description": "Turn [1]-style citations in the preview into links to their reference entries or URLs.",
+  "keywords": "citation, citations, footnote, reference, references, bibliography, link, preview",
+  "author": "Tobias Hochgürtel",
+  "homepage": "https://github.com/tobiashochguertel/markedit-citation-links",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "url": "https://github.com/tobiashochguertel/markedit-citation-links/releases/download/v0.1.0/markedit-citation-links.js",
+      "sha256": "c6245cf164c3967f99c786f333074d04b2e440ff40ef3a0a651334fad0525229",
+      "notes": "Initial release."
+    }
+  ]
+}
