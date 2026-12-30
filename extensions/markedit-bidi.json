@@ -11,10 +11,12 @@
   "versions": [
     {
       "version": "0.3.1",
+      "date": "2026-12-30T08:00:00Z",
       "url": "https://github.com/shawkynasr/markedit-arabic-rtl/releases/download/v0.3.1/markedit-bidi.js",
       "sha256": "324d7c3e7b1f24940f40ef9650a6da47a305d05b3bc8e9566e04ba34757c0b13",
       "minAppVersion": "1.38.0",
       "notes": "Automatic and manual direction, standalone preview and Markdown View Modes integration."
     }
-  ]
+  ],
+  "addedDate": "2026-12-30T08:00:00Z"
 }
