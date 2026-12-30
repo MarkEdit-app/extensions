@@ -1,18 +1,18 @@
 {
   "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
-  "id": "markedit-arabic-rtl",
+  "id": "markedit-bidi",
   "group": "display",
   "icon": "text.alignright",
-  "name": "Arabic RTL",
-  "description": "Write and preview Arabic and English Markdown with automatic bidirectional (BiDi) text and manual RTL/LTR controls.",
+  "name": "RTL Writing Support",
+  "description": "Write and preview mixed RTL and LTR Markdown with automatic direction for Arabic, Hebrew and other languages.",
   "keywords": "Arabic, العربية, عربي, من اليمين إلى اليسار, RTL, LTR, BiDi, bidirectional, Hebrew, preview, right to left, writing direction",
   "author": "shawkynasr",
   "homepage": "https://github.com/shawkynasr/markedit-arabic-rtl",
   "versions": [
     {
-      "version": "0.3.0",
-      "url": "https://github.com/shawkynasr/markedit-arabic-rtl/releases/download/v0.3.0/markedit-arabic-rtl.js",
-      "sha256": "6024b2ba727da4767e49e756a488eb9cfe0cfe0e0ea4c8333c9aa50dd7b27873",
+      "version": "0.3.1",
+      "url": "https://github.com/shawkynasr/markedit-arabic-rtl/releases/download/v0.3.1/markedit-bidi.js",
+      "sha256": "324d7c3e7b1f24940f40ef9650a6da47a305d05b3bc8e9566e04ba34757c0b13",
       "minAppVersion": "1.38.0",
       "notes": "Automatic and manual direction, standalone preview and Markdown View Modes integration."
     }
