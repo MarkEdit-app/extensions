@@ -11,9 +11,11 @@
   "versions": [
     {
       "version": "0.1.0",
+      "date": "2026-12-30T01:00:00Z",
       "url": "https://github.com/tobiashochguertel/markedit-navigation-history/releases/download/v0.1.0/markedit-navigation-history.js",
       "sha256": "414ca8f94a6a7802363691bfae92af0ab8e2444bcf1c40710ee3984409003fd3",
       "notes": "Initial release: per-document Back/Forward navigation history across editor and preview, with Back (Option+Command+Left) and Forward (Option+Command+Right) shortcuts and menu commands."
     }
-  ]
+  ],
+  "addedDate": "2026-12-30T01:00:00Z"
 }
