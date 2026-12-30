@@ -59,6 +59,26 @@
       }
     },
     {
+      "id": "markedit-bidi",
+      "group": "display",
+      "icon": "text.alignright",
+      "name": "RTL Writing Support",
+      "description": "Write and preview mixed RTL and LTR Markdown with automatic direction for Arabic, Hebrew and other languages.",
+      "keywords": "Arabic, العربية, عربي, من اليمين إلى اليسار, RTL, LTR, BiDi, bidirectional, Hebrew, preview, right to left, writing direction",
+      "author": "shawkynasr",
+      "homepage": "https://github.com/shawkynasr/markedit-arabic-rtl",
+      "addedDate": "2026-12-30T08:00:00Z",
+      "category": "extension",
+      "latest": {
+        "version": "0.3.1",
+        "date": "2026-12-30T08:00:00Z",
+        "url": "https://github.com/shawkynasr/markedit-arabic-rtl/releases/download/v0.3.1/markedit-bidi.js",
+        "sha256": "324d7c3e7b1f24940f40ef9650a6da47a305d05b3bc8e9566e04ba34757c0b13",
+        "minAppVersion": "1.38.0",
+        "notes": "Automatic and manual direction, standalone preview and Markdown View Modes integration."
+      }
+    },
+    {
       "id": "markedit-bidirectional-preview-sync",
       "group": "display",
       "icon": "arrow.left.arrow.right",
@@ -469,6 +489,25 @@
         "url": "https://raw.githubusercontent.com/Nigelw/MarkEdit-native-text-shortcuts/v1.1.2/markedit-native-text-shortcuts.js",
         "sha256": "835b3bc5a5d2326a24a2686b4026a8169b7694bbd09b1ec82df891edd60bcabd",
         "notes": "Updates are managed centrally by MarkEdit's Extension Manager."
+      }
+    },
+    {
+      "id": "markedit-navigation-history",
+      "group": "navigation",
+      "icon": "arrow.uturn.backward",
+      "name": "Navigation History",
+      "description": "Per-document Back and Forward navigation history for the source editor and preview.",
+      "keywords": "back, forward, history, navigation, goto, citation, preview, jump",
+      "author": "Tobias Hochgürtel",
+      "homepage": "https://github.com/tobiashochguertel/markedit-navigation-history",
+      "addedDate": "2026-12-30T01:00:00Z",
+      "category": "extension",
+      "latest": {
+        "version": "0.1.0",
+        "date": "2026-12-30T01:00:00Z",
+        "url": "https://github.com/tobiashochguertel/markedit-navigation-history/releases/download/v0.1.0/markedit-navigation-history.js",
+        "sha256": "414ca8f94a6a7802363691bfae92af0ab8e2444bcf1c40710ee3984409003fd3",
+        "notes": "Initial release: per-document Back/Forward navigation history across editor and preview, with Back (Option+Command+Left) and Forward (Option+Command+Right) shortcuts and menu commands."
       }
     },
     {
