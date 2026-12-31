@@ -12,6 +12,12 @@
   "featured": true,
   "versions": [
     {
+      "version": "1.16.0",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-preview/releases/download/v1.16.0/markedit-preview.js",
+      "sha256": "8360a51cab5dd974f7708766c9c416c812917825a7b8d624cbae533b92f2113f",
+      "notes": "RTL improvements and syntax hidden fixes."
+    },
+    {
       "version": "1.15.3",
       "date": "2026-12-25T11:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-preview/releases/download/v1.15.3/markedit-preview.js",
@@ -38,13 +44,6 @@
       "url": "https://github.com/MarkEdit-app/MarkEdit-preview/releases/download/v1.15.0/markedit-preview.js",
       "sha256": "67fb6c7fd0e95070a4f2479e87046e99c6b6265f3562ccbe9fcae79ddf2b80c5",
       "notes": "Bug fixes and toolbar item support coming in the next MarkEdit release."
-    },
-    {
-      "version": "1.14.1",
-      "date": "2026-11-03T02:00:00Z",
-      "url": "https://github.com/MarkEdit-app/MarkEdit-preview/releases/download/v1.14.1/markedit-preview.js",
-      "sha256": "0ecbfc3a3be7c21c861aab0663cb6f92e4df45d85683f9e1a6415fe7b687820a",
-      "notes": "Hide text highlight marks in Mixed mode."
     }
   ]
 }
