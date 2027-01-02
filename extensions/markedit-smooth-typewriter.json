@@ -10,6 +10,13 @@
   "homepage": "https://github.com/MarkEdit-app/MarkEdit-smooth-typewriter",
   "versions": [
     {
+      "version": "1.0.1",
+      "url": "https://github.com/MarkEdit-app/MarkEdit-smooth-typewriter/releases/download/v1.0.1/markedit-smooth-typewriter.js",
+      "sha256": "eb16b3e5fc1f06cca5949cc6dc3e6f5f65ffce1bb2edeb41652fb23161f705f8",
+      "minAppVersion": "1.38.0",
+      "notes": "Reopened files now show your saved cursor or selection centered immediately."
+    },
+    {
       "version": "1.0.0",
       "date": "2027-01-02T13:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-smooth-typewriter/releases/download/v1.0.0/markedit-smooth-typewriter.js",
