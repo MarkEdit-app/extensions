@@ -1,0 +1,43 @@
+{
+  "$schema": "https://github.com/MarkEdit-app/extensions/raw/refs/heads/main/schemas/extension.schema.json",
+  "id": "markedit-citation-links",
+  "group": "display",
+  "icon": "link",
+  "name": "Citation Links",
+  "description": "Turn [1]-style citations in the preview into links to their reference entries or URLs.",
+  "keywords": "citation, citations, footnote, reference, references, bibliography, link, preview",
+  "author": "Tobias Hochgürtel",
+  "homepage": "https://github.com/tobiashochguertel/markedit-citation-links",
+  "versions": [
+    {
+      "version": "0.3.1",
+      "url": "https://github.com/tobiashochguertel/markedit-citation-links/releases/download/v0.3.1/markedit-citation-links.js",
+      "sha256": "2421d2c607ca69b09acfc0d704f36a6ba08f189a8a32addecb4c4d50bc47e86f",
+      "notes": "Reports citation navigation origins to the companion Navigation History extension."
+    },
+    {
+      "version": "0.3.0",
+      "url": "https://github.com/tobiashochguertel/markedit-citation-links/releases/download/v0.3.0/markedit-citation-links.js",
+      "sha256": "692fb5de748d6e25cb40bf881f00b2e2f199c2c43686eb69db519f9da3e18618",
+      "notes": "Adds source editor support: dotted-underlined [1] citations, hover tooltip, Cmd-click to jump to the reference entry and back via the reference label, plus Jump to Reference Entry / Jump Back to Citation menu commands."
+    },
+    {
+      "version": "0.2.1",
+      "url": "https://github.com/tobiashochguertel/markedit-citation-links/releases/download/v0.2.1/markedit-citation-links.js",
+      "sha256": "66496cc14c4b9475acd84827ab86e3ddf82c2df6ddf8db48ca3a66a598aedbd0",
+      "notes": "Fixes the hover preview tooltip disappearing on the next animation frame (tooltip moved outside the observed preview subtree; citation links are no longer rebuilt on unrelated DOM mutations)."
+    },
+    {
+      "version": "0.2.0",
+      "url": "https://github.com/tobiashochguertel/markedit-citation-links/releases/download/v0.2.0/markedit-citation-links.js",
+      "sha256": "507bda65c919e0a927fb6f40d93456fc3dfac8d0ca6b98d07a42e94377b1b587",
+      "notes": "Adds a hover preview tooltip showing the reference entry text, its URL and the click action; toggle with Show Hover Preview or extension.markeditCitationLinks.showTooltip."
+    },
+    {
+      "version": "0.1.0",
+      "url": "https://github.com/tobiashochguertel/markedit-citation-links/releases/download/v0.1.0/markedit-citation-links.js",
+      "sha256": "c6245cf164c3967f99c786f333074d04b2e440ff40ef3a0a651334fad0525229",
+      "notes": "Initial release."
+    }
+  ]
+}
