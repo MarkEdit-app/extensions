@@ -11,10 +11,12 @@
   "versions": [
     {
       "version": "1.0.0",
+      "date": "2027-01-02T13:00:00Z",
       "url": "https://github.com/MarkEdit-app/MarkEdit-smooth-typewriter/releases/download/v1.0.0/markedit-smooth-typewriter.js",
       "sha256": "68ed54523f230a6ae1190ef4b8a20269e244ffde9e92b430d979b0ea9af6932d",
       "minAppVersion": "1.38.0",
       "notes": "Initial release."
     }
-  ]
+  ],
+  "addedDate": "2027-01-02T13:00:00Z"
 }

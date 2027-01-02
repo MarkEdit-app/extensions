@@ -792,6 +792,26 @@
       }
     },
     {
+      "id": "markedit-smooth-typewriter",
+      "group": "display",
+      "icon": "scroll",
+      "name": "Smooth Typewriter",
+      "description": "Scroll smoothly to keep your cursor or selection vertically centered.",
+      "keywords": "typewriter mode, smooth scrolling, caret, insertion point, centered cursor, selection, writing",
+      "author": "MarkEdit-app",
+      "homepage": "https://github.com/MarkEdit-app/MarkEdit-smooth-typewriter",
+      "addedDate": "2027-01-02T13:00:00Z",
+      "category": "extension",
+      "latest": {
+        "version": "1.0.0",
+        "date": "2027-01-02T13:00:00Z",
+        "url": "https://github.com/MarkEdit-app/MarkEdit-smooth-typewriter/releases/download/v1.0.0/markedit-smooth-typewriter.js",
+        "sha256": "68ed54523f230a6ae1190ef4b8a20269e244ffde9e92b430d979b0ea9af6932d",
+        "minAppVersion": "1.38.0",
+        "notes": "Initial release."
+      }
+    },
+    {
       "id": "markedit-status-bar",
       "group": "display",
       "icon": "rectangle.bottomthird.inset.filled",
